@@ -1,0 +1,233 @@
+{
+  "app": {
+    "name": "CocoSmart",
+    "tagline": "AI-સંચાલિત નાળિયેર અને કોપરા વ્યવસાય વ્યવસ્થાપન સિસ્ટમ",
+    "currency": "INR",
+    "loading": "લોડ થઈ રહ્યું છે...",
+    "save": "સાચવો",
+    "cancel": "રદ કરો",
+    "close": "બંધ કરો",
+    "submit": "સબમિટ કરો",
+    "search": "શોધો...",
+    "filter": "ફિલ્ટર",
+    "exportCsv": "CSV નિકાસ",
+    "exportPdf": "PDF નિકાસ",
+    "exportExcel": "Excel નિકાસ",
+    "invoicePdf": "બિલ PDF",
+    "actions": "ક્રિયાઓ",
+    "noData": "ડેટાબેઝમાં હજી સુધી કોઈ રેકોર્ડ નથી.",
+    "emptyStateHint": "લાઇવ વિશ્લેષણ અને AI આગાહીઓ જોવા માટે તમારો પ્રથમ વ્યવહાર ઉમેરો.",
+    "lightTheme": "લાઇટ મોડ",
+    "darkTheme": "ડાર્ક મોડ",
+    "logout": "સાઇન આઉટ",
+    "language": "ભાષા"
+  },
+  "badges": {
+    "actual": "વાસ્તવિક વ્યવસાય ડેટા",
+    "calculated": "ગણતરી કરેલ પરિણામ",
+    "aiEstimate": "AI અંદાજ",
+    "aiRecommendation": "AI ભલામણ"
+  },
+  "nav": {
+    "dashboard": "માલિક ડેશબોર્ડ",
+    "aiCenter": "AI ઇન્ટેલિજન્સ સેન્ટર",
+    "coconut": "નાળિયેર વ્યવસાય",
+    "copra": "કોપરા વ્યવસાય",
+    "transport": "પરિવહન વ્યવસ્થાપન",
+    "parties": "ગ્રાહકો અને સપ્લાયર્સ",
+    "finance": "ચુકવણી, ખર્ચ અને નફો-નુકસાન",
+    "batches": "બેચ QR ટ્રેસેબિલિટી",
+    "admin": "એડમિન, ઓડિટ અને બેકઅપ"
+  },
+  "auth": {
+    "title": "CocoSmart માં સાઇન ઇન કરો",
+    "subtitle": "નાળિયેર, કોપરા અને પરિવહન ઇન્ટેલિજન્સ પ્લેટફોર્મ",
+    "username": "વપરાશકર્તા નામ અથવા ઇમેઇલ",
+    "password": "પાસવર્ડ",
+    "signIn": "સાઇન ઇન",
+    "demoAccounts": "ડેમો એકાઉન્ટ્સ",
+    "invalidCredentials": "અમાન્ય વપરાશકર્તા નામ અથવા પાસવર્ડ"
+  },
+  "dashboard": {
+    "title": "વ્યવસાય માલિક ડેશબોર્ડ",
+    "subtitle": "નાળિયેર, કોપરા અને પરિવહન વિભાગોની જીવંત ઝાંખી",
+    "coconutRevenue": "કુલ નાળિયેર આવક",
+    "copraRevenue": "કુલ કોપરા આવક",
+    "totalRevenue": "કુલ વ્યવસાય આવક",
+    "totalExpenses": "કુલ ખર્ચ અને COGS",
+    "netProfit": "ચોખ્ખો નફો",
+    "coconutStock": "નાળિયેર સ્ટોક",
+    "copraStock": "કોપરા સ્ટોક",
+    "pendingReceivables": "બાકી ગ્રાહક લેણાં",
+    "pendingPayables": "બાકી સપ્લાયર દેણાં",
+    "transportExpenses": "પરિવહન ખર્ચ",
+    "monthlyPerformance": "માસિક વ્યવસાય પ્રદર્શન",
+    "todaySummary": "આજનો સારાંશ",
+    "alerts": "ચેતવણીઓ",
+    "lowStockAlerts": "ઓછા સ્ટોકની ચેતવણી",
+    "maintenanceAlerts": "વાહન જાળવણી રિમાઇન્ડર",
+    "paymentReminders": "બાકી ચુકવણી રિમાઇન્ડર",
+    "pieces": "નંગ",
+    "kg": "કિગ્રા",
+    "tonnes": "ટન",
+    "bags": "બેગ"
+  },
+  "categories": {
+    "green_coconut": "લીલું નાળિયેર",
+    "black_coconut": "કાળું નાળિયેર",
+    "full_dry_copra": "સંપૂર્ણ સૂકું કોપરા",
+    "half_dry_copra": "અર્ધ સૂકું કોપરા",
+    "without_sulphur_copra": "સલ્ફર વગરનું કોપરા"
+  },
+  "coconut": {
+    "title": "નાળિયેર વ્યવસાય વિભાગ",
+    "subtitle": "લીલા અને કાળા નાળિયેરની ખરીદી, વેચાણ અને સ્ટોક",
+    "newTransaction": "નવો નાળિયેર વ્યવહાર",
+    "purchase": "ખરીદી",
+    "sale": "વેચાણ",
+    "quantityPieces": "જથ્થો (નંગ)",
+    "unitPrice": "એક નંગ કિંમત (INR)",
+    "revenue": "વિભાગ આવક",
+    "grossProfit": "કુલ નફો",
+    "netAfterTransport": "પરિવહન પછી ચોખ્ખો નફો"
+  },
+  "copra": {
+    "title": "કોપરા વ્યવસાય વિભાગ",
+    "subtitle": "પૂર્ણ સૂકું, અર્ધ સૂકું અને સલ્ફર વિનાનું કોપરા વજન અને ભેજ રેકોર્ડ",
+    "newTransaction": "નવો કોપરા વ્યવહાર",
+    "weightCalculator": "સ્માર્ટ વજન કેલ્ક્યુલેટર",
+    "pricePerKg": "પ્રતિ કિગ્રા ભાવ (INR)",
+    "moisturePercent": "ભેજ મીટર (%)",
+    "qualityGrade": "ગુણવત્તા ગ્રેડ",
+    "bagCount": "બેગ",
+    "bagWeight": "બેગ વજન (કિગ્રા)",
+    "tonnes": "ટન",
+    "calculate": "વજન ગણો"
+  },
+  "transport": {
+    "title": "પરિવહન અને ફ્લીટ મેનેજમેન્ટ",
+    "subtitle": "વાહનો, ડ્રાઇવરો, લોડિંગ/અનલોડિંગ વજન અને ટ્રિપ ખર્ચ",
+    "newTrip": "નવી ટ્રિપ નોંધો",
+    "addVehicle": "વાહન ઉમેરો",
+    "addDriver": "ડ્રાઇવર ઉમેરો",
+    "vehicles": "વાહનો",
+    "drivers": "ડ્રાઇવરો",
+    "trips": "ટ્રિપ્સ",
+    "pickup": "પિકઅપ સ્થળ",
+    "delivery": "ડિલિવરી સ્થળ",
+    "loadingWeight": "લોડિંગ વજન (કિગ્રા)",
+    "unloadingWeight": "અનલોડિંગ વજન (કિગ્રા)",
+    "fuelExpense": "ઇંધણ ખર્ચ",
+    "tollExpense": "ટોલ ખર્ચ",
+    "maintExpense": "જાળવણી ખર્ચ",
+    "transportCharge": "પરિવહન ચાર્જ",
+    "linkedTx": "જોડાયેલ વ્યવહાર",
+    "status": "ડિલિવરી સ્થિતિ"
+  },
+  "ai": {
+    "title": "CocoSmart AI ઇન્ટેલિજન્સ સેન્ટર",
+    "subtitle": "PostgreSQL ડેટા પર મશીન લર્નિંગ, OpenCV અને AI સહાયક",
+    "retrainModels": "AI મોડેલ્સ ફરી તાલીમ આપો",
+    "tabs": {
+      "price": "સ્માર્ટ ભાવ આગાહી",
+      "stock": "સ્માર્ટ સ્ટોક અને માંગ",
+      "quality": "AI ગુણવત્તા વિશ્લેષણ (OpenCV)",
+      "profit": "AI નફો અને પરિવહન વિશ્લેષણ",
+      "assistant": "AI વ્યવસાય સહાયક",
+      "recommendations": "સ્માર્ટ ભલામણો",
+      "models": "મોડેલ પ્રદર્શન અને ઇતિહાસ"
+    },
+    "insufficientData": "વિશ્વસનીય આગાહી માટે પૂરતો ડેટા નથી",
+    "uploadImage": "નાળિયેર / કોપરાનો ફોટો અપલોડ કરો",
+    "analyzeImage": "OpenCV ગુણવત્તા તપાસ ચલાવો",
+    "actualMoistureNote": "વાસ્તવિક ભેજ-મીટર રીડિંગ (અલગથી નોંધો)",
+    "askPlaceholder": "CocoSmart AI ને પૂછો (દા.ત. 'આજે કેટલા લીલા નાળિયેર વેચાયા?')",
+    "askButton": "પૂછો"
+  },
+  "parties": {
+    "title": "ગ્રાહકો અને સપ્લાયર્સ",
+    "subtitle": "વ્યવસાય ભાગીદારો, બાકી લેણાં-દેણાં અને ખાતાવહી",
+    "addParty": "ગ્રાહક / સપ્લાયર ઉમેરો",
+    "customer": "ગ્રાહક",
+    "supplier": "સપ્લાયર",
+    "both": "બંને",
+    "receivable": "લેણું બાકી",
+    "payable": "દેણું બાકી"
+  },
+  "finance": {
+    "title": "ચુકવણી, ખર્ચ અને નાણાકીય અહેવાલો",
+    "subtitle": "ચોક્કસ નફો-નુકસાન અહેવાલ, PDF અને Excel નિકાસ",
+    "recordPayment": "ચુકવણી નોંધો",
+    "recordExpense": "ખર્ચ નોંધો",
+    "payments": "ચુકવણીઓ",
+    "expenses": "ખર્ચ",
+    "pnlReport": "નફો અને નુકસાન પત્રક"
+  },
+  "admin": {
+    "title": "એડમિન, ઓડિટ લોગ અને બેકઅપ",
+    "subtitle": "વપરાશકર્તા ખાતાઓ, ઓડિટ ઇતિહાસ અને સુરક્ષિત બેકઅપ",
+    "users": "વપરાશકર્તા ખાતાઓ",
+    "auditLogs": "ઓડિટ ઇતિહાસ",
+    "backupRestore": "બેકઅપ અને રિસ્ટોર",
+    "downloadBackup": "JSON બેકઅપ ડાઉનલોડ",
+    "restoreBackup": "JSON માંથી પુનઃસ્થાપિત કરો"
+  },
+  "public": {
+    "tagline": "સ્માર્ટ નાળિયેર વ્યવસાય માટે આધુનિક ઉકેલો",
+    "nav": {
+      "home": "હોમ",
+      "about": "અમારા વિશે",
+      "products": "ઉત્પાદનો",
+      "services": "અમારી સેવાઓ",
+      "ai": "CocoSmart AI",
+      "contact": "સંપર્ક કરો",
+      "enquire": "પૂછપરછ કરો",
+      "portalLogin": "પોર્ટલ લોગિન",
+      "openPortal": "મેનેજમેન્ટ પોર્ટલ"
+    },
+    "hero": {
+      "heading": "નાળિયેર વ્યવસાયનું ભવિષ્ય વિકસાવવું",
+      "subheading": "સ્માર્ટ નાળિયેર ખરીદી, કોપરા સંચાલન, પ્રક્રિયા, પરિવહન અને AI બિઝનેસ ઇન્ટેલિજન્સનો અનુભવ કરો.",
+      "ctaExplore": "અમારો વ્યવસાય જુઓ",
+      "ctaAi": "CocoSmart AI જુઓ"
+    },
+    "about": {
+      "badge": "CocoSmart પરિચય",
+      "title": "એકીકૃત નાળિયેર ખેતી, કોપરા પ્રક્રિયા અને AI બુદ્ધિમત્તા",
+      "intro": "CocoSmart નાળિયેર પ્રાપ્તિ, અલગ કોપરા ગ્રેડિંગ, પરિવહન અને ડેટાબેઝ-આધારિત AI વિશ્લેષણને જોડે છે."
+    },
+    "catalog": {
+      "available": "ઉપલબ્ધ",
+      "onEnquiry": "પૂછપરછ પર"
+    },
+    "actions": {
+      "viewProduct": "ઉત્પાદન જુઓ",
+      "viewAllProducts": "બધી 5 શ્રેણીઓ",
+      "learnAboutUs": "કંપની પ્રોફાઇલ",
+      "publicWebsite": "જાહેર વેબસાઇટ",
+      "backToWebsite": "વેબસાઇટ પર પાછા જાઓ"
+    },
+    "sections": {
+      "coconutShowcaseTitle": "નાળિયેર ઉત્પાદનો",
+      "copraShowcaseTitle": "કોપરા ઉત્પાદનો",
+      "capabilitiesTitle": "મુખ્ય વ્યવસાય ક્ષમતાઓ",
+      "aiTechTitle": "AI આધારિત કૃષિ બુદ્ધિમત્તા",
+      "qualityTitle": "ગુણવત્તા ખાતરી અને પારદર્શક હિસાબ",
+      "logisticsTitle": "પરિવહન અને લોજિસ્ટિક્સ",
+      "whyTitle": "CocoSmart શા માટે પસંદ કરવું"
+    },
+    "products": {
+      "greenShort": "જથ્થાબંધ વિતરણ માટે નંગ મુજબ વર્ગીકૃત તાજા લીલા નાળિયેર.",
+      "blackShort": "વેપાર અને કોપરા પ્રક્રિયા માટે પરિપક્વ કાળા નાળિયેર.",
+      "fullDryShort": "કિલો, ટન અને બેગમાં ટ્રેક થયેલ સંપૂર્ણ સૂકું કોપરું.",
+      "halfDryShort": "ભેજની નોંધ સાથે સંચાલિત અર્ધ-સૂકું કોપરું.",
+      "noSulphurShort": "સલ્ફર વગર અલગ ખાતામાં જાળવેલ કુદરતી કોપરું."
+    },
+    "footer": {
+      "description": "નાળિયેર-કોપરા વ્યવસાય, પરિવહન અને મશીન લર્નિંગ વિશ્લેષણ માટેનું પ્લેટફોર્મ.",
+      "company": "કંપની લિંક્સ",
+      "products": "નાળિયેર અને કોપરા વિભાગ",
+      "contactDetails": "સંપર્ક વિગતો"
+    }
+  }
+}

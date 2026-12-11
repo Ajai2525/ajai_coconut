@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+*.db
+*.sqlite
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/ai_artifacts/
+node_modules/
+frontend/dist/
+.pytest_cache/
+*.log
+
+.pgdata/

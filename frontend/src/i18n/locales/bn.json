@@ -1,0 +1,233 @@
+{
+  "app": {
+    "name": "CocoSmart",
+    "tagline": "AI-চালিত নারকেল ও কোপরা ব্যবসা ব্যবস্থাপনা সিস্টেম",
+    "currency": "INR",
+    "loading": "লোড হচ্ছে...",
+    "save": "সংরক্ষণ করুন",
+    "cancel": "বাতিল",
+    "close": "বন্ধ করুন",
+    "submit": "জমা দিন",
+    "search": "অনুসন্ধান...",
+    "filter": "ফিল্টার",
+    "exportCsv": "CSV রপ্তানি",
+    "exportPdf": "PDF রপ্তানি",
+    "exportExcel": "Excel রপ্তানি",
+    "invoicePdf": "চালান PDF",
+    "actions": "কার্যক্রম",
+    "noData": "ডাটাবেসে এখনো কোনো রেকর্ড নেই।",
+    "emptyStateHint": "লাইভ বিশ্লেষণ ও AI পূর্বাভাস দেখতে আপনার প্রথম লেনদেন যোগ করুন।",
+    "lightTheme": "লাইট মোড",
+    "darkTheme": "ডার্ক মোড",
+    "logout": "সাইন আউট",
+    "language": "ভাষা"
+  },
+  "badges": {
+    "actual": "প্রকৃত ব্যবসার তথ্য",
+    "calculated": "হিসাবকৃত ফলাফল",
+    "aiEstimate": "AI অনুমান",
+    "aiRecommendation": "AI সুপারিশ"
+  },
+  "nav": {
+    "dashboard": "মালিক ড্যাশবোর্ড",
+    "aiCenter": "AI ইন্টেলিজেন্স সেন্টার",
+    "coconut": "নারকেল ব্যবসা",
+    "copra": "কোপরা ব্যবসা",
+    "transport": "পরিবহন ব্যবস্থাপনা",
+    "parties": "ক্রেতা ও সরবরাহকারী",
+    "finance": "পেমেন্ট, খরচ ও লাভ-ক্ষতি",
+    "batches": "ব্যাচ QR ট্রেসেবিলিটি",
+    "admin": "প্রশাসন, অডিট ও ব্যাকআপ"
+  },
+  "auth": {
+    "title": "CocoSmart-এ সাইন ইন করুন",
+    "subtitle": "নারকেল, কোপরা ও পরিবহন ইন্টেলিজেন্স প্ল্যাটফর্ম",
+    "username": "ইউজারনেম বা ইমেইল",
+    "password": "পাসওয়ার্ড",
+    "signIn": "সাইন ইন",
+    "demoAccounts": "ডেমো অ্যাকাউন্ট",
+    "invalidCredentials": "ভুল ইউজারনেম বা পাসওয়ার্ড"
+  },
+  "dashboard": {
+    "title": "ব্যবসা মালিক ড্যাশবোর্ড",
+    "subtitle": "নারকেল, কোপরা এবং পরিবহন বিভাগের রিয়েল-টাইম চিত্র",
+    "coconutRevenue": "মোট নারকেল আয়",
+    "copraRevenue": "মোট কোপরা আয়",
+    "totalRevenue": "মোট ব্যবসার আয়",
+    "totalExpenses": "মোট খরচ ও COGS",
+    "netProfit": "নিট লাভ",
+    "coconutStock": "নারকেল মজুদ",
+    "copraStock": "কোপরা মজুদ",
+    "pendingReceivables": "বকেয়া ক্রেতা পাওনা",
+    "pendingPayables": "বকেয়া সরবরাহকারী দেনা",
+    "transportExpenses": "পরিবহন খরচ",
+    "monthlyPerformance": "মাসিক ব্যবসার কর্মক্ষমতা",
+    "todaySummary": "আজকের সারসংক্ষেপ",
+    "alerts": "সতর্কতা",
+    "lowStockAlerts": "কম মজুদ সতর্কতা",
+    "maintenanceAlerts": "গাড়ি রক্ষণাবেক্ষণ অনুস্মারক",
+    "paymentReminders": "বকেয়া পেমেন্ট অনুস্মারক",
+    "pieces": "টি",
+    "kg": "কেজি",
+    "tonnes": "টন",
+    "bags": "বস্তা"
+  },
+  "categories": {
+    "green_coconut": "কাঁচা / সবুজ নারকেল",
+    "black_coconut": "কালো নারকেল",
+    "full_dry_copra": "সম্পূর্ণ শুকনো কোপরা",
+    "half_dry_copra": "আধ-শুকনো কোপরা",
+    "without_sulphur_copra": "সালফার ছাড়া কোপরা"
+  },
+  "coconut": {
+    "title": "নারকেল ব্যবসা বিভাগ",
+    "subtitle": "সবুজ ও কালো নারকেল ক্রয়, বিক্রয় ও মজুদ ব্যবস্থাপনা",
+    "newTransaction": "নতুন নারকেল লেনদেন",
+    "purchase": "ক্রয়",
+    "sale": "বিক্রয়",
+    "quantityPieces": "পরিমাণ (টি)",
+    "unitPrice": "প্রতিটির দাম (INR)",
+    "revenue": "বিভাগীয় আয়",
+    "grossProfit": "মোট লাভ",
+    "netAfterTransport": "পরিবহন বাদে নিট লাভ"
+  },
+  "copra": {
+    "title": "কোপরা ব্যবসা বিভাগ",
+    "subtitle": "সম্পূর্ণ শুকনো, আধ-শুকনো ও সালফার-মুক্ত কোপরা ওজন ও আর্দ্রতা রেকর্ড",
+    "newTransaction": "নতুন কোপরা লেনদেন",
+    "weightCalculator": "স্মার্ট ওজন ক্যালকুলেটর",
+    "pricePerKg": "প্রতি কেজি দাম (INR)",
+    "moisturePercent": "আর্দ্রতা মিটার (%)",
+    "qualityGrade": "মান গ্রেড",
+    "bagCount": "বস্তা",
+    "bagWeight": "বস্তার ওজন (কেজি)",
+    "tonnes": "টন",
+    "calculate": "ওজন হিসাব করুন"
+  },
+  "transport": {
+    "title": "পরিবহন ও ফ্লিট ব্যবস্থাপনা",
+    "subtitle": "গাড়ি, চালক, লোডিং/আনলোডিং ওজন ও ট্রিপ খরচ",
+    "newTrip": "নতুন ট্রিপ যোগ করুন",
+    "addVehicle": "গাড়ি যোগ করুন",
+    "addDriver": "চালক যোগ করুন",
+    "vehicles": "গাড়ি",
+    "drivers": "চালক",
+    "trips": "ট্রিপ",
+    "pickup": "পিকআপ স্থান",
+    "delivery": "ডেলিভারি স্থান",
+    "loadingWeight": "লোডিং ওজন (কেজি)",
+    "unloadingWeight": "আনলোডিং ওজন (কেজি)",
+    "fuelExpense": "জ্বালানি খরচ",
+    "tollExpense": "টোল খরচ",
+    "maintExpense": "রক্ষণাবেক্ষণ খরচ",
+    "transportCharge": "পরিবহন চার্জ",
+    "linkedTx": "সংযুক্ত লেনদেন",
+    "status": "ডেলিভারি অবস্থা"
+  },
+  "ai": {
+    "title": "CocoSmart AI ইন্টেলিজেন্স সেন্টার",
+    "subtitle": "PostgreSQL তথ্যের উপর ভিত্তি করে মেশিন লার্নিং ও OpenCV বিশ্লেষণ",
+    "retrainModels": "AI মডেল পুনরায় প্রশিক্ষণ দিন",
+    "tabs": {
+      "price": "স্মার্ট মূল্য পূর্বাভাস",
+      "stock": "স্মার্ট স্টক ও চাহিদা",
+      "quality": "AI গুণমান বিশ্লেষণ (OpenCV)",
+      "profit": "AI লাভ ও পরিবহন বিশ্লেষণ",
+      "assistant": "AI ব্যবসা সহকারী",
+      "recommendations": "স্মার্ট সুপারিশ",
+      "models": "মডেল কর্মক্ষমতা ও ইতিহাস"
+    },
+    "insufficientData": "নির্ভরযোগ্য পূর্বাভাসের জন্য পর্যাপ্ত তথ্য নেই",
+    "uploadImage": "নারকেল / কোপরার ছবি আপলোড করুন",
+    "analyzeImage": "OpenCV গুণমান বিশ্লেষণ চালান",
+    "actualMoistureNote": "প্রকৃত আর্দ্রতা-মিটার রিডিং (আলাদাভাবে লিখুন)",
+    "askPlaceholder": "CocoSmart AI-কে জিজ্ঞাসা করুন (যেমন 'আজ কতগুলো সবুজ নারকেল বিক্রি হয়েছে?')",
+    "askButton": "জিজ্ঞাসা করুন"
+  },
+  "parties": {
+    "title": "ক্রেতা ও সরবরাহকারী",
+    "subtitle": "ব্যবসায়িক অংশীদার, বকেয়া হিসাব ও লেজার",
+    "addParty": "ক্রেতা / সরবরাহকারী যোগ করুন",
+    "customer": "ক্রেতা",
+    "supplier": "সরবরাহকারী",
+    "both": "উভয়",
+    "receivable": "পাওনা ব্যালেন্স",
+    "payable": "দেনা ব্যালেন্স"
+  },
+  "finance": {
+    "title": "পেমেন্ট, খরচ ও আর্থিক প্রতিবেদন",
+    "subtitle": "নির্ভুল লাভ-ক্ষতি হিসাব, PDF ও Excel রপ্তানি",
+    "recordPayment": "পেমেন্ট রেকর্ড করুন",
+    "recordExpense": "খরচ রেকর্ড করুন",
+    "payments": "পেমেন্টসমূহ",
+    "expenses": "খরচসমূহ",
+    "pnlReport": "লাভ ও ক্ষতির বিবরণী"
+  },
+  "admin": {
+    "title": "প্রশাসন, অডিট লগ ও ব্যাকআপ",
+    "subtitle": "ব্যবহারকারীর ভূমিকা, অডিট ইতিহাস ও নিরাপদ ব্যাকআপ",
+    "users": "ব্যবহারকারী অ্যাকাউন্ট",
+    "auditLogs": "অডিট ইতিহাস",
+    "backupRestore": "ব্যাকআপ ও পুনরুদ্ধার",
+    "downloadBackup": "JSON ব্যাকআপ ডাউনলোড",
+    "restoreBackup": "JSON থেকে পুনরুদ্ধার"
+  },
+  "public": {
+    "tagline": "স্মার্ট নারকেল ব্যবসার জন্য আধুনিক সমাধান",
+    "nav": {
+      "home": "হোম",
+      "about": "আমাদের সম্পর্কে",
+      "products": "পণ্য",
+      "services": "আমাদের সেবাসমূহ",
+      "ai": "CocoSmart AI",
+      "contact": "যোগাযোগ করুন",
+      "enquire": "অনুসন্ধান",
+      "portalLogin": "পোর্টাল লগইন",
+      "openPortal": "ম্যানেজমেন্ট পোর্টাল"
+    },
+    "hero": {
+      "heading": "নারকেল ব্যবসার ভবিষ্যৎ গড়ে তোলা",
+      "subheading": "স্মার্ট নারকেল সংগ্রহ, খোপরা ব্যবস্থাপনা, প্রক্রিয়াকরণ, পরিবহন এবং AI ব্যবসায়িক বিশ্লেষণ জানুন।",
+      "ctaExplore": "আমাদের ব্যবসা দেখুন",
+      "ctaAi": "CocoSmart AI দেখুন"
+    },
+    "about": {
+      "badge": "CocoSmart সম্পর্কে",
+      "title": "সমন্বিত নারকেল কৃষি, খোপরা প্রক্রিয়াকরণ ও AI বুদ্ধিমত্তা",
+      "intro": "CocoSmart নারকেল সংগ্রহ, পৃথক খোপরা গ্রেডিং, পরিবহন এবং ডাটাবেস-ভিত্তিক AI বিশ্লেষণকে একত্রিত করে।"
+    },
+    "catalog": {
+      "available": "উপলব্ধ",
+      "onEnquiry": "অনুসন্ধানে"
+    },
+    "actions": {
+      "viewProduct": "পণ্য দেখুন",
+      "viewAllProducts": "সকল ৫টি বিভাগ",
+      "learnAboutUs": "কোম্পানি প্রোফাইল",
+      "publicWebsite": "পাবলিক ওয়েবসাইট",
+      "backToWebsite": "ওয়েবসাইটে ফিরে যান"
+    },
+    "sections": {
+      "coconutShowcaseTitle": "নারকেল পণ্য সম্ভার",
+      "copraShowcaseTitle": "খোপরা পণ্য সম্ভার",
+      "capabilitiesTitle": "মূল ব্যবসায়িক সক্ষমতা",
+      "aiTechTitle": "AI-চালিত কৃষি বুদ্ধিমত্তা",
+      "qualityTitle": "মান নিশ্চিতকরণ ও স্বচ্ছ হিসাব",
+      "logisticsTitle": "পরিবহন ও লজিস্টিকস",
+      "whyTitle": "কেন CocoSmart বেছে নেবেন"
+    },
+    "products": {
+      "greenShort": "পাইকারি সরবরাহের জন্য পিস অনুযায়ী সাজানো তাজা সবুজ নারকেল।",
+      "blackShort": "বাণিজ্য ও খোপরা তৈরির জন্য পরিপক্ব কালো নারকেল।",
+      "fullDryShort": "কেজি, টন এবং বস্তায় ট্র্যাক করা সম্পূর্ণ শুকনো খোপরা।",
+      "halfDryShort": "আর্দ্রতা লগসহ পরিচালিত অর্ধ-শুকনো খোপরা।",
+      "noSulphurShort": "সালফার মুক্ত পৃথক রেকর্ডে সংরক্ষিত প্রাকৃতিক খোপরা।"
+    },
+    "footer": {
+      "description": "নারকেল ও খোপরা ব্যবসা, পরিবহন এবং মেশিন লার্নিং বিশ্লেষণের আধুনিক প্ল্যাটফর্ম।",
+      "company": "কর্পোরেট লিংক",
+      "products": "নারকেল ও খোপরা বিভাগ",
+      "contactDetails": "ব্যবসায়িক যোগাযোগ"
+    }
+  }
+}

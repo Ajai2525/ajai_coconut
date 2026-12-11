@@ -1,0 +1,233 @@
+{
+  "app": {
+    "name": "CocoSmart",
+    "tagline": "AI-Powered Coconut & Copra Business Management",
+    "currency": "INR",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "submit": "Submit",
+    "search": "Search...",
+    "filter": "Filter",
+    "exportCsv": "Export CSV",
+    "exportPdf": "Export PDF",
+    "exportExcel": "Export Excel",
+    "invoicePdf": "Invoice PDF",
+    "actions": "Actions",
+    "noData": "No records found in database yet.",
+    "emptyStateHint": "Add your first transaction to see live analytics and AI insights.",
+    "lightTheme": "Light Mode",
+    "darkTheme": "Dark Mode",
+    "logout": "Sign Out",
+    "language": "Language"
+  },
+  "badges": {
+    "actual": "Actual Business Data",
+    "calculated": "Calculated Result",
+    "aiEstimate": "AI-Generated Estimate",
+    "aiRecommendation": "AI Recommendation"
+  },
+  "nav": {
+    "dashboard": "Owner Dashboard",
+    "aiCenter": "AI Intelligence Center",
+    "coconut": "Coconut Business",
+    "copra": "Copra Business",
+    "transport": "Transportation",
+    "parties": "Customers & Suppliers",
+    "finance": "Payments, Expenses & P&L",
+    "batches": "Batch QR Traceability",
+    "admin": "Admin, Audit & Backup"
+  },
+  "auth": {
+    "title": "Sign in to CocoSmart",
+    "subtitle": "Commercial Coconut, Copra & Fleet Intelligence Platform",
+    "username": "Username or Email",
+    "password": "Password",
+    "signIn": "Sign In",
+    "demoAccounts": "Demo Role Accounts",
+    "invalidCredentials": "Invalid username or password"
+  },
+  "dashboard": {
+    "title": "Business Owner Dashboard",
+    "subtitle": "Real-time overview across Coconut, Copra, and Transportation divisions",
+    "coconutRevenue": "Total Coconut Revenue",
+    "copraRevenue": "Total Copra Revenue",
+    "totalRevenue": "Total Business Revenue",
+    "totalExpenses": "Total Expenses & COGS",
+    "netProfit": "Net Business Profit",
+    "coconutStock": "Coconut Stock",
+    "copraStock": "Copra Stock",
+    "pendingReceivables": "Pending Customer Payments",
+    "pendingPayables": "Pending Supplier Payments",
+    "transportExpenses": "Transportation Expenses",
+    "monthlyPerformance": "Monthly Business Performance",
+    "todaySummary": "Today's Summary",
+    "alerts": "Operational Alerts",
+    "lowStockAlerts": "Low Stock Alerts",
+    "maintenanceAlerts": "Vehicle Maintenance Reminders",
+    "paymentReminders": "Pending Payment Reminders",
+    "pieces": "Pieces",
+    "kg": "kg",
+    "tonnes": "Tonnes",
+    "bags": "Bags"
+  },
+  "categories": {
+    "green_coconut": "Green Coconut",
+    "black_coconut": "Black Coconut",
+    "full_dry_copra": "Full Dry Copra",
+    "half_dry_copra": "Half Dry Copra",
+    "without_sulphur_copra": "Without Sulphur Copra"
+  },
+  "coconut": {
+    "title": "Coconut Business Division",
+    "subtitle": "Manage Green Coconut & Black Coconut purchases, sales, inventory, and margins",
+    "newTransaction": "New Coconut Transaction",
+    "purchase": "Purchase",
+    "sale": "Sale",
+    "quantityPieces": "Quantity (Pieces)",
+    "unitPrice": "Price per Piece (INR)",
+    "revenue": "Division Revenue",
+    "grossProfit": "Gross Profit",
+    "netAfterTransport": "Net After Linked Transport"
+  },
+  "copra": {
+    "title": "Coconut Copra Business Division",
+    "subtitle": "Manage Full Dry, Half Dry & Without Sulphur Copra in kg, tonnes, bags & moisture records",
+    "newTransaction": "New Copra Transaction",
+    "weightCalculator": "Smart Weight Calculator",
+    "pricePerKg": "Price per Kg (INR)",
+    "moisturePercent": "Moisture Meter (%)",
+    "qualityGrade": "Quality Grade",
+    "bagCount": "Bags",
+    "bagWeight": "Bag Weight (kg)",
+    "tonnes": "Tonnes",
+    "calculate": "Calculate Weights"
+  },
+  "transport": {
+    "title": "Transportation & Fleet Management",
+    "subtitle": "Vehicles, drivers, loading/unloading weights, trip costs linked to Coconut & Copra",
+    "newTrip": "Record New Trip",
+    "addVehicle": "Add Vehicle",
+    "addDriver": "Add Driver",
+    "vehicles": "Vehicles",
+    "drivers": "Drivers",
+    "trips": "Trips",
+    "pickup": "Pickup Location",
+    "delivery": "Delivery Location",
+    "loadingWeight": "Loading Weight (kg)",
+    "unloadingWeight": "Unloading Weight (kg)",
+    "fuelExpense": "Fuel Expense",
+    "tollExpense": "Toll Expense",
+    "maintExpense": "Maintenance Expense",
+    "transportCharge": "Transport Charge",
+    "linkedTx": "Linked Business Transaction",
+    "status": "Delivery Status"
+  },
+  "ai": {
+    "title": "CocoSmart AI Intelligence Center",
+    "subtitle": "Genuine Machine Learning, Computer Vision & Grounded Conversational Analytics on PostgreSQL Data",
+    "retrainModels": "Retrain AI Models",
+    "tabs": {
+      "price": "Smart Price Prediction",
+      "stock": "Smart Stock & Demand",
+      "quality": "AI Visual Quality (OpenCV)",
+      "profit": "AI Profit & Transport Intel",
+      "assistant": "AI Business Assistant",
+      "recommendations": "Smart Recommendations",
+      "models": "Model Performance & History"
+    },
+    "insufficientData": "Insufficient data for reliable prediction",
+    "uploadImage": "Upload Coconut / Copra Photo",
+    "analyzeImage": "Run OpenCV Quality Analysis",
+    "actualMoistureNote": "Actual Moisture-Meter Reading (measured separately)",
+    "askPlaceholder": "Ask CocoSmart AI (e.g., 'How many green coconuts did we sell today?')",
+    "askButton": "Ask Assistant"
+  },
+  "parties": {
+    "title": "Customers & Suppliers",
+    "subtitle": "Manage trading partners, pending receivables, payables, and transaction ledgers",
+    "addParty": "Add Customer / Supplier",
+    "customer": "Customer",
+    "supplier": "Supplier",
+    "both": "Both",
+    "receivable": "Receivable Balance",
+    "payable": "Payable Balance"
+  },
+  "finance": {
+    "title": "Payments, Expenses & Financial Reports",
+    "subtitle": "Accurate P&L without double-counting, payment settlements, PDF & Excel exports",
+    "recordPayment": "Record Payment",
+    "recordExpense": "Record Expense",
+    "payments": "Payments",
+    "expenses": "Expenses",
+    "pnlReport": "Profit & Loss Statement"
+  },
+  "admin": {
+    "title": "Administration, Audit Logs & Backup",
+    "subtitle": "Role-based users, immutable audit history, and secure database backup/restore",
+    "users": "User Accounts",
+    "auditLogs": "Audit History",
+    "backupRestore": "Backup & Restore",
+    "downloadBackup": "Download Backup JSON",
+    "restoreBackup": "Restore from JSON"
+  },
+  "public": {
+    "tagline": "Smart Solutions for a Smarter Coconut Business",
+    "nav": {
+      "home": "Home",
+      "about": "About Us",
+      "products": "Products",
+      "services": "Our Services",
+      "ai": "CocoSmart AI",
+      "contact": "Contact Us",
+      "enquire": "Enquire Now",
+      "portalLogin": "Portal Login",
+      "openPortal": "Management Portal"
+    },
+    "hero": {
+      "heading": "Growing the Future of Coconut Business",
+      "subheading": "Discover smarter coconut sourcing, copra management, processing, transportation and AI-powered business intelligence.",
+      "ctaExplore": "Explore Our Business",
+      "ctaAi": "Discover CocoSmart AI"
+    },
+    "about": {
+      "badge": "About CocoSmart",
+      "title": "Integrated Coconut Agriculture, Copra Processing & AI Intelligence",
+      "intro": "CocoSmart connects coconut sourcing, segregated copra grading, dedicated fleet transportation, and database-grounded AI analytics into one unified platform."
+    },
+    "catalog": {
+      "available": "Available Now",
+      "onEnquiry": "On Enquiry"
+    },
+    "actions": {
+      "viewProduct": "View Product",
+      "viewAllProducts": "Explore All 5 Categories",
+      "learnAboutUs": "Read Company Profile",
+      "publicWebsite": "Public Corporate Site",
+      "backToWebsite": "Back to Corporate Website"
+    },
+    "sections": {
+      "coconutShowcaseTitle": "Coconut Products Showcase",
+      "copraShowcaseTitle": "Copra Products Showcase",
+      "capabilitiesTitle": "Core Business Capabilities",
+      "aiTechTitle": "AI-Powered Agricultural Intelligence",
+      "qualityTitle": "Quality Assurance & Transparent Accounting",
+      "logisticsTitle": "Transportation & Fleet Logistics",
+      "whyTitle": "Why Choose CocoSmart"
+    },
+    "products": {
+      "greenShort": "Freshly harvested green coconuts sorted in piece-accurate farm batches for wholesale distribution.",
+      "blackShort": "Mature dark-shelled coconuts graded for culinary supply, wholesale trade, and copra processing.",
+      "fullDryShort": "Thoroughly dried commercial copra cups tracked across kg, metric tonnes, and tare-calibrated bags.",
+      "halfDryShort": "Semi-dried coconut copra lots managed with transparent moisture logs and dedicated drying-yard traceability.",
+      "noSulphurShort": "Natural sulphur-free copra processed and tracked in an isolated ledger for clean-label buyers."
+    },
+    "footer": {
+      "description": "Genuine AI-powered coconut and copra enterprise combining trade operations, fleet logistics, and machine learning intelligence.",
+      "company": "Corporate Navigation",
+      "products": "Coconut & Copra Divisions",
+      "contactDetails": "Business Contact"
+    }
+  }
+}

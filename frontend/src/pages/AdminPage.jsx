@@ -1,0 +1,219 @@
+import React, { useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
+import { Download, Plus, ShieldCheck, Upload } from "lucide-react";
+import { api } from "../api/client";
+import { useAuth } from "../context/AuthContext";
+import DataTable from "../components/DataTable";
+import Modal from "../components/Modal";
+
+export default function AdminPage() {
+  const { t } = useTranslation();
+  const { hasPermission } = useAuth();
+  const [users, setUsers] = useState([]);
+  const [logs, setLogs] = useState([]);
+  const [enquiries, setEnquiries] = useState([]);
+  const [tab, setTab] = useState(hasPermission("manage_users") ? "users" : "audit");
+  const [userModal, setUserModal] = useState(false);
+  const [msg, setMsg] = useState("");
+  const [err, setErr] = useState("");
+
+  const [uForm, setUForm] = useState({ username: "", email: "", full_name: "", password: "", role: "operator" });
+
+  const loadData = async () => {
+    const reqs = [];
+    if (hasPermission("manage_users")) reqs.push(api.get("/admin/users").then((r) => setUsers(r.users || [])));
+    if (hasPermission("view_audit")) reqs.push(api.get("/admin/audit-logs").then((r) => setLogs(r.audit_logs || [])));
+    if (hasPermission("manage_parties")) reqs.push(api.get("/public/enquiries").then((r) => setEnquiries(r.enquiries || [])));
+    await Promise.all(reqs);
+  };
+
+  useEffect(() => {
+    loadData().catch((e) => setErr(e.message));
+  }, []);
+
+  const handleCreateUser = async (e) => {
+    e.preventDefault();
+    setErr("");
+    try {
+      await api.post("/admin/users", uForm);
+      setUserModal(false);
+      setUForm({ username: "", email: "", full_name: "", password: "", role: "operator" });
+      await loadData();
+    } catch (error) {
+      setErr(error.message);
+    }
+  };
+
+  const handleRestoreFile = async (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    setErr("");
+    setMsg("");
+    try {
+      const text = await file.text();
+      const json = JSON.parse(text);
+      const res = await api.post("/admin/restore", json);
+      setMsg(`Backup restored cleanly: ${JSON.stringify(res.restored)}`);
+      await loadData();
+    } catch (error) {
+      setErr(error.message);
+    }
+  };
+
+  return (
+    <div className="space-y-6">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 className="font-display text-2xl font-extrabold text-stone-900 dark:text-white">{t("admin.title")}</h1>
+          <p className="text-sm text-stone-500 dark:text-stone-400">{t("admin.subtitle")}</p>
+        </div>
+        {hasPermission("manage_users") && (
+          <button onClick={() => setUserModal(true)} className="btn-primary">
+            <Plus className="h-4 w-4" />
+            <span>Add User</span>
+          </button>
+        )}
+      </div>
+
+      {err && <div className="rounded-xl bg-rose-50 p-3 text-sm text-rose-700">{err}</div>}
+      {msg && <div className="rounded-xl bg-emerald-50 p-3 text-sm text-emerald-700">{msg}</div>}
+
+      <div className="card-surface p-5">
+        <div className="mb-4 flex flex-wrap gap-2">
+          {hasPermission("manage_users") && (
+            <button onClick={() => setTab("users")} className={`rounded-xl px-4 py-2 text-xs font-semibold ${tab === "users" ? "bg-coco-700 text-white" : "bg-stone-100 text-stone-700 dark:bg-stone-800 dark:text-stone-300"}`}>
+              {t("admin.users")}
+            </button>
+          )}
+          {hasPermission("view_audit") && (
+            <button onClick={() => setTab("audit")} className={`rounded-xl px-4 py-2 text-xs font-semibold ${tab === "audit" ? "bg-coco-700 text-white" : "bg-stone-100 text-stone-700 dark:bg-stone-800 dark:text-stone-300"}`}>
+              {t("admin.auditLogs")}
+            </button>
+          )}
+          {hasPermission("backup_restore") && (
+            <button onClick={() => setTab("backup")} className={`rounded-xl px-4 py-2 text-xs font-semibold ${tab === "backup" ? "bg-coco-700 text-white" : "bg-stone-100 text-stone-700 dark:bg-stone-800 dark:text-stone-300"}`}>
+              {t("admin.backupRestore")}
+            </button>
+          )}
+          {hasPermission("manage_parties") && (
+            <button onClick={() => setTab("enquiries")} className={`rounded-xl px-4 py-2 text-xs font-semibold ${tab === "enquiries" ? "bg-coco-700 text-white" : "bg-stone-100 text-stone-700 dark:bg-stone-800 dark:text-stone-300"}`}>
+              Website Enquiries ({enquiries.length})
+            </button>
+          )}
+        </div>
+
+        {tab === "users" && (
+          <DataTable
+            columns={[
+              { key: "username", label: "Username" },
+              { key: "full_name", label: "Full Name" },
+              { key: "email", label: "Email" },
+              { key: "role", label: "Role", render: (r) => <span className="rounded-full bg-coco-100 px-2.5 py-0.5 text-xs font-semibold uppercase text-coco-800">{r.role}</span> },
+              { key: "is_active", label: "Status", render: (r) => (r.is_active ? "Active" : "Inactive") },
+            ]}
+            rows={users}
+          />
+        )}
+
+        {tab === "audit" && (
+          <DataTable
+            columns={[
+              { key: "created_at", label: "Timestamp", render: (r) => new Date(r.created_at).toLocaleString() },
+              { key: "username", label: "User" },
+              { key: "action", label: "Action" },
+              { key: "entity_type", label: "Entity" },
+              { key: "entity_id", label: "ID" },
+              { key: "details", label: "Details", sortable: false, render: (r) => <span className="text-xs text-stone-500">{JSON.stringify(r.details)}</span> },
+            ]}
+            rows={logs}
+          />
+        )}
+
+        {tab === "backup" && (
+          <div className="flex flex-wrap items-center gap-4 py-4">
+            <button onClick={() => api.downloadFile("/admin/backup", "cocosmart_backup.json")} className="btn-primary">
+              <Download className="h-4 w-4" />
+              <span>{t("admin.downloadBackup")}</span>
+            </button>
+            <label className="btn-secondary cursor-pointer">
+              <Upload className="h-4 w-4" />
+              <span>{t("admin.restoreBackup")}</span>
+              <input type="file" accept=".json" onChange={handleRestoreFile} className="hidden" />
+            </label>
+          </div>
+        )}
+
+        {tab === "enquiries" && (
+          <DataTable
+            columns={[
+              { key: "reference_code", label: "Ref" },
+              { key: "name", label: "Contact" },
+              { key: "email", label: "Email" },
+              { key: "phone", label: "Phone" },
+              { key: "product_name", label: "Product", render: (r) => r.product_name || r.inquiry_type },
+              { key: "message", label: "Message", render: (r) => <span className="line-clamp-2 max-w-xs text-xs">{r.message}</span> },
+              {
+                key: "status",
+                label: "Status",
+                render: (r) => (
+                  <select
+                    value={r.status}
+                    onChange={async (e) => {
+                      await api.patch(`/public/enquiries/${r.id}`, { status: e.target.value });
+                      await loadData();
+                    }}
+                    className="rounded-lg border border-stone-300 bg-white px-2 py-1 text-xs dark:border-stone-700 dark:bg-stone-800"
+                  >
+                    <option value="new">New</option>
+                    <option value="contacted">Contacted</option>
+                    <option value="closed">Closed</option>
+                  </select>
+                ),
+              },
+            ]}
+            rows={enquiries}
+          />
+        )}
+      </div>
+
+      <Modal open={userModal} onClose={() => setUserModal(false)} title="Create User Account">
+        <form onSubmit={handleCreateUser} className="space-y-3">
+          <div className="grid grid-cols-2 gap-3">
+            <div>
+              <label className="mb-1 block text-xs font-semibold">Username</label>
+              <input required value={uForm.username} onChange={(e) => setUForm({ ...uForm, username: e.target.value })} className="input-field" />
+            </div>
+            <div>
+              <label className="mb-1 block text-xs font-semibold">Role</label>
+              <select value={uForm.role} onChange={(e) => setUForm({ ...uForm, role: e.target.value })} className="input-field">
+                <option value="owner">Owner</option>
+                <option value="manager">Manager</option>
+                <option value="accountant">Accountant</option>
+                <option value="operator">Operator</option>
+                <option value="driver">Driver</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label className="mb-1 block text-xs font-semibold">Full Name</label>
+            <input required value={uForm.full_name} onChange={(e) => setUForm({ ...uForm, full_name: e.target.value })} className="input-field" />
+          </div>
+          <div className="grid grid-cols-2 gap-3">
+            <div>
+              <label className="mb-1 block text-xs font-semibold">Email</label>
+              <input type="email" required value={uForm.email} onChange={(e) => setUForm({ ...uForm, email: e.target.value })} className="input-field" />
+            </div>
+            <div>
+              <label className="mb-1 block text-xs font-semibold">Password (min 6 chars)</label>
+              <input type="password" required minLength={6} value={uForm.password} onChange={(e) => setUForm({ ...uForm, password: e.target.value })} className="input-field" />
+            </div>
+          </div>
+          <div className="flex justify-end gap-2 pt-2">
+            <button type="button" onClick={() => setUserModal(false)} className="btn-secondary">{t("app.cancel")}</button>
+            <button type="submit" className="btn-primary">{t("app.save")}</button>
+          </div>
+        </form>
+      </Modal>
+    </div>
+  );
+}

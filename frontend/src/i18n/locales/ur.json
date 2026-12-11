@@ -1,0 +1,233 @@
+{
+  "app": {
+    "name": "CocoSmart",
+    "tagline": "AI سے چلنے والا ناریل اور کھوپرا کاروباری انتظام کا نظام",
+    "currency": "INR",
+    "loading": "لوڈ ہو رہا ہے...",
+    "save": "محفوظ کریں",
+    "cancel": "منسوخ کریں",
+    "close": "بند کریں",
+    "submit": "جمع کرائیں",
+    "search": "تلاش کریں...",
+    "filter": "فلٹر",
+    "exportCsv": "CSV برآمد کریں",
+    "exportPdf": "PDF برآمد کریں",
+    "exportExcel": "Excel برآمد کریں",
+    "invoicePdf": "انوائس PDF",
+    "actions": "اقدامات",
+    "noData": "ڈیٹا بیس میں ابھی کوئی ریکارڈ موجود نہیں ہے۔",
+    "emptyStateHint": "لائیو تجزیہ اور AI پیش گوئیاں دیکھنے کے لیے اپنا پہلا لین دین شامل کریں۔",
+    "lightTheme": "لائٹ موڈ",
+    "darkTheme": "ڈارک موڈ",
+    "logout": "سائن آؤٹ",
+    "language": "زبان"
+  },
+  "badges": {
+    "actual": "حقیقی کاروباری ڈیٹا",
+    "calculated": "حساب شدہ نتیجہ",
+    "aiEstimate": "AI تخمینہ",
+    "aiRecommendation": "AI سفارش"
+  },
+  "nav": {
+    "dashboard": "مالک ڈیش بورڈ",
+    "aiCenter": "AI انٹیلیجنس سینٹر",
+    "coconut": "ناریل کا کاروبار",
+    "copra": "کھوپرا کا کاروبار",
+    "transport": "نقل و حمل کا انتظام",
+    "parties": "گاہک اور سپلائرز",
+    "finance": "ادائیگیاں، اخراجات اور منافع نقصان",
+    "batches": "بیچ QR ٹریس ایبلٹی",
+    "admin": "انتظامیہ، آڈٹ اور بیک اپ"
+  },
+  "auth": {
+    "title": "CocoSmart میں سائن ان کریں",
+    "subtitle": "ناریل، کھوپرا اور نقل و حمل انٹیلیجنس پلیٹ فارم",
+    "username": "صارف نام یا ای میل",
+    "password": "پاس ورڈ",
+    "signIn": "سائن ان کریں",
+    "demoAccounts": "ڈیمو اکاؤنٹس",
+    "invalidCredentials": "غلط صارف نام یا پاس ورڈ"
+  },
+  "dashboard": {
+    "title": "کاروباری مالک ڈیش بورڈ",
+    "subtitle": "ناریل، کھوپرا اور نقل و حمل کے شعبوں کا براہِ راست جائزہ",
+    "coconutRevenue": "کل ناریل آمدنی",
+    "copraRevenue": "کل کھوپرا آمدنی",
+    "totalRevenue": "کل کاروباری آمدنی",
+    "totalExpenses": "کل اخراجات اور COGS",
+    "netProfit": "خالص منافع",
+    "coconutStock": "ناریل اسٹاک",
+    "copraStock": "کھوپرا اسٹاک",
+    "pendingReceivables": "واجب الوصول گاہک ادائیگیاں",
+    "pendingPayables": "واجب الادا سپلائر ادائیگیاں",
+    "transportExpenses": "نقل و حمل کے اخراجات",
+    "monthlyPerformance": "ماہانہ کاروباری کارکردگی",
+    "todaySummary": "آج کا خلاصہ",
+    "alerts": "انتباہات",
+    "lowStockAlerts": "کم اسٹاک انتباہات",
+    "maintenanceAlerts": "گاڑی کی دیکھ بھال کی یاددہانی",
+    "paymentReminders": "واجب الادا ادائیگی کی یاددہانی",
+    "pieces": "عدد",
+    "kg": "کلوگرام",
+    "tonnes": "ٹن",
+    "bags": "بوریاں"
+  },
+  "categories": {
+    "green_coconut": "ہرا ناریل",
+    "black_coconut": "کالا ناریل",
+    "full_dry_copra": "مکمل خشک کھوپرا",
+    "half_dry_copra": "آدھا خشک کھوپرا",
+    "without_sulphur_copra": "بغیر سلفر کھوپرا"
+  },
+  "coconut": {
+    "title": "ناریل کاروبار ڈویژن",
+    "subtitle": "ہرے اور کالے ناریل کی خرید و فروخت اور اسٹاک کا انتظام",
+    "newTransaction": "نیا ناریل لین دین",
+    "purchase": "خریداری",
+    "sale": "فروخت",
+    "quantityPieces": "مقدار (عدد)",
+    "unitPrice": "فی عدد قیمت (INR)",
+    "revenue": "ڈویژن آمدنی",
+    "grossProfit": "مجموعی منافع",
+    "netAfterTransport": "نقل و حمل کے بعد خالص منافع"
+  },
+  "copra": {
+    "title": "کھوپرا کاروبار ڈویژن",
+    "subtitle": "مکمل خشک، آدھا خشک اور بغیر سلفر کھوپرا وزن اور نمی کا ریکارڈ",
+    "newTransaction": "نیا کھوپرا لین دین",
+    "weightCalculator": "اسمارٹ وزن کیلکولیٹر",
+    "pricePerKg": "فی کلو قیمت (INR)",
+    "moisturePercent": "نمی میٹر (%)",
+    "qualityGrade": "معیار گریڈ",
+    "bagCount": "بوریاں",
+    "bagWeight": "بوری کا وزن (کلو)",
+    "tonnes": "ٹن",
+    "calculate": "وزن حساب کریں"
+  },
+  "transport": {
+    "title": "نقل و حمل اور گاڑیوں کا انتظام",
+    "subtitle": "گاڑیاں، ڈرائیور، لوڈنگ/ان لوڈنگ وزن اور ٹرپ اخراجات",
+    "newTrip": "نیا ٹرپ درج کریں",
+    "addVehicle": "گاڑی شامل کریں",
+    "addDriver": "ڈرائیور شامل کریں",
+    "vehicles": "گاڑیاں",
+    "drivers": "ڈرائیورز",
+    "trips": "ٹرپس",
+    "pickup": "پک اپ مقام",
+    "delivery": "ڈیلیوری مقام",
+    "loadingWeight": "لوڈنگ وزن (کلو)",
+    "unloadingWeight": "ان لوڈنگ وزن (کلو)",
+    "fuelExpense": "ایندھن کا خرچ",
+    "tollExpense": "ٹول کا خرچ",
+    "maintExpense": "دیکھ بھال کا خرچ",
+    "transportCharge": "ٹرانسپورٹ چارج",
+    "linkedTx": "منسلک کاروباری لین دین",
+    "status": "ڈیلیوری کی حیثیت"
+  },
+  "ai": {
+    "title": "CocoSmart AI انٹیلیجنس سینٹر",
+    "subtitle": "PostgreSQL ڈیٹا پر مبنی مشین لرننگ، OpenCV اور AI اسسٹنٹ",
+    "retrainModels": "AI ماڈلز کو دوبارہ تربیت دیں",
+    "tabs": {
+      "price": "اسمارٹ قیمت کی پیش گوئی",
+      "stock": "اسمارٹ اسٹاک اور طلب",
+      "quality": "AI بصری معیار (OpenCV)",
+      "profit": "AI منافع اور ٹرانسپورٹ تجزیہ",
+      "assistant": "AI بزنس اسسٹنٹ",
+      "recommendations": "اسمارٹ سفارشات",
+      "models": "ماڈل کی کارکردگی اور تاریخ"
+    },
+    "insufficientData": "قابلِ اعتماد پیش گوئی کے لیے ناکافی ڈیٹا",
+    "uploadImage": "ناریل / کھوپرا کی تصویر اپ لوڈ کریں",
+    "analyzeImage": "OpenCV معیار کا تجزیہ چلائیں",
+    "actualMoistureNote": "حقیقی نمی میٹر ریڈنگ (الگ سے درج کریں)",
+    "askPlaceholder": "CocoSmart AI سے پوچھیں (مثلاً 'آج ہم نے کتنے ہرے ناریل بیچے؟')",
+    "askButton": "پوچھیں"
+  },
+  "parties": {
+    "title": "گاہک اور سپلائرز",
+    "subtitle": "تجارتی شراکت دار، واجب الوصول و واجب الادا رقوم",
+    "addParty": "گاہک / سپلائر شامل کریں",
+    "customer": "گاہک",
+    "supplier": "سپلائر",
+    "both": "دونوں",
+    "receivable": "وصول طلب بیلنس",
+    "payable": "واجب الادا بیلنس"
+  },
+  "finance": {
+    "title": "ادائیگیاں، اخراجات اور مالیاتی رپورٹس",
+    "subtitle": "درست منافع و نقصان، PDF اور Excel برآمدات",
+    "recordPayment": "ادائیگی درج کریں",
+    "recordExpense": "خرچ درج کریں",
+    "payments": "ادائیگیاں",
+    "expenses": "اخراجات",
+    "pnlReport": "منافع اور نقصان کا بیان"
+  },
+  "admin": {
+    "title": "انتظامیہ، آڈٹ لاگز اور بیک اپ",
+    "subtitle": "صارف کے کردار، آڈٹ ہسٹری اور محفوظ بیک اپ",
+    "users": "صارف اکاؤنٹس",
+    "auditLogs": "آڈٹ ہسٹری",
+    "backupRestore": "بیک اپ اور بحالی",
+    "downloadBackup": "JSON بیک اپ ڈاؤن لوڈ",
+    "restoreBackup": "JSON سے بحال کریں"
+  },
+  "public": {
+    "tagline": "سمارٹ ناریل کاروبار کے لیے ذہین حل",
+    "nav": {
+      "home": "ہوم",
+      "about": "ہمارے بارے میں",
+      "products": "مصنوعات",
+      "services": "ہماری خدمات",
+      "ai": "CocoSmart AI",
+      "contact": "رابطہ کریں",
+      "enquire": "استفسار کریں",
+      "portalLogin": "پورٹل لاگ ان",
+      "openPortal": "مینجمنٹ پورٹل"
+    },
+    "hero": {
+      "heading": "ناریل کے کاروبار کے مستقبل کی تعمیر",
+      "subheading": "سمارٹ ناریل خریداری، کھوپرا انتظام، پروسیسنگ، ٹرانسپورٹ اور AI کاروباری ذہانت دریافت کریں۔",
+      "ctaExplore": "ہمارا کاروبار دیکھیں",
+      "ctaAi": "CocoSmart AI دیکھیں"
+    },
+    "about": {
+      "badge": "CocoSmart کا تعارف",
+      "title": "مربوط ناریل زراعت، کھوپرا پروسیسنگ اور AI ذہانت",
+      "intro": "CocoSmart ناریل سورسنگ، علیحدہ کھوپرا درجہ بندی، ٹرانسپورٹ اور ڈیٹا بیس پر مبنی AI تجزیہ کو یکجا کرتا ہے۔"
+    },
+    "catalog": {
+      "available": "دستیاب ہے",
+      "onEnquiry": "استفسار پر"
+    },
+    "actions": {
+      "viewProduct": "تفصیل دیکھیں",
+      "viewAllProducts": "تمام 5 اقسام دیکھیں",
+      "learnAboutUs": "کمپنی پروفائل",
+      "publicWebsite": "پبلک ویب سائٹ",
+      "backToWebsite": "ویب سائٹ پر واپس جائیں"
+    },
+    "sections": {
+      "coconutShowcaseTitle": "ناریل مصنوعات",
+      "copraShowcaseTitle": "کھوپرا مصنوعات",
+      "capabilitiesTitle": "اہم کاروباری صلاحیتیں",
+      "aiTechTitle": "AI پر مبنی زرعی ذہانت",
+      "qualityTitle": "معیار کی یقین دہانی اور شفاف اکاؤنٹنگ",
+      "logisticsTitle": "ٹرانسپورٹ اور لاجسٹکس",
+      "whyTitle": "CocoSmart کیوں منتخب کریں"
+    },
+    "products": {
+      "greenShort": "تھوک ترسیل کے لیے عدد کے حساب سے تازہ سبز ناریل۔",
+      "blackShort": "تجارت اور کھوپرا پروسیسنگ کے لیے پختہ سیاہ ناریل۔",
+      "fullDryShort": "کلوگرام، ٹن اور بوریوں میں مکمل خشک کھوپرا۔",
+      "halfDryShort": "نمی کے ریکارڈ کے ساتھ نیم خشک کھوپرا۔",
+      "noSulphurShort": "سلفر کے بغیر علیحدہ کھاتے میں قدرتی کھوپرا۔"
+    },
+    "footer": {
+      "description": "ناریل اور کھوپرا تجارت، ٹرانسپورٹ اور مشین لرننگ تجزیہ کا مربوط پلیٹ فارم۔",
+      "company": "کارپوریٹ لنکس",
+      "products": "ناریل اور کھوپرا شعبے",
+      "contactDetails": "کاروباری رابطہ"
+    }
+  }
+}

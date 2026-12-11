@@ -1,0 +1,233 @@
+{
+  "app": {
+    "name": "CocoSmart",
+    "tagline": "AI-संचालित नारियल और खोपरा व्यवसाय प्रबंधन प्रणाली",
+    "currency": "INR",
+    "loading": "लोड हो रहा है...",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "close": "बंद करें",
+    "submit": "जमा करें",
+    "search": "खोजें...",
+    "filter": "फ़िल्टर",
+    "exportCsv": "CSV निर्यात",
+    "exportPdf": "PDF निर्यात",
+    "exportExcel": "Excel निर्यात",
+    "invoicePdf": "चालान PDF",
+    "actions": "कार्रवाई",
+    "noData": "डेटाबेस में अभी कोई रिकॉर्ड नहीं है।",
+    "emptyStateHint": "लाइव एनालिटिक्स और AI अनुमान देखने के लिए अपना पहला लेनदेन जोड़ें।",
+    "lightTheme": "लाइट मोड",
+    "darkTheme": "डार्क मोड",
+    "logout": "लॉग आउट",
+    "language": "भाषा"
+  },
+  "badges": {
+    "actual": "वास्तविक व्यवसाय डेटा",
+    "calculated": "गणना किया गया परिणाम",
+    "aiEstimate": "AI-जनित अनुमान",
+    "aiRecommendation": "AI सुझाव"
+  },
+  "nav": {
+    "dashboard": "मालिक डैशबोर्ड",
+    "aiCenter": "AI इंटेलिजेंस सेंटर",
+    "coconut": "नारियल व्यवसाय",
+    "copra": "खोपरा व्यवसाय",
+    "transport": "परिवहन प्रबंधन",
+    "parties": "ग्राहक और आपूर्तिकर्ता",
+    "finance": "भुगतान, व्यय और लाभ-हानि",
+    "batches": "बैच QR ट्रेसबिलिटी",
+    "admin": "प्रशासन, ऑडिट और बैकअप"
+  },
+  "auth": {
+    "title": "CocoSmart में साइन इन करें",
+    "subtitle": "व्यावसायिक नारियल, खोपरा और परिवहन इंटेलिजेंस प्लेटफ़ॉर्म",
+    "username": "उपयोगकर्ता नाम या ईमेल",
+    "password": "पासवर्ड",
+    "signIn": "साइन इन करें",
+    "demoAccounts": "डेमो भूमिका खाते",
+    "invalidCredentials": "अमान्य उपयोगकर्ता नाम या पासवर्ड"
+  },
+  "dashboard": {
+    "title": "व्यवसाय स्वामी डैशबोर्ड",
+    "subtitle": "नारियल, खोपरा और परिवहन विभागों का वास्तविक समय अवलोकन",
+    "coconutRevenue": "कुल नारियल राजस्व",
+    "copraRevenue": "कुल खोपरा राजस्व",
+    "totalRevenue": "कुल व्यवसाय राजस्व",
+    "totalExpenses": "कुल खर्च और COGS",
+    "netProfit": "शुद्ध व्यवसाय लाभ",
+    "coconutStock": "नारियल स्टॉक",
+    "copraStock": "खोपरा स्टॉक",
+    "pendingReceivables": "बकाया ग्राहक भुगतान",
+    "pendingPayables": "बकाया आपूर्तिकर्ता भुगतान",
+    "transportExpenses": "परिवहन खर्च",
+    "monthlyPerformance": "मासिक व्यवसाय प्रदर्शन",
+    "todaySummary": "आज का सारांश",
+    "alerts": "परिचालन अलर्ट",
+    "lowStockAlerts": "कम स्टॉक अलर्ट",
+    "maintenanceAlerts": "वाहन रखरखाव अनुस्मारक",
+    "paymentReminders": "बकाया भुगतान अनुस्मारक",
+    "pieces": "नग",
+    "kg": "किग्रा",
+    "tonnes": "टन",
+    "bags": "बोरी"
+  },
+  "categories": {
+    "green_coconut": "हरा नारियल",
+    "black_coconut": "काला नारियल",
+    "full_dry_copra": "पूर्ण सूखा खोपरा",
+    "half_dry_copra": "आधा सूखा खोपरा",
+    "without_sulphur_copra": "बिना सल्फर खोपरा"
+  },
+  "coconut": {
+    "title": "नारियल व्यवसाय विभाग",
+    "subtitle": "हरा और काला नारियल खरीद, बिक्री, स्टॉक और मार्जिन प्रबंधन",
+    "newTransaction": "नया नारियल लेनदेन",
+    "purchase": "खरीद",
+    "sale": "बिक्री",
+    "quantityPieces": "मात्रा (नग)",
+    "unitPrice": "प्रति नग मूल्य (INR)",
+    "revenue": "विभाग राजस्व",
+    "grossProfit": "सकल लाभ",
+    "netAfterTransport": "परिवहन के बाद शुद्ध लाभ"
+  },
+  "copra": {
+    "title": "नारियल खोपरा व्यवसाय विभाग",
+    "subtitle": "पूर्ण सूखा, आधा सूखा और बिना सल्फर खोपरा किग्रा, टन, बोरी और नमी रिकॉर्ड",
+    "newTransaction": "नया खोपरा लेनदेन",
+    "weightCalculator": "स्मार्ट वजन कैलकुलेटर",
+    "pricePerKg": "प्रति किग्रा मूल्य (INR)",
+    "moisturePercent": "नमी मीटर (%)",
+    "qualityGrade": "गुणवत्ता ग्रेड",
+    "bagCount": "बोरियां",
+    "bagWeight": "बोरी वजन (किग्रा)",
+    "tonnes": "टन",
+    "calculate": "वजन गणना करें"
+  },
+  "transport": {
+    "title": "परिवहन और फ्लीट प्रबंधन",
+    "subtitle": "वाहन, चालक, लोडिंग/अनलोडिंग वजन और नारियल/खोपरा से जुड़े यात्रा खर्च",
+    "newTrip": "नई यात्रा दर्ज करें",
+    "addVehicle": "वाहन जोड़ें",
+    "addDriver": "चालक जोड़ें",
+    "vehicles": "वाहन",
+    "drivers": "चालक",
+    "trips": "यात्राएं",
+    "pickup": "पिकअप स्थान",
+    "delivery": "डिलीवरी स्थान",
+    "loadingWeight": "लोडिंग वजन (किग्रा)",
+    "unloadingWeight": "अनलोडिंग वजन (किग्रा)",
+    "fuelExpense": "ईंधन खर्च",
+    "tollExpense": "टोल खर्च",
+    "maintExpense": "रखरखाव खर्च",
+    "transportCharge": "परिवहन शुल्क",
+    "linkedTx": "संबद्ध व्यापार लेनदेन",
+    "status": "डिलीवरी स्थिति"
+  },
+  "ai": {
+    "title": "CocoSmart AI इंटेलिजेंस सेंटर",
+    "subtitle": "PostgreSQL डेटा पर वास्तविक मशीन लर्निंग, OpenCV और संवादात्मक विश्लेषण",
+    "retrainModels": "AI मॉडल पुनः प्रशिक्षित करें",
+    "tabs": {
+      "price": "स्मार्ट मूल्य पूर्वानुमान",
+      "stock": "स्मार्ट स्टॉक और मांग",
+      "quality": "AI दृश्य गुणवत्ता (OpenCV)",
+      "profit": "AI लाभ और परिवहन विश्लेषण",
+      "assistant": "AI व्यवसाय सहायक",
+      "recommendations": "स्मार्ट सुझाव",
+      "models": "मॉडल प्रदर्शन और इतिहास"
+    },
+    "insufficientData": "विश्वसनीय पूर्वानुमान के लिए अपर्याप्त डेटा",
+    "uploadImage": "नारियल / खोपरा फोटो अपलोड करें",
+    "analyzeImage": "OpenCV गुणवत्ता विश्लेषण चलाएं",
+    "actualMoistureNote": "वास्तविक नमी-मीटर रीडिंग (अलग से दर्ज करें)",
+    "askPlaceholder": "CocoSmart AI से पूछें (जैसे 'आज हमने कितने हरे नारियल बेचे?')",
+    "askButton": "पूछें"
+  },
+  "parties": {
+    "title": "ग्राहक और आपूर्तिकर्ता",
+    "subtitle": "व्यापारिक साझेदार, बकाया प्राप्य, देय और खाता बही",
+    "addParty": "ग्राहक / आपूर्तिकर्ता जोड़ें",
+    "customer": "ग्राहक",
+    "supplier": "आपूर्तिकर्ता",
+    "both": "दोनों",
+    "receivable": "प्राप्य शेष",
+    "payable": "देय शेष"
+  },
+  "finance": {
+    "title": "भुगतान, व्यय और वित्तीय रिपोर्ट",
+    "subtitle": "दोहरी गिनती के बिना सटीक लाभ-हानि, PDF और Excel निर्यात",
+    "recordPayment": "भुगतान दर्ज करें",
+    "recordExpense": "खर्च दर्ज करें",
+    "payments": "भुगतान",
+    "expenses": "खर्च",
+    "pnlReport": "लाभ और हानि विवरण"
+  },
+  "admin": {
+    "title": "प्रशासन, ऑडिट लॉग और बैकअप",
+    "subtitle": "उपयोगकर्ता भूमिकाएं, ऑडिट इतिहास और सुरक्षित बैकअप/पुनर्स्थापना",
+    "users": "उपयोगकर्ता खाते",
+    "auditLogs": "ऑडिट इतिहास",
+    "backupRestore": "बैकअप और रिस्टोर",
+    "downloadBackup": "JSON बैकअप डाउनलोड करें",
+    "restoreBackup": "JSON से रिस्टोर करें"
+  },
+  "public": {
+    "tagline": "स्मार्ट नारियल व्यवसाय के लिए आधुनिक समाधान",
+    "nav": {
+      "home": "होम",
+      "about": "हमारे बारे में",
+      "products": "उत्पाद",
+      "services": "हमारी सेवाएँ",
+      "ai": "CocoSmart AI",
+      "contact": "संपर्क करें",
+      "enquire": "पूछताछ करें",
+      "portalLogin": "पोर्टल लॉगिन",
+      "openPortal": "प्रबंधन पोर्टल"
+    },
+    "hero": {
+      "heading": "नारियल व्यवसाय के भविष्य का विकास",
+      "subheading": "स्मार्ट नारियल खरीद, खोपरा प्रबंधन, प्रसंस्करण, परिवहन और एआई-संचालित व्यावसायिक बुद्धिमत्ता का अनुभव करें।",
+      "ctaExplore": "हमारा व्यवसाय देखें",
+      "ctaAi": "CocoSmart AI जानें"
+    },
+    "about": {
+      "badge": "CocoSmart परिचय",
+      "title": "एकीकृत नारियल कृषि, खोपरा प्रसंस्करण और एआई बुद्धिमत्ता",
+      "intro": "CocoSmart नारियल सोर्सिंग, पृथक खोपरा ग्रेडिंग, परिवहन और डेटाबेस-आधारित AI विश्लेषण को जोड़ता है।"
+    },
+    "catalog": {
+      "available": "स्टॉक उपलब्ध",
+      "onEnquiry": "पूछताछ पर उपलब्ध"
+    },
+    "actions": {
+      "viewProduct": "उत्पाद देखें",
+      "viewAllProducts": "सभी 5 श्रेणियाँ देखें",
+      "learnAboutUs": "कंपनी प्रोफ़ाइल",
+      "publicWebsite": "सार्वजनिक वेबसाइट",
+      "backToWebsite": "कॉर्पोरेट वेबसाइट पर लौटें"
+    },
+    "sections": {
+      "coconutShowcaseTitle": "नारियल उत्पाद प्रदर्शनी",
+      "copraShowcaseTitle": "खोपरा उत्पाद प्रदर्शनी",
+      "capabilitiesTitle": "मुख्य व्यावसायिक क्षमताएँ",
+      "aiTechTitle": "AI-संचालित कृषि बुद्धिमत्ता",
+      "qualityTitle": "गुणवत्ता आश्वासन और पारदर्शी लेखांकन",
+      "logisticsTitle": "परिवहन और फ्लीट लॉजिस्टिक्स",
+      "whyTitle": "CocoSmart क्यों चुनें"
+    },
+    "products": {
+      "greenShort": "थोक वितरण के लिए सटीक गिनती बैचों में ताज़ा हरा नारियल।",
+      "blackShort": "व्यापार और खोपरा प्रसंस्करण के लिए वर्गीकृत परिपक्व काला नारियल।",
+      "fullDryShort": "किलोग्राम, टन और बैग में ट्रैक किया गया पूर्ण सूखा खोपरा।",
+      "halfDryShort": "नमी लॉग के साथ प्रबंधित अर्ध-सूखा खोपरा लॉट।",
+      "noSulphurShort": "बिना सल्फर के अलग खाते में सुरक्षित प्राकृतिक खोपरा।"
+    },
+    "footer": {
+      "description": "व्यापार संचालन, परिवहन और मशीन लर्निंग विश्लेषण वाला वास्तविक नारियल-खोपरा मंच।",
+      "company": "कॉर्पोरेट नेविगेशन",
+      "products": "नारियल व खोपरा विभाग",
+      "contactDetails": "व्यावसायिक संपर्क"
+    }
+  }
+}

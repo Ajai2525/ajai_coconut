@@ -1,0 +1,233 @@
+{
+  "app": {
+    "name": "CocoSmart",
+    "tagline": "AI-ਆਧਾਰਿਤ ਨਾਰੀਅਲ ਅਤੇ ਖੋਪਰਾ ਵਪਾਰ ਪ੍ਰਬੰਧਨ ਸਿਸਟਮ",
+    "currency": "INR",
+    "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+    "save": "ਸੰਭਾਲੋ",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "close": "ਬੰਦ ਕਰੋ",
+    "submit": "ਜਮ੍ਹਾਂ ਕਰੋ",
+    "search": "ਖੋਜੋ...",
+    "filter": "ਫਿਲਟਰ",
+    "exportCsv": "CSV ਨਿਰਯਾਤ",
+    "exportPdf": "PDF ਨਿਰਯਾਤ",
+    "exportExcel": "Excel ਨਿਰਯਾਤ",
+    "invoicePdf": "ਬਿੱਲ PDF",
+    "actions": "ਕਾਰਵਾਈਆਂ",
+    "noData": "ਡੇਟਾਬੇਸ ਵਿੱਚ ਅਜੇ ਕੋਈ ਰਿਕਾਰਡ ਨਹੀਂ ਹੈ।",
+    "emptyStateHint": "ਲਾਈਵ ਵਿਸ਼ਲੇਸ਼ਣ ਅਤੇ AI ਭਵਿੱਖਬਾਣੀ ਦੇਖਣ ਲਈ ਆਪਣਾ ਪਹਿਲਾ ਲੈਣ-ਦੇਣ ਸ਼ਾਮਲ ਕਰੋ।",
+    "lightTheme": "ਲਾਈਟ ਮੋਡ",
+    "darkTheme": "ਡਾਰਕ ਮੋਡ",
+    "logout": "ਸਾਈਨ ਆਉਟ",
+    "language": "ਭਾਸ਼ਾ"
+  },
+  "badges": {
+    "actual": "ਅਸਲ ਵਪਾਰ ਡੇਟਾ",
+    "calculated": "ਗਿਣਿਆ ਨਤੀਜਾ",
+    "aiEstimate": "AI ਅਨੁਮਾਨ",
+    "aiRecommendation": "AI ਸਿਫ਼ਾਰਸ਼"
+  },
+  "nav": {
+    "dashboard": "ਮਾਲਕ ਡੈਸ਼ਬੋਰਡ",
+    "aiCenter": "AI ਇੰਟੈਲੀਜੈਂਸ ਸੈਂਟਰ",
+    "coconut": "ਨਾਰੀਅਲ ਵਪਾਰ",
+    "copra": "ਖੋਪਰਾ ਵਪਾਰ",
+    "transport": "ਆਵਾਜਾਈ ਪ੍ਰਬੰਧਨ",
+    "parties": "ਗਾਹਕ ਅਤੇ ਸਪਲਾਇਰ",
+    "finance": "ਭੁਗਤਾਨ, ਖਰਚੇ ਅਤੇ ਲਾਭ-ਹਾਨੀ",
+    "batches": "ਬੈਚ QR ਟ੍ਰੇਸੇਬਿਲਟੀ",
+    "admin": "ਪ੍ਰਸ਼ਾਸਨ, ਆਡਿਟ ਅਤੇ ਬੈਕਅੱਪ"
+  },
+  "auth": {
+    "title": "CocoSmart ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰੋ",
+    "subtitle": "ਨਾਰੀਅਲ, ਖੋਪਰਾ ਅਤੇ ਆਵਾਜਾਈ ਇੰਟੈਲੀਜੈਂਸ ਪਲੇਟਫਾਰਮ",
+    "username": "ਯੂਜ਼ਰਨੇਮ ਜਾਂ ਈਮੇਲ",
+    "password": "ਪਾਸਵਰਡ",
+    "signIn": "ਸਾਈਨ ਇਨ",
+    "demoAccounts": "ਡੈਮੋ ਖਾਤੇ",
+    "invalidCredentials": "ਗਲਤ ਯੂਜ਼ਰਨੇਮ ਜਾਂ ਪਾਸਵਰਡ"
+  },
+  "dashboard": {
+    "title": "ਵਪਾਰ ਮਾਲਕ ਡੈਸ਼ਬੋਰਡ",
+    "subtitle": "ਨਾਰੀਅਲ, ਖੋਪਰਾ ਅਤੇ ਆਵਾਜਾਈ ਵਿਭਾਗਾਂ ਦਾ ਲਾਈਵ ਵੇਰਵਾ",
+    "coconutRevenue": "ਕੁੱਲ ਨਾਰੀਅਲ ਆਮਦਨ",
+    "copraRevenue": "ਕੁੱਲ ਖੋਪਰਾ ਆਮਦਨ",
+    "totalRevenue": "ਕੁੱਲ ਵਪਾਰ ਆਮਦਨ",
+    "totalExpenses": "ਕੁੱਲ ਖਰਚੇ ਅਤੇ COGS",
+    "netProfit": "ਸ਼ੁੱਧ ਲਾਭ",
+    "coconutStock": "ਨਾਰੀਅਲ ਸਟਾਕ",
+    "copraStock": "ਖੋਪਰਾ ਸਟਾਕ",
+    "pendingReceivables": "ਬਕਾਇਆ ਗਾਹਕ ਭੁਗਤਾਨ",
+    "pendingPayables": "ਬਕਾਇਆ ਸਪਲਾਇਰ ਭੁਗਤਾਨ",
+    "transportExpenses": "ਆਵਾਜਾਈ ਖਰਚੇ",
+    "monthlyPerformance": "ਮਾਸਿਕ ਵਪਾਰ ਪ੍ਰਦਰਸ਼ਨ",
+    "todaySummary": "ਅੱਜ ਦਾ ਸਾਰ",
+    "alerts": "ਚੇਤਾਵਨੀਆਂ",
+    "lowStockAlerts": "ਘੱਟ ਸਟਾਕ ਚੇਤਾਵਨੀਆਂ",
+    "maintenanceAlerts": "ਵਾਹਨ ਰੱਖ-ਰਖਾਅ ਯਾਦ-ਦਹਾਨੀ",
+    "paymentReminders": "ਬਕਾਇਆ ਭੁਗਤਾਨ ਯਾਦ-ਦਹਾਨੀ",
+    "pieces": "ਨਗ",
+    "kg": "ਕਿਲੋ",
+    "tonnes": "ਟਨ",
+    "bags": "ਬੋਰੀਆਂ"
+  },
+  "categories": {
+    "green_coconut": "ਹਰਾ ਨਾਰੀਅਲ",
+    "black_coconut": "ਕਾਲਾ ਨਾਰੀਅਲ",
+    "full_dry_copra": "ਪੂਰਾ ਸੁੱਕਾ ਖੋਪਰਾ",
+    "half_dry_copra": "ਅੱਧਾ ਸੁੱਕਾ ਖੋਪਰਾ",
+    "without_sulphur_copra": "ਬਿਨਾਂ ਸਲਫਰ ਖੋਪਰਾ"
+  },
+  "coconut": {
+    "title": "ਨਾਰੀਅਲ ਵਪਾਰ ਵਿਭਾਗ",
+    "subtitle": "ਹਰੇ ਅਤੇ ਕਾਲੇ ਨਾਰੀਅਲ ਦੀ ਖਰੀਦ, ਵਿਕਰੀ ਅਤੇ ਸਟਾਕ ਪ੍ਰਬੰਧਨ",
+    "newTransaction": "ਨਵਾਂ ਨਾਰੀਅਲ ਲੈਣ-ਦੇਣ",
+    "purchase": "ਖਰੀਦ",
+    "sale": "ਵਿਕਰੀ",
+    "quantityPieces": "ਮਾਤਰਾ (ਨਗ)",
+    "unitPrice": "ਪ੍ਰਤੀ ਨਗ ਕੀਮਤ (INR)",
+    "revenue": "ਵਿਭਾਗ ਆਮਦਨ",
+    "grossProfit": "ਕੁੱਲ ਲਾਭ",
+    "netAfterTransport": "ਆਵਾਜਾਈ ਤੋਂ ਬਾਅਦ ਸ਼ੁੱਧ ਲਾਭ"
+  },
+  "copra": {
+    "title": "ਖੋਪਰਾ ਵਪਾਰ ਵਿਭਾਗ",
+    "subtitle": "ਪੂਰਾ ਸੁੱਕਾ, ਅੱਧਾ ਸੁੱਕਾ ਅਤੇ ਬਿਨਾਂ ਸਲਫਰ ਖੋਪਰਾ ਵਜ਼ਨ ਅਤੇ ਨਮੀ ਰਿਕਾਰਡ",
+    "newTransaction": "ਨਵਾਂ ਖੋਪਰਾ ਲੈਣ-ਦੇਣ",
+    "weightCalculator": "ਸਮਾਰਟ ਵਜ਼ਨ ਕੈਲਕੁਲੇਟਰ",
+    "pricePerKg": "ਪ੍ਰਤੀ ਕਿਲੋ ਰੇਟ (INR)",
+    "moisturePercent": "ਨਮੀ ਮੀਟਰ (%)",
+    "qualityGrade": "ਗੁਣਵੱਤਾ ਗ੍ਰੇਡ",
+    "bagCount": "ਬੋਰੀਆਂ",
+    "bagWeight": "ਬੋਰੀ ਵਜ਼ਨ (ਕਿਲੋ)",
+    "tonnes": "ਟਨ",
+    "calculate": "ਵਜ਼ਨ ਗਿਣੋ"
+  },
+  "transport": {
+    "title": "ਆਵਾਜਾਈ ਅਤੇ ਫਲੀਟ ਪ੍ਰਬੰਧਨ",
+    "subtitle": "ਵਾਹਨ, ਡਰਾਈਵਰ, ਲੋਡਿੰਗ/ਅਨਲੋਡਿੰਗ ਵਜ਼ਨ ਅਤੇ ਟ੍ਰਿਪ ਖਰਚੇ",
+    "newTrip": "ਨਵੀਂ ਯਾਤਰਾ ਦਰਜ ਕਰੋ",
+    "addVehicle": "ਵਾਹਨ ਸ਼ਾਮਲ ਕਰੋ",
+    "addDriver": "ਡਰਾਈਵਰ ਸ਼ਾਮਲ ਕਰੋ",
+    "vehicles": "ਵਾਹਨ",
+    "drivers": "ਡਰਾਈਵਰ",
+    "trips": "ਯਾਤਰਾਵਾਂ",
+    "pickup": "ਪਿਕਅੱਪ ਸਥਾਨ",
+    "delivery": "ਡਿਲੀਵਰੀ ਸਥਾਨ",
+    "loadingWeight": "ਲੋਡਿੰਗ ਵਜ਼ਨ (ਕਿਲੋ)",
+    "unloadingWeight": "ਅਨਲੋਡਿੰਗ ਵਜ਼ਨ (ਕਿਲੋ)",
+    "fuelExpense": "ਤੇਲ ਖਰਚਾ",
+    "tollExpense": "ਟੋਲ ਖਰਚਾ",
+    "maintExpense": "ਮੁਰੰਮਤ ਖਰਚਾ",
+    "transportCharge": "ਆਵਾਜਾਈ ਕਿਰਾਇਆ",
+    "linkedTx": "ਜੁੜਿਆ ਲੈਣ-ਦੇਣ",
+    "status": "ਡਿਲੀਵਰੀ ਸਥਿਤੀ"
+  },
+  "ai": {
+    "title": "CocoSmart AI ਇੰਟੈਲੀਜੈਂਸ ਸੈਂਟਰ",
+    "subtitle": "PostgreSQL ਡੇਟਾ ਉੱਤੇ ਮਸ਼ੀਨ ਲਰਨਿੰਗ, OpenCV ਅਤੇ AI ਸਹਾਇਕ",
+    "retrainModels": "AI ਮਾਡਲਾਂ ਨੂੰ ਮੁੜ-ਸਿਖਲਾਈ ਦਿਓ",
+    "tabs": {
+      "price": "ਸਮਾਰਟ ਕੀਮਤ ਭਵਿੱਖਬਾਣੀ",
+      "stock": "ਸਮਾਰਟ ਸਟਾਕ ਅਤੇ ਮੰਗ",
+      "quality": "AI ਗੁਣਵੱਤਾ ਵਿਸ਼ਲੇਸ਼ਣ (OpenCV)",
+      "profit": "AI ਲਾਭ ਅਤੇ ਆਵਾਜਾਈ ਵਿਸ਼ਲੇਸ਼ਣ",
+      "assistant": "AI ਵਪਾਰ ਸਹਾਇਕ",
+      "recommendations": "ਸਮਾਰਟ ਸਿਫ਼ਾਰਸ਼ਾਂ",
+      "models": "ਮਾਡਲ ਪ੍ਰਦਰਸ਼ਨ ਅਤੇ ਇਤਿਹਾਸ"
+    },
+    "insufficientData": "ਭਰੋਸੇਯੋਗ ਭਵਿੱਖਬਾਣੀ ਲਈ ਲੋੜੀਂਦਾ ਡੇਟਾ ਨਹੀਂ ਹੈ",
+    "uploadImage": "ਨਾਰੀਅਲ / ਖੋਪਰੇ ਦੀ ਫੋਟੋ ਅਪਲੋਡ ਕਰੋ",
+    "analyzeImage": "OpenCV ਗੁਣਵੱਤਾ ਜਾਂਚ ਚਲਾਓ",
+    "actualMoistureNote": "ਅਸਲ ਨਮੀ-ਮੀਟਰ ਰੀਡਿੰਗ (ਵੱਖਰੇ ਤੌਰ 'ਤੇ ਦਰਜ ਕਰੋ)",
+    "askPlaceholder": "CocoSmart AI ਨੂੰ ਪੁੱਛੋ (ਜਿਵੇਂ 'ਅੱਜ ਅਸੀਂ ਕਿੰਨੇ ਹਰੇ ਨਾਰੀਅਲ ਵੇਚੇ?')",
+    "askButton": "ਪੁੱਛੋ"
+  },
+  "parties": {
+    "title": "ਗਾਹਕ ਅਤੇ ਸਪਲਾਇਰ",
+    "subtitle": "ਵਪਾਰਕ ਭਾਈਵਾਲ, ਬਕਾਇਆ ਰਕਮਾਂ ਅਤੇ ਖਾਤਾ",
+    "addParty": "ਗਾਹਕ / ਸਪਲਾਇਰ ਸ਼ਾਮਲ ਕਰੋ",
+    "customer": "ਗਾਹਕ",
+    "supplier": "ਸਪਲਾਇਰ",
+    "both": "ਦੋਵੇਂ",
+    "receivable": "ਲੈਣ ਵਾਲੀ ਰਕਮ",
+    "payable": "ਦੇਣ ਵਾਲੀ ਰਕਮ"
+  },
+  "finance": {
+    "title": "ਭੁਗਤਾਨ, ਖਰਚੇ ਅਤੇ ਵਿੱਤੀ ਰਿਪੋਰਟਾਂ",
+    "subtitle": "ਸਹੀ ਲਾਭ-ਹਾਨੀ ਬਿਆਨ, PDF ਅਤੇ Excel ਨਿਰਯਾਤ",
+    "recordPayment": "ਭੁਗਤਾਨ ਦਰਜ ਕਰੋ",
+    "recordExpense": "ਖਰਚਾ ਦਰਜ ਕਰੋ",
+    "payments": "ਭੁਗਤਾਨ",
+    "expenses": "ਖਰਚੇ",
+    "pnlReport": "ਲਾਭ ਅਤੇ ਹਾਨੀ ਰਿਪੋਰਟ"
+  },
+  "admin": {
+    "title": "ਪ੍ਰਸ਼ਾਸਨ, ਆਡਿਟ ਲੌਗ ਅਤੇ ਬੈਕਅੱਪ",
+    "subtitle": "ਯੂਜ਼ਰ ਖਾਤੇ, ਆਡਿਟ ਇਤਿਹਾਸ ਅਤੇ ਸੁਰੱਖਿਅਤ ਬੈਕਅੱਪ",
+    "users": "ਯੂਜ਼ਰ ਖਾਤੇ",
+    "auditLogs": "ਆਡਿਟ ਇਤਿਹਾਸ",
+    "backupRestore": "ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ",
+    "downloadBackup": "JSON ਬੈਕਅੱਪ ਡਾਊਨਲੋਡ",
+    "restoreBackup": "JSON ਤੋਂ ਰੀਸਟੋਰ ਕਰੋ"
+  },
+  "public": {
+    "tagline": "ਸਮਾਰਟ ਨਾਰੀਅਲ ਵਪਾਰ ਲਈ ਆਧੁਨਿਕ ਹੱਲ",
+    "nav": {
+      "home": "ਹੋਮ",
+      "about": "ਸਾਡੇ ਬਾਰੇ",
+      "products": "ਉਤਪਾਦ",
+      "services": "ਸਾਡੀਆਂ ਸੇਵਾਵਾਂ",
+      "ai": "CocoSmart AI",
+      "contact": "ਸੰਪਰਕ ਕਰੋ",
+      "enquire": "ਪੁੱਛਗਿੱਛ",
+      "portalLogin": "ਪੋਰਟਲ ਲੌਗਇਨ",
+      "openPortal": "ਮੈਨੇਜਮੈਂਟ ਪੋਰਟਲ"
+    },
+    "hero": {
+      "heading": "ਨਾਰੀਅਲ ਵਪਾਰ ਦੇ ਭਵਿੱਖ ਨੂੰ ਵਧਾਉਣਾ",
+      "subheading": "ਸਮਾਰਟ ਨਾਰੀਅਲ ਖਰੀਦ, ਖੋਪਰਾ ਪ੍ਰਬੰਧਨ, ਪ੍ਰੋਸੈਸਿੰਗ, ਟਰਾਂਸਪੋਰਟ ਅਤੇ AI ਵਪਾਰਕ ਸੂਝ ਦੀ ਪੜਚੋਲ ਕਰੋ।",
+      "ctaExplore": "ਸਾਡਾ ਵਪਾਰ ਵੇਖੋ",
+      "ctaAi": "CocoSmart AI ਵੇਖੋ"
+    },
+    "about": {
+      "badge": "CocoSmart ਬਾਰੇ",
+      "title": "ਏਕੀਕ੍ਰਿਤ ਨਾਰੀਅਲ ਖੇਤੀ, ਖੋਪਰਾ ਪ੍ਰੋਸੈਸਿੰਗ ਅਤੇ AI ਸੂਝ",
+      "intro": "CocoSmart ਨਾਰੀਅਲ ਖਰੀਦ, ਵੱਖਰੀ ਖੋਪਰਾ ਗ੍ਰੇਡਿੰਗ, ਟਰਾਂਸਪੋਰਟ ਅਤੇ ਡਾਟਾਬੇਸ-ਆਧਾਰਿਤ AI ਵਿਸ਼ਲੇਸ਼ਣ ਨੂੰ ਜੋੜਦਾ ਹੈ।"
+    },
+    "catalog": {
+      "available": "ਉਪਲਬਧ",
+      "onEnquiry": "ਪੁੱਛਗਿੱਛ ਤੇ"
+    },
+    "actions": {
+      "viewProduct": "ਉਤਪਾਦ ਵੇਖੋ",
+      "viewAllProducts": "ਸਾਰੀਆਂ 5 ਸ਼੍ਰੇਣੀਆਂ",
+      "learnAboutUs": "ਕੰਪਨੀ ਪ੍ਰੋਫਾਈਲ",
+      "publicWebsite": "ਜਨਤਕ ਵੈੱਬਸਾਈਟ",
+      "backToWebsite": "ਵੈੱਬਸਾਈਟ ਤੇ ਵਾਪਸ ਜਾਓ"
+    },
+    "sections": {
+      "coconutShowcaseTitle": "ਨਾਰੀਅਲ ਉਤਪਾਦ",
+      "copraShowcaseTitle": "ਖੋਪਰਾ ਉਤਪਾਦ",
+      "capabilitiesTitle": "ਮੁੱਖ ਵਪਾਰਕ ਸਮਰੱਥਾਵਾਂ",
+      "aiTechTitle": "AI-ਆਧਾਰਿਤ ਖੇਤੀਬਾੜੀ ਸੂਝ",
+      "qualityTitle": "ਗੁਣਵੱਤਾ ਭਰੋਸਾ ਅਤੇ ਪਾਰਦਰਸ਼ੀ ਲੇਖਾ",
+      "logisticsTitle": "ਟਰਾਂਸਪੋਰਟ ਅਤੇ ਲੌਜਿਸਟਿਕਸ",
+      "whyTitle": "CocoSmart ਕਿਉਂ ਚੁਣੋ"
+    },
+    "products": {
+      "greenShort": "ਥੋਕ ਸਪਲਾਈ ਲਈ ਗਿਣਤੀ ਅਨੁਸਾਰ ਤਾਜ਼ੇ ਹਰੇ ਨਾਰੀਅਲ।",
+      "blackShort": "ਵਪਾਰ ਅਤੇ ਖੋਪਰਾ ਪ੍ਰੋਸੈਸਿੰਗ ਲਈ ਪੱਕੇ ਕਾਲੇ ਨਾਰੀਅਲ।",
+      "fullDryShort": "ਕਿਲੋ, ਟਨ ਅਤੇ ਬੋਰੀਆਂ ਵਿੱਚ ਟਰੈਕ ਕੀਤਾ ਪੂਰਾ ਸੁੱਕਾ ਖੋਪਰਾ।",
+      "halfDryShort": "ਨਮੀ ਰਿਕਾਰਡ ਨਾਲ ਪ੍ਰਬੰਧਿਤ ਅੱਧ-ਸੁੱਕਾ ਖੋਪਰਾ।",
+      "noSulphurShort": "ਸਲਫਰ ਤੋਂ ਬਿਨਾਂ ਵੱਖਰੇ ਖਾਤੇ ਵਿੱਚ ਰੱਖਿਆ ਕੁਦਰਤੀ ਖੋਪਰਾ।"
+    },
+    "footer": {
+      "description": "ਨਾਰੀਅਲ-ਖੋਪਰਾ ਵਪਾਰ, ਟਰਾਂਸਪੋਰਟ ਅਤੇ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਵਿਸ਼ਲੇਸ਼ਣ ਪਲੇਟਫਾਰਮ।",
+      "company": "ਕਾਰਪੋਰੇਟ ਲਿੰਕ",
+      "products": "ਨਾਰੀਅਲ ਅਤੇ ਖੋਪਰਾ ਵਿਭਾਗ",
+      "contactDetails": "ਵਪਾਰਕ ਸੰਪਰਕ"
+    }
+  }
+}

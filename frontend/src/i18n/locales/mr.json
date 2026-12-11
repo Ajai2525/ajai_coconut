@@ -1,0 +1,233 @@
+{
+  "app": {
+    "name": "CocoSmart",
+    "tagline": "AI-आधारित नारळ आणि खोबरे व्यवसाय व्यवस्थापन प्रणाली",
+    "currency": "INR",
+    "loading": "लोड होत आहे...",
+    "save": "जतन करा",
+    "cancel": "रद्द करा",
+    "close": "बंद करा",
+    "submit": "सबमिट करा",
+    "search": "शोधा...",
+    "filter": "फिल्टर",
+    "exportCsv": "CSV निर्यात",
+    "exportPdf": "PDF निर्यात",
+    "exportExcel": "Excel निर्यात",
+    "invoicePdf": "बिल PDF",
+    "actions": "कृती",
+    "noData": "डेटाबेसमध्ये अद्याप नोंदी नाहीत.",
+    "emptyStateHint": "थेट विश्लेषण आणि AI अंदाज पाहण्यासाठी तुमचा पहिला व्यवहार जोडा.",
+    "lightTheme": "लाइट मोड",
+    "darkTheme": "डार्क मोड",
+    "logout": "बाहेर पडा",
+    "language": "भाषा"
+  },
+  "badges": {
+    "actual": "प्रत्यक्ष व्यवसाय डेटा",
+    "calculated": "गणना केलेला निकाल",
+    "aiEstimate": "AI अंदाज",
+    "aiRecommendation": "AI शिफारस"
+  },
+  "nav": {
+    "dashboard": "मालक डॅशबोर्ड",
+    "aiCenter": "AI इंटेलिजेंस सेंटर",
+    "coconut": "नारळ व्यवसाय",
+    "copra": "खोबरे व्यवसाय",
+    "transport": "वाहतूक व्यवस्थापन",
+    "parties": "ग्राहक आणि पुरवठादार",
+    "finance": "देयके, खर्च आणि नफा-तोटा",
+    "batches": "बॅच QR ट्रेसेबिलिटी",
+    "admin": "प्रशासन, ऑडिट आणि बॅकअप"
+  },
+  "auth": {
+    "title": "CocoSmart मध्ये साइन इन करा",
+    "subtitle": "नारळ, खोबरे आणि वाहतूक इंटेलिजेंस प्लॅटफॉर्म",
+    "username": "वापरकर्तानाव किंवा ईमेल",
+    "password": "पासवर्ड",
+    "signIn": "साइन इन",
+    "demoAccounts": "डेमो खाती",
+    "invalidCredentials": "चुकीचे वापरकर्तानाव किंवा पासवर्ड"
+  },
+  "dashboard": {
+    "title": "व्यवसाय मालक डॅशबोर्ड",
+    "subtitle": "नारळ, खोबरे आणि वाहतूक विभागांचा थेट आढावा",
+    "coconutRevenue": "एकूण नारळ महसूल",
+    "copraRevenue": "एकूण खोबरे महसूल",
+    "totalRevenue": "एकूण व्यवसाय महसूल",
+    "totalExpenses": "एकूण खर्च आणि COGS",
+    "netProfit": "निव्वळ नफा",
+    "coconutStock": "नारळ साठा",
+    "copraStock": "खोबरे साठा",
+    "pendingReceivables": "येणे बाकी ग्राहक रक्कम",
+    "pendingPayables": "देणे बाकी पुरवठादार रक्कम",
+    "transportExpenses": "वाहतूक खर्च",
+    "monthlyPerformance": "मासिक व्यवसाय कामगिरी",
+    "todaySummary": "आजचा सारांश",
+    "alerts": "इशारे",
+    "lowStockAlerts": "कमी साठा इशारे",
+    "maintenanceAlerts": "वाहन देखभाल स्मरणपत्रे",
+    "paymentReminders": "थकीत देयक स्मरणपत्रे",
+    "pieces": "नग",
+    "kg": "किलो",
+    "tonnes": "टन",
+    "bags": "पोती"
+  },
+  "categories": {
+    "green_coconut": "हिरवा नारळ",
+    "black_coconut": "काळा नारळ",
+    "full_dry_copra": "पूर्ण सुके खोबरे",
+    "half_dry_copra": "अर्धे सुके खोबरे",
+    "without_sulphur_copra": "सल्फर विरहित खोबरे"
+  },
+  "coconut": {
+    "title": "नारळ व्यवसाय विभाग",
+    "subtitle": "हिरवा व काळा नारळ खरेदी, विक्री आणि साठा व्यवस्थापन",
+    "newTransaction": "नवीन नारळ व्यवहार",
+    "purchase": "खरेदी",
+    "sale": "विक्री",
+    "quantityPieces": "प्रमाण (नग)",
+    "unitPrice": "प्रति नग किंमत (INR)",
+    "revenue": "विभाग महसूल",
+    "grossProfit": "एकूण नफा",
+    "netAfterTransport": "वाहतुकीनंतर निव्वळ नफा"
+  },
+  "copra": {
+    "title": "खोबरे व्यवसाय विभाग",
+    "subtitle": "पूर्ण सुके, अर्धे सुके व सल्फर विरहित खोबरे वजन आणि आर्द्रता नोंदी",
+    "newTransaction": "नवीन खोबरे व्यवहार",
+    "weightCalculator": "स्मार्ट वजन कॅल्क्युलेटर",
+    "pricePerKg": "प्रति किलो दर (INR)",
+    "moisturePercent": "आर्द्रता मीटर (%)",
+    "qualityGrade": "दर्जा श्रेणी",
+    "bagCount": "पोती",
+    "bagWeight": "पोत्याचे वजन (किलो)",
+    "tonnes": "टन",
+    "calculate": "वजन मोजा"
+  },
+  "transport": {
+    "title": "वाहतूक आणि वाहन व्यवस्थापन",
+    "subtitle": "वाहने, चालक, लोडिंग/अनलोडिंग वजन आणि सहल खर्च",
+    "newTrip": "नवीन सहल नोंदवा",
+    "addVehicle": "वाहन जोडा",
+    "addDriver": "चालक जोडा",
+    "vehicles": "वाहने",
+    "drivers": "चालक",
+    "trips": "सहली",
+    "pickup": "पिकअप ठिकाण",
+    "delivery": "वितरण ठिकाण",
+    "loadingWeight": "लोडिंग वजन (किलो)",
+    "unloadingWeight": "अनलोडिंग वजन (किलो)",
+    "fuelExpense": "इंधन खर्च",
+    "tollExpense": "टोल खर्च",
+    "maintExpense": "देखभाल खर्च",
+    "transportCharge": "वाहतूक शुल्क",
+    "linkedTx": "जोडलेला व्यवहार",
+    "status": "वितरण स्थिती"
+  },
+  "ai": {
+    "title": "CocoSmart AI इंटेलिजेंस सेंटर",
+    "subtitle": "PostgreSQL डेटावर आधारित मशीन लर्निंग आणि OpenCV विश्लेषण",
+    "retrainModels": "AI मॉडेल्स पुन्हा प्रशिक्षित करा",
+    "tabs": {
+      "price": "स्मार्ट किंमत अंदाज",
+      "stock": "स्मार्ट साठा आणि मागणी",
+      "quality": "AI गुणवत्ता विश्लेषण (OpenCV)",
+      "profit": "AI नफा आणि वाहतूक विश्लेषण",
+      "assistant": "AI व्यवसाय सहाय्यक",
+      "recommendations": "स्मार्ट शिफारसी",
+      "models": "मॉडेल कामगिरी आणि इतिहास"
+    },
+    "insufficientData": "विश्वसनीय अंदाजासाठी पुरेसा डेटा नाही",
+    "uploadImage": "नारळ / खोबरे फोटो अपलोड करा",
+    "analyzeImage": "OpenCV गुणवत्ता तपासणी करा",
+    "actualMoistureNote": "प्रत्यक्ष आर्द्रता-मीटर वाचन (स्वतंत्र नोंदवा)",
+    "askPlaceholder": "CocoSmart AI ला विचारा (उदा. 'आज किती हिरवे नारळ विकले?')",
+    "askButton": "विचारा"
+  },
+  "parties": {
+    "title": "ग्राहक आणि पुरवठादार",
+    "subtitle": "व्यावसायिक भागीदार, बाकी रक्कम आणि खातेवही",
+    "addParty": "ग्राहक / पुरवठादार जोडा",
+    "customer": "ग्राहक",
+    "supplier": "पुरवठादार",
+    "both": "दोन्ही",
+    "receivable": "येणे बाकी",
+    "payable": "देणे बाकी"
+  },
+  "finance": {
+    "title": "देयके, खर्च आणि आर्थिक अहवाल",
+    "subtitle": "अचूक नफा-तोटा पत्रक, PDF आणि Excel निर्यात",
+    "recordPayment": "देयक नोंदवा",
+    "recordExpense": "खर्च नोंदवा",
+    "payments": "देयके",
+    "expenses": "खर्च",
+    "pnlReport": "नफा आणि तोटा पत्रक"
+  },
+  "admin": {
+    "title": "प्रशासन, ऑडिट लॉग आणि बॅकअप",
+    "subtitle": "वापरकर्ता भूमिका, ऑडिट इतिहास आणि सुरक्षित बॅकअप",
+    "users": "वापरकर्ता खाती",
+    "auditLogs": "ऑडिट इतिहास",
+    "backupRestore": "बॅकअप आणि पुनर्संचयित",
+    "downloadBackup": "JSON बॅकअप डाउनलोड",
+    "restoreBackup": "JSON मधून पुनर्संचयित करा"
+  },
+  "public": {
+    "tagline": "स्मार्ट नारळ व्यवसायासाठी आधुनिक उपाय",
+    "nav": {
+      "home": "होम",
+      "about": "आमच्याबद्दल",
+      "products": "उत्पादने",
+      "services": "आमच्या सेवा",
+      "ai": "CocoSmart AI",
+      "contact": "संपर्क साधा",
+      "enquire": "चौकशी करा",
+      "portalLogin": "पोर्टल लॉगिन",
+      "openPortal": "व्यवस्थापन पोर्टल"
+    },
+    "hero": {
+      "heading": "नारळ व्यवसायाचे भविष्य घडवत आहोत",
+      "subheading": "स्मार्ट नारळ खरेदी, खोबरे व्यवस्थापन, प्रक्रिया, वाहतूक आणि AI व्यवसाय विश्लेषण जाणून घ्या.",
+      "ctaExplore": "आमचा व्यवसाय पहा",
+      "ctaAi": "CocoSmart AI पहा"
+    },
+    "about": {
+      "badge": "CocoSmart विषयी",
+      "title": "एकात्मिक नारळ शेती, खोबरे प्रक्रिया आणि AI बुद्धिमत्ता",
+      "intro": "CocoSmart नारळ खरेदी, स्वतंत्र खोबरे प्रतवारी, वाहतूक आणि डेटाबेस-आधारित AI विश्लेषण एकत्र आणते."
+    },
+    "catalog": {
+      "available": "उपलब्ध",
+      "onEnquiry": "चौकशीवर"
+    },
+    "actions": {
+      "viewProduct": "उत्पादन पहा",
+      "viewAllProducts": "सर्व 5 श्रेणी पहा",
+      "learnAboutUs": "कंपनी माहिती",
+      "publicWebsite": "सार्वजनिक वेबसाइट",
+      "backToWebsite": "वेबसाइटवर परत जा"
+    },
+    "sections": {
+      "coconutShowcaseTitle": "नारळ उत्पादने",
+      "copraShowcaseTitle": "खोबरे उत्पादने",
+      "capabilitiesTitle": "मुख्य व्यवसाय क्षमता",
+      "aiTechTitle": "AI-आधारित कृषी बुद्धिमत्ता",
+      "qualityTitle": "गुणवत्ता नियंत्रण व पारदर्शक हिशोब",
+      "logisticsTitle": "वाहतूक व लॉजिस्टिक्स",
+      "whyTitle": "CocoSmart का निवडावे"
+    },
+    "products": {
+      "greenShort": "घाऊक पुरवठ्यासाठी नगाप्रमाणे वर्गीकृत ताजे हिरवे नारळ.",
+      "blackShort": "व्यापार आणि खोबरे प्रक्रियेसाठी पक्व काळे नारळ.",
+      "fullDryShort": "किलो, टन आणि पोत्यांमध्ये नोंदवलेले पूर्ण सुकलेले खोबरे.",
+      "halfDryShort": "आर्द्रता नोंदीसह व्यवस्थापित अर्धवट सुकलेले खोबरे.",
+      "noSulphurShort": "सल्फरशिवाय स्वतंत्र खात्यात राखलेले नैसर्गिक खोबरे."
+    },
+    "footer": {
+      "description": "नारळ व खोबरे व्यापार, वाहतूक आणि मशीन लर्निंग विश्लेषणाचे एकत्रित व्यासपीठ.",
+      "company": "कंपनी दुवे",
+      "products": "नारळ व खोबरे विभाग",
+      "contactDetails": "संपर्क तपशील"
+    }
+  }
+}
