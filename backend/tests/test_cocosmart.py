@@ -605,3 +605,16 @@ def test_public_corporate_website_apis(client):
     rst = client.post("/api/public/site-content/reset", json={}, headers=hdrs)
     assert rst.status_code == 200
     assert rst.get_json()["content"]["home"]["hero_heading"] == "Growing the Future of Coconut Business"
+
+    # Owner can delete non-self user & enquiries, but cannot delete own logged-in account
+    users_list = client.get("/api/admin/users", headers=hdrs).get_json()["users"]
+    own_id = next(u["id"] for u in users_list if u["username"] == "owner")
+    drv_id = next(u["id"] for u in users_list if u["username"] == "driver")
+    assert client.delete(f"/api/admin/users/{own_id}", headers=hdrs).status_code == 400
+    del_drv = client.delete(f"/api/admin/users/{drv_id}", headers=hdrs)
+    assert del_drv.status_code == 200
+    assert del_drv.get_json()["deleted"] is True
+
+    del_enq = client.delete(f"/api/public/enquiries/{enq_id}", headers=hdrs)
+    assert del_enq.status_code == 200
+    assert del_enq.get_json()["deleted"] is True

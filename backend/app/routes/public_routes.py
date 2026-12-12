@@ -551,3 +551,16 @@ def update_public_enquiry_status(enquiry_id):
     log_audit("update_enquiry_status", "public_enquiry", enquiry.id, {"status": status}, user=g.current_user)
     db.session.commit()
     return jsonify({"enquiry": enquiry.to_dict()})
+
+
+@public_bp.delete("/enquiries/<int:enquiry_id>")
+@require_auth(permission="manage_parties")
+def delete_public_enquiry(enquiry_id):
+    """Delete a public enquiry record from the portal."""
+    enquiry = db.session.get(PublicEnquiry, enquiry_id)
+    if not enquiry:
+        return jsonify({"error": "Enquiry not found"}), 404
+    log_audit("delete_enquiry", "public_enquiry", enquiry.id, {"email": enquiry.email}, user=g.current_user)
+    db.session.delete(enquiry)
+    db.session.commit()
+    return jsonify({"deleted": True, "id": enquiry_id})

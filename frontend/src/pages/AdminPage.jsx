@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { Download, Edit3, Globe, Plus, ShieldCheck, Upload } from "lucide-react";
+import { Download, Edit3, Globe, Plus, ShieldCheck, Trash2, Upload } from "lucide-react";
 import { api } from "../api/client";
 import { useAuth } from "../context/AuthContext";
 import DataTable from "../components/DataTable";
@@ -64,6 +64,36 @@ export default function AdminPage() {
       setEditUserModal(false);
       setEditingUser(null);
       setMsg(`Updated user account '${editingUser.username}'.`);
+      await loadData();
+    } catch (error) {
+      setErr(error.message);
+    }
+  };
+
+  const handleDeleteUser = async (targetUser) => {
+    if (!window.confirm(`Delete user '${targetUser.username}' (${targetUser.full_name})? This cannot be undone.`)) {
+      return;
+    }
+    setErr("");
+    setMsg("");
+    try {
+      await api.delete(`/admin/users/${targetUser.id}`);
+      setMsg(`Deleted user '${targetUser.username}'.`);
+      await loadData();
+    } catch (error) {
+      setErr(error.message);
+    }
+  };
+
+  const handleDeleteEnquiry = async (enquiry) => {
+    if (!window.confirm(`Delete enquiry ${enquiry.reference_code} from ${enquiry.name}?`)) {
+      return;
+    }
+    setErr("");
+    setMsg("");
+    try {
+      await api.delete(`/public/enquiries/${enquiry.id}`);
+      setMsg(`Deleted enquiry ${enquiry.reference_code}.`);
       await loadData();
     } catch (error) {
       setErr(error.message);
@@ -157,27 +187,39 @@ export default function AdminPage() {
               { key: "is_active", label: "Status", render: (r) => (r.is_active ? "Active" : "Inactive") },
               {
                 key: "actions",
-                label: "Edit",
+                label: "Actions",
                 sortable: false,
                 render: (r) => (
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setEditingUser(r);
-                      setEditForm({
-                        full_name: r.full_name || "",
-                        email: r.email || "",
-                        role: r.role || "operator",
-                        is_active: Boolean(r.is_active),
-                        password: "",
-                      });
-                      setEditUserModal(true);
-                    }}
-                    className="inline-flex items-center gap-1 rounded-lg border border-stone-200 px-2.5 py-1 text-xs font-medium text-stone-700 hover:bg-stone-100 dark:border-stone-700 dark:text-stone-200 dark:hover:bg-stone-800"
-                  >
-                    <Edit3 className="h-3 w-3" />
-                    <span>Edit</span>
-                  </button>
+                  <div className="flex items-center gap-1.5">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setEditingUser(r);
+                        setEditForm({
+                          full_name: r.full_name || "",
+                          email: r.email || "",
+                          role: r.role || "operator",
+                          is_active: Boolean(r.is_active),
+                          password: "",
+                        });
+                        setEditUserModal(true);
+                      }}
+                      className="inline-flex items-center gap-1 rounded-lg border border-stone-200 px-2.5 py-1 text-xs font-medium text-stone-700 hover:bg-stone-100 dark:border-stone-700 dark:text-stone-200 dark:hover:bg-stone-800"
+                    >
+                      <Edit3 className="h-3 w-3" />
+                      <span>Edit</span>
+                    </button>
+                    <button
+                      type="button"
+                      disabled={user?.id === r.id}
+                      onClick={() => handleDeleteUser(r)}
+                      title={user?.id === r.id ? "Cannot delete your own account" : "Delete user"}
+                      className="inline-flex items-center gap-1 rounded-lg border border-rose-200 px-2.5 py-1 text-xs font-medium text-rose-700 hover:bg-rose-50 disabled:cursor-not-allowed disabled:opacity-40 dark:border-rose-900/60 dark:text-rose-300 dark:hover:bg-rose-950/40"
+                    >
+                      <Trash2 className="h-3 w-3" />
+                      <span>Delete</span>
+                    </button>
+                  </div>
                 ),
               },
             ]}
@@ -238,6 +280,21 @@ export default function AdminPage() {
                     <option value="contacted">Contacted</option>
                     <option value="closed">Closed</option>
                   </select>
+                ),
+              },
+              {
+                key: "delete_enq",
+                label: "Delete",
+                sortable: false,
+                render: (r) => (
+                  <button
+                    type="button"
+                    onClick={() => handleDeleteEnquiry(r)}
+                    className="inline-flex items-center gap-1 rounded-lg border border-rose-200 px-2.5 py-1 text-xs font-medium text-rose-700 hover:bg-rose-50 dark:border-rose-900/60 dark:text-rose-300 dark:hover:bg-rose-950/40"
+                  >
+                    <Trash2 className="h-3 w-3" />
+                    <span>Delete</span>
+                  </button>
                 ),
               },
             ]}

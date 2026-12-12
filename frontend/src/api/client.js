@@ -66,6 +66,7 @@ export const api = {
   post: (path, body) => request(path, { method: "POST", body }),
   put: (path, body) => request(path, { method: "PUT", body }),
   patch: (path, body) => request(path, { method: "PATCH", body }),
+  delete: (path) => request(path, { method: "DELETE" }),
   upload: (path, formData) => request(path, { method: "POST", body: formData, isForm: true }),
   downloadFile,
   formatINR: (val) =>

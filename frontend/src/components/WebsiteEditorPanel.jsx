@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { CheckCircle2, ExternalLink, ImagePlus, RotateCcw, Save } from "lucide-react";
+import { CheckCircle2, ExternalLink, ImagePlus, Plus, RotateCcw, Save, Trash2 } from "lucide-react";
 import { useSiteContent } from "../context/SiteContentContext";
 
 const SECTION_TABS = [
@@ -328,30 +328,74 @@ export default function WebsiteEditorPanel() {
           </div>
         )}
 
-        {/* 5. Services (6 Cards) */}
+        {/* 5. Services (6 Cards + Add/Delete) */}
         {subTab === "services" && (
-          <div className="grid gap-5 md:grid-cols-2">
-            {(draft.services || []).map((svc, idx) => (
-              <div key={svc.id || idx} className="space-y-3 rounded-2xl border border-stone-200 p-4 dark:border-stone-800">
-                <div className="grid gap-3 sm:grid-cols-2">
-                  {renderInput("Badge", svc.badge, (v) => setServiceField(idx, "badge", v))}
-                  {renderInput("Service Title", svc.title, (v) => setServiceField(idx, "title", v))}
+          <div className="space-y-4">
+            <div className="flex justify-end">
+              <button
+                type="button"
+                onClick={() =>
+                  setDraft((prev) => ({
+                    ...prev,
+                    services: [
+                      ...(prev.services || []),
+                      {
+                        id: `custom_${Date.now()}`,
+                        badge: `Service ${(prev.services?.length || 0) + 1}`,
+                        title: "New Service",
+                        desc: "Describe this coconut or copra business service.",
+                        bullets: ["Key capability detail"],
+                      },
+                    ],
+                  }))
+                }
+                className="btn-secondary text-xs"
+              >
+                <Plus className="h-3.5 w-3.5" />
+                <span>Add Service Card</span>
+              </button>
+            </div>
+            <div className="grid gap-5 md:grid-cols-2">
+              {(draft.services || []).map((svc, idx) => (
+                <div key={svc.id || idx} className="space-y-3 rounded-2xl border border-stone-200 p-4 dark:border-stone-800">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-bold uppercase tracking-wider text-stone-400">
+                      Card #{idx + 1}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setDraft((prev) => ({
+                          ...prev,
+                          services: (prev.services || []).filter((_, i) => i !== idx),
+                        }))
+                      }
+                      className="inline-flex items-center gap-1 rounded-lg border border-rose-200 px-2.5 py-1 text-xs font-medium text-rose-700 hover:bg-rose-50 dark:border-rose-900/60 dark:text-rose-300"
+                    >
+                      <Trash2 className="h-3 w-3" />
+                      <span>Delete Card</span>
+                    </button>
+                  </div>
+                  <div className="grid gap-3 sm:grid-cols-2">
+                    {renderInput("Badge", svc.badge, (v) => setServiceField(idx, "badge", v))}
+                    {renderInput("Service Title", svc.title, (v) => setServiceField(idx, "title", v))}
+                  </div>
+                  {renderInput("Service Description", svc.desc, (v) => setServiceField(idx, "desc", v), true, 2)}
+                  {renderInput(
+                    "Bullet Points (one per line)",
+                    Array.isArray(svc.bullets) ? svc.bullets.join("\n") : "",
+                    (v) =>
+                      setServiceField(
+                        idx,
+                        "bullets",
+                        v.split("\n").map((line) => line.trim()).filter(Boolean)
+                      ),
+                    true,
+                    3
+                  )}
                 </div>
-                {renderInput("Service Description", svc.desc, (v) => setServiceField(idx, "desc", v), true, 2)}
-                {renderInput(
-                  "Bullet Points (one per line)",
-                  Array.isArray(svc.bullets) ? svc.bullets.join("\n") : "",
-                  (v) =>
-                    setServiceField(
-                      idx,
-                      "bullets",
-                      v.split("\n").map((line) => line.trim()).filter(Boolean)
-                    ),
-                  true,
-                  3
-                )}
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         )}
 

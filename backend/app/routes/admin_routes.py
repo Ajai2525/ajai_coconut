@@ -94,6 +94,53 @@ def update_user(user_id):
     return jsonify({"user": u.to_dict()})
 
 
+@admin_bp.delete("/users/<int:user_id>")
+@require_auth(permission="manage_users")
+def delete_user(user_id):
+    u = db.session.get(User, user_id)
+    if not u:
+        return jsonify({"error": "User not found"}), 404
+    if u.id == g.current_user.id:
+        return jsonify({"error": "Cannot delete your own currently logged-in account"}), 400
+    if u.role == "owner" and u.is_active:
+        other_active_owners = User.query.filter(
+            User.role == "owner", User.is_active.is_(True), User.id != u.id
+        ).count()
+        if other_active_owners == 0:
+            return jsonify({"error": "Cannot delete the last active owner account"}), 400
+
+    from ..models import (
+        AnomalyResolution,
+        ExternalMarketPrice,
+        OfflineSyncLog,
+        PaymentReminderLog,
+        WebsiteContent,
+    )
+
+    # Detach nullable user references before deleting so historical business records remain intact
+    for model, col in [
+        (CoconutTransaction, "created_by"),
+        (CopraTransaction, "created_by"),
+        (StockMovement, "created_by"),
+        (Trip, "created_by"),
+        (Payment, "created_by"),
+        (Expense, "created_by"),
+        (QualityAnalysis, "analyzed_by"),
+        (AnomalyResolution, "resolved_by"),
+        (PaymentReminderLog, "sent_by"),
+        (ExternalMarketPrice, "verified_by"),
+        (OfflineSyncLog, "synced_by"),
+        (WebsiteContent, "updated_by"),
+    ]:
+        model.query.filter(getattr(model, col) == u.id).update({col: None}, synchronize_session=False)
+
+    deleted_username = u.username
+    db.session.delete(u)
+    log_audit("delete_user", "user", user_id, {"username": deleted_username})
+    db.session.commit()
+    return jsonify({"deleted": True, "id": user_id, "username": deleted_username})
+
+
 @admin_bp.get("/audit-logs")
 @require_auth(permission="view_audit")
 def list_audit_logs():

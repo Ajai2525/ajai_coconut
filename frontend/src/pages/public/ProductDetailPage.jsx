@@ -33,7 +33,7 @@ export default function ProductDetailPage() {
         const match = (res.products || []).find((p) => p.category_code === product.category_code);
         setLiveCatalog(match || null);
       })
-      .catch(() => {});
+      .catch(() => { });
   }, [product.category_code]);
 
   return (
@@ -64,11 +64,10 @@ export default function ProductDetailPage() {
               </span>
               {liveCatalog && (
                 <span
-                  className={`rounded-full px-3.5 py-1 text-xs font-bold ${
-                    liveCatalog.in_stock
-                      ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300"
-                      : "bg-stone-200 text-stone-700 dark:bg-stone-800 dark:text-stone-300"
-                  }`}
+                  className={`rounded-full px-3.5 py-1 text-xs font-bold ${liveCatalog.in_stock
+                    ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300"
+                    : "bg-stone-200 text-stone-700 dark:bg-stone-800 dark:text-stone-300"
+                    }`}
                 >
                   {liveCatalog.in_stock
                     ? `Active Batches Tracked: ${liveCatalog.available_batches_count}`
