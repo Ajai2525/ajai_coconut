@@ -29,10 +29,10 @@ export default function ContactPage() {
           <div className="space-y-6 lg:col-span-2">
             <div className="rounded-3xl border border-stone-200/80 bg-white p-6 shadow-sm dark:border-stone-800 dark:bg-stone-900">
               <h2 className="font-display text-lg font-bold text-stone-900 dark:text-white">
-                Corporate Contact Placeholders
+                Ajai Farms — Contact Details
               </h2>
               <p className="mt-1 text-xs text-stone-500">
-                Update with your verified corporate contact numbers, office address, and WhatsApp trade line before production launch.
+                Direct farm &amp; trade desk contact details for wholesale coconut, copra, and logistics enquiries.
               </p>
 
               <div className="mt-5 space-y-4 text-sm">
@@ -40,9 +40,12 @@ export default function ContactPage() {
                   <Phone className="mt-0.5 h-4 w-4 shrink-0 text-coco-700 dark:text-coco-400" />
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-stone-400">Phone</p>
-                    <p className="font-medium text-stone-800 dark:text-stone-200">
+                    <a
+                      href={PLACEHOLDER_CONTACT.phoneHref}
+                      className="font-medium text-stone-800 hover:text-coco-700 dark:text-stone-200 dark:hover:text-coco-400"
+                    >
                       {PLACEHOLDER_CONTACT.phoneDisplay}
-                    </p>
+                    </a>
                   </div>
                 </div>
 
@@ -50,9 +53,12 @@ export default function ContactPage() {
                   <Mail className="mt-0.5 h-4 w-4 shrink-0 text-coco-700 dark:text-coco-400" />
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-stone-400">Email</p>
-                    <p className="font-medium text-stone-800 dark:text-stone-200">
+                    <a
+                      href={PLACEHOLDER_CONTACT.emailHref}
+                      className="font-medium text-stone-800 hover:text-coco-700 dark:text-stone-200 dark:hover:text-coco-400"
+                    >
                       {PLACEHOLDER_CONTACT.email}
-                    </p>
+                    </a>
                   </div>
                 </div>
 
@@ -90,24 +96,29 @@ export default function ContactPage() {
               </a>
             </div>
 
-            {/* Google Maps Integration Placeholder */}
+            {/* Google Maps Location */}
             <div className="overflow-hidden rounded-3xl border border-stone-200/80 bg-white p-6 shadow-sm dark:border-stone-800 dark:bg-stone-900">
               <div className="flex items-center justify-between">
                 <h3 className="font-display text-sm font-bold text-stone-900 dark:text-white">
-                  Google Maps Location Placeholder
+                  Location — Chinna Negamam, Pollachi
                 </h3>
-                <span className="rounded-lg bg-stone-100 px-2 py-0.5 text-[10px] font-semibold text-stone-500 dark:bg-stone-800">
-                  Map Slot
-                </span>
+                <a
+                  href={`https://maps.google.com/?q=${encodeURIComponent(PLACEHOLDER_CONTACT.mapQuery)}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-lg bg-coco-50 px-2.5 py-1 text-[11px] font-semibold text-coco-700 hover:bg-coco-100 dark:bg-coco-900/50 dark:text-coco-300"
+                >
+                  Open Maps
+                </a>
               </div>
-              <div className="mt-3 flex aspect-[16/10] flex-col items-center justify-center rounded-2xl border border-dashed border-stone-300 bg-stone-50 p-5 text-center dark:border-stone-700 dark:bg-stone-950">
-                <MapPin className="h-8 w-8 text-coco-700 dark:text-coco-400" />
-                <p className="mt-2 text-xs font-semibold text-stone-700 dark:text-stone-300">
-                  Google Maps Embed Integration Placeholder
-                </p>
-                <p className="mt-1 text-[11px] text-stone-500">
-                  Configure your verified Google Maps iframe URL or coordinates once your processing yard location is finalized.
-                </p>
+              <div className="mt-3 overflow-hidden rounded-2xl border border-stone-200 dark:border-stone-800">
+                <iframe
+                  title="Ajai Farms Location Map"
+                  src={`https://maps.google.com/maps?q=${encodeURIComponent(PLACEHOLDER_CONTACT.mapQuery)}&t=&z=13&ie=UTF8&iwloc=&output=embed`}
+                  className="aspect-[16/10] w-full border-0"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
               </div>
             </div>
           </div>

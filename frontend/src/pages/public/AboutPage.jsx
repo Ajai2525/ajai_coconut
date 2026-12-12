@@ -148,22 +148,22 @@ export default function AboutPage() {
             })}
           </div>
 
-          {/* Editable Corporate Details Placeholder Card */}
+          {/* Corporate Details & Credentials Card */}
           <div className="mt-12 rounded-3xl border border-stone-200 bg-stone-50 p-7 dark:border-stone-800 dark:bg-stone-900">
             <h3 className="font-display text-lg font-bold text-stone-900 dark:text-white">
-              Editable Corporate Details &amp; Compliance Placeholders
+              Business Location &amp; Corporate Credentials
             </h3>
             <div className="mt-4 grid gap-4 text-sm text-stone-600 sm:grid-cols-3 dark:text-stone-400">
               <div>
-                <p className="text-xs font-bold uppercase tracking-wider text-stone-400">Registered Business Name</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-stone-400">Registered Business / Farm</p>
                 <p className="mt-1 font-medium text-stone-800 dark:text-stone-200">
-                  [Editable Legal Entity Name Placeholder]
+                  Ajai Farms (Ajai Coconuts)
                 </p>
               </div>
               <div>
-                <p className="text-xs font-bold uppercase tracking-wider text-stone-400">Export / Trade Corridors</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-stone-400">Primary Operations Location</p>
                 <p className="mt-1 font-medium text-stone-800 dark:text-stone-200">
-                  [Editable Domestic &amp; International Port Corridors Placeholder]
+                  Periya Kamitiyar Thoppu, Chinna Negamam - 642120, Pollachi, Tamil Nadu, India
                 </p>
               </div>
               <div>

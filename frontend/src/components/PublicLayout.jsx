@@ -291,8 +291,8 @@ export default function PublicLayout() {
           </div>
 
           <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-stone-400 sm:flex-row">
-            <p>© {new Date().getFullYear()} Ajai Coconuts — Coconut Business &amp; AI Intelligence Platform.</p>
-            <p>Editable company details shown as placeholders until verified business credentials are supplied.</p>
+            <p>© {new Date().getFullYear()} Ajai Coconuts (Ajai Farms) — Coconut Business &amp; AI Intelligence Platform.</p>
+            <p>{PLACEHOLDER_CONTACT.address}</p>
           </div>
         </div>
       </footer>

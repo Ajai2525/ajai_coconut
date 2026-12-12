@@ -101,10 +101,16 @@ export const PUBLIC_PRODUCTS = [
   },
 ];
 
-export const PLACEHOLDER_CONTACT = {
-  phoneDisplay: "+91 00000 00000 (Business Phone Placeholder)",
-  whatsappRaw: "910000000000",
-  email: "enquiries@ajaicoconuts.example",
-  address: "Industrial Agro Processing Yard, Plot [Placeholder], Coconut Trade Corridor, Tamil Nadu, India",
+export const BUSINESS_CONTACT = {
+  businessName: "Ajai Farms",
+  phoneDisplay: "+91 6369082525",
+  phoneHref: "tel:+916369082525",
+  whatsappRaw: "916369082525",
+  email: "nvajai07@gmail.com",
+  emailHref: "mailto:nvajai07@gmail.com",
+  address: "Ajai Farms, Periya Kamitiyar Thoppu, Chinna Negamam - 642120, Pollachi, Tamil Nadu, India",
   hours: "Monday – Saturday, 08:30 AM – 06:30 PM IST",
+  mapQuery: "Chinna Negamam 642120 Pollachi Tamil Nadu India",
 };
+
+export const PLACEHOLDER_CONTACT = BUSINESS_CONTACT;
