@@ -201,7 +201,7 @@ export default function PublicHomePage() {
           <div className="relative overflow-hidden rounded-3xl border border-stone-200/80 shadow-lg dark:border-stone-800">
             <img
               src="/images/about-processing.jpg"
-              alt="CocoSmart Coconut & Copra Grading Yard"
+              alt="Ajai Coconuts Coconut & Copra Grading Yard"
               className="aspect-[16/10] w-full object-cover"
               loading="lazy"
             />
@@ -364,7 +364,7 @@ export default function PublicHomePage() {
             <div className="max-w-2xl">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-coco-900 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-amber-300">
                 <Cpu className="h-3.5 w-3.5" />
-                <span>CocoSmart AI Platform</span>
+                <span>Ajai Coconuts AI Platform</span>
               </span>
               <h2 className="mt-3 font-display text-3xl font-extrabold sm:text-4xl">
                 {t("public.sections.aiTechTitle")}
@@ -431,7 +431,7 @@ export default function PublicHomePage() {
                 {t("public.sections.qualityTitle")}
               </h2>
               <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-                CocoSmart enforces scientific honesty in agricultural grading. Optical photographs evaluate visible skin/shell appearance and surface blemishes, while actual copra moisture percentages are measured physically via moisture meters and stored in verifiable batch logs.
+                Ajai Coconuts enforces scientific honesty in agricultural grading. Optical photographs evaluate visible skin/shell appearance and surface blemishes, while actual copra moisture percentages are measured physically via moisture meters and stored in verifiable batch logs.
               </p>
               <ul className="space-y-2.5 text-sm text-stone-700 dark:text-stone-300">
                 <li className="flex items-start gap-2.5">
@@ -487,7 +487,7 @@ export default function PublicHomePage() {
             <div className="order-2 overflow-hidden rounded-3xl border border-stone-200/80 shadow-lg lg:order-1 dark:border-stone-800">
               <img
                 src="/images/transport-fleet.jpg"
-                alt="CocoSmart Agricultural Transport Fleet"
+                alt="Ajai Coconuts Agricultural Transport Fleet"
                 className="aspect-[16/10] w-full object-cover"
                 loading="lazy"
               />
@@ -547,10 +547,10 @@ export default function PublicHomePage() {
               {t("public.nav.contact")}
             </span>
             <h2 className="font-display text-3xl font-extrabold text-stone-900 dark:text-white">
-              Connect With CocoSmart Trade &amp; Technology Desk
+              Connect With Ajai Coconuts Trade &amp; Technology Desk
             </h2>
             <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-              Submit wholesale supply enquiries for Green Coconut, Black Coconut, or Copra grades, or schedule a walkthrough of the CocoSmart AI Intelligence platform.
+              Submit wholesale supply enquiries for Green Coconut, Black Coconut, or Copra grades, or schedule a walkthrough of the Ajai Coconuts AI Intelligence platform.
             </p>
             <div className="space-y-3 rounded-2xl border border-stone-200/80 bg-stone-50 p-5 text-sm dark:border-stone-800 dark:bg-stone-900">
               <div className="flex items-start gap-3">

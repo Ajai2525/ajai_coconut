@@ -40,7 +40,7 @@ export default function ProductsPage() {
               {t("public.nav.products")}
             </h1>
             <p className="mt-2 text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-              CocoSmart maintains strict separation across our two Coconut grades and three Copra categories — with zero blending in stock records, pricing, or batch traceability.
+              Ajai Coconuts maintains strict separation across our two Coconut grades and three Copra categories — with zero blending in stock records, pricing, or batch traceability.
             </p>
           </div>
 

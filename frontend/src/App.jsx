@@ -25,7 +25,7 @@ import AdminPage from "./pages/AdminPage";
 function ProtectedRoute({ children }) {
   const { user, loading } = useAuth();
   if (loading) {
-    return <div className="flex min-h-screen items-center justify-center text-stone-500">Loading CocoSmart...</div>;
+    return <div className="flex min-h-screen items-center justify-center text-stone-500">Loading Ajai Coconuts...</div>;
   }
   if (!user) return <Navigate to="/login" replace />;
   return children;

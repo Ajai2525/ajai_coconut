@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "CocoSmart",
+    "name": "Ajai Coconuts",
     "tagline": "AI-চালিত নারকেল ও কোপরা ব্যবসা ব্যবস্থাপনা সিস্টেম",
     "currency": "INR",
     "loading": "লোড হচ্ছে...",
@@ -40,7 +40,7 @@
     "admin": "প্রশাসন, অডিট ও ব্যাকআপ"
   },
   "auth": {
-    "title": "CocoSmart-এ সাইন ইন করুন",
+    "title": "Ajai Coconuts-এ সাইন ইন করুন",
     "subtitle": "নারকেল, কোপরা ও পরিবহন ইন্টেলিজেন্স প্ল্যাটফর্ম",
     "username": "ইউজারনেম বা ইমেইল",
     "password": "পাসওয়ার্ড",
@@ -125,7 +125,7 @@
     "status": "ডেলিভারি অবস্থা"
   },
   "ai": {
-    "title": "CocoSmart AI ইন্টেলিজেন্স সেন্টার",
+    "title": "Ajai Coconuts AI ইন্টেলিজেন্স সেন্টার",
     "subtitle": "PostgreSQL তথ্যের উপর ভিত্তি করে মেশিন লার্নিং ও OpenCV বিশ্লেষণ",
     "retrainModels": "AI মডেল পুনরায় প্রশিক্ষণ দিন",
     "tabs": {
@@ -141,7 +141,7 @@
     "uploadImage": "নারকেল / কোপরার ছবি আপলোড করুন",
     "analyzeImage": "OpenCV গুণমান বিশ্লেষণ চালান",
     "actualMoistureNote": "প্রকৃত আর্দ্রতা-মিটার রিডিং (আলাদাভাবে লিখুন)",
-    "askPlaceholder": "CocoSmart AI-কে জিজ্ঞাসা করুন (যেমন 'আজ কতগুলো সবুজ নারকেল বিক্রি হয়েছে?')",
+    "askPlaceholder": "Ajai Coconuts AI-কে জিজ্ঞাসা করুন (যেমন 'আজ কতগুলো সবুজ নারকেল বিক্রি হয়েছে?')",
     "askButton": "জিজ্ঞাসা করুন"
   },
   "parties": {
@@ -179,7 +179,7 @@
       "about": "আমাদের সম্পর্কে",
       "products": "পণ্য",
       "services": "আমাদের সেবাসমূহ",
-      "ai": "CocoSmart AI",
+      "ai": "Ajai Coconuts AI",
       "contact": "যোগাযোগ করুন",
       "enquire": "অনুসন্ধান",
       "portalLogin": "পোর্টাল লগইন",
@@ -189,12 +189,12 @@
       "heading": "নারকেল ব্যবসার ভবিষ্যৎ গড়ে তোলা",
       "subheading": "স্মার্ট নারকেল সংগ্রহ, খোপরা ব্যবস্থাপনা, প্রক্রিয়াকরণ, পরিবহন এবং AI ব্যবসায়িক বিশ্লেষণ জানুন।",
       "ctaExplore": "আমাদের ব্যবসা দেখুন",
-      "ctaAi": "CocoSmart AI দেখুন"
+      "ctaAi": "Ajai Coconuts AI দেখুন"
     },
     "about": {
-      "badge": "CocoSmart সম্পর্কে",
+      "badge": "Ajai Coconuts সম্পর্কে",
       "title": "সমন্বিত নারকেল কৃষি, খোপরা প্রক্রিয়াকরণ ও AI বুদ্ধিমত্তা",
-      "intro": "CocoSmart নারকেল সংগ্রহ, পৃথক খোপরা গ্রেডিং, পরিবহন এবং ডাটাবেস-ভিত্তিক AI বিশ্লেষণকে একত্রিত করে।"
+      "intro": "Ajai Coconuts নারকেল সংগ্রহ, পৃথক খোপরা গ্রেডিং, পরিবহন এবং ডাটাবেস-ভিত্তিক AI বিশ্লেষণকে একত্রিত করে।"
     },
     "catalog": {
       "available": "উপলব্ধ",
@@ -214,7 +214,7 @@
       "aiTechTitle": "AI-চালিত কৃষি বুদ্ধিমত্তা",
       "qualityTitle": "মান নিশ্চিতকরণ ও স্বচ্ছ হিসাব",
       "logisticsTitle": "পরিবহন ও লজিস্টিকস",
-      "whyTitle": "কেন CocoSmart বেছে নেবেন"
+      "whyTitle": "কেন Ajai Coconuts বেছে নেবেন"
     },
     "products": {
       "greenShort": "পাইকারি সরবরাহের জন্য পিস অনুযায়ী সাজানো তাজা সবুজ নারকেল।",

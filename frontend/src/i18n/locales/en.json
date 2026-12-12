@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "CocoSmart",
+    "name": "Ajai Coconuts",
     "tagline": "AI-Powered Coconut & Copra Business Management",
     "currency": "INR",
     "loading": "Loading...",
@@ -40,7 +40,7 @@
     "admin": "Admin, Audit & Backup"
   },
   "auth": {
-    "title": "Sign in to CocoSmart",
+    "title": "Sign in to Ajai Coconuts",
     "subtitle": "Commercial Coconut, Copra & Fleet Intelligence Platform",
     "username": "Username or Email",
     "password": "Password",
@@ -125,7 +125,7 @@
     "status": "Delivery Status"
   },
   "ai": {
-    "title": "CocoSmart AI Intelligence Center",
+    "title": "Ajai Coconuts AI Intelligence Center",
     "subtitle": "Genuine Machine Learning, Computer Vision & Grounded Conversational Analytics on PostgreSQL Data",
     "retrainModels": "Retrain AI Models",
     "tabs": {
@@ -141,7 +141,7 @@
     "uploadImage": "Upload Coconut / Copra Photo",
     "analyzeImage": "Run OpenCV Quality Analysis",
     "actualMoistureNote": "Actual Moisture-Meter Reading (measured separately)",
-    "askPlaceholder": "Ask CocoSmart AI (e.g., 'How many green coconuts did we sell today?')",
+    "askPlaceholder": "Ask Ajai Coconuts AI (e.g., 'How many green coconuts did we sell today?')",
     "askButton": "Ask Assistant"
   },
   "parties": {
@@ -179,7 +179,7 @@
       "about": "About Us",
       "products": "Products",
       "services": "Our Services",
-      "ai": "CocoSmart AI",
+      "ai": "Ajai Coconuts AI",
       "contact": "Contact Us",
       "enquire": "Enquire Now",
       "portalLogin": "Portal Login",
@@ -189,12 +189,12 @@
       "heading": "Growing the Future of Coconut Business",
       "subheading": "Discover smarter coconut sourcing, copra management, processing, transportation and AI-powered business intelligence.",
       "ctaExplore": "Explore Our Business",
-      "ctaAi": "Discover CocoSmart AI"
+      "ctaAi": "Discover Ajai Coconuts AI"
     },
     "about": {
-      "badge": "About CocoSmart",
+      "badge": "About Ajai Coconuts",
       "title": "Integrated Coconut Agriculture, Copra Processing & AI Intelligence",
-      "intro": "CocoSmart connects coconut sourcing, segregated copra grading, dedicated fleet transportation, and database-grounded AI analytics into one unified platform."
+      "intro": "Ajai Coconuts connects coconut sourcing, segregated copra grading, dedicated fleet transportation, and database-grounded AI analytics into one unified platform."
     },
     "catalog": {
       "available": "Available Now",
@@ -214,7 +214,7 @@
       "aiTechTitle": "AI-Powered Agricultural Intelligence",
       "qualityTitle": "Quality Assurance & Transparent Accounting",
       "logisticsTitle": "Transportation & Fleet Logistics",
-      "whyTitle": "Why Choose CocoSmart"
+      "whyTitle": "Why Choose Ajai Coconuts"
     },
     "products": {
       "greenShort": "Freshly harvested green coconuts sorted in piece-accurate farm batches for wholesale distribution.",

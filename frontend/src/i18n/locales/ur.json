@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "CocoSmart",
+    "name": "Ajai Coconuts",
     "tagline": "AI سے چلنے والا ناریل اور کھوپرا کاروباری انتظام کا نظام",
     "currency": "INR",
     "loading": "لوڈ ہو رہا ہے...",
@@ -40,7 +40,7 @@
     "admin": "انتظامیہ، آڈٹ اور بیک اپ"
   },
   "auth": {
-    "title": "CocoSmart میں سائن ان کریں",
+    "title": "Ajai Coconuts میں سائن ان کریں",
     "subtitle": "ناریل، کھوپرا اور نقل و حمل انٹیلیجنس پلیٹ فارم",
     "username": "صارف نام یا ای میل",
     "password": "پاس ورڈ",
@@ -125,7 +125,7 @@
     "status": "ڈیلیوری کی حیثیت"
   },
   "ai": {
-    "title": "CocoSmart AI انٹیلیجنس سینٹر",
+    "title": "Ajai Coconuts AI انٹیلیجنس سینٹر",
     "subtitle": "PostgreSQL ڈیٹا پر مبنی مشین لرننگ، OpenCV اور AI اسسٹنٹ",
     "retrainModels": "AI ماڈلز کو دوبارہ تربیت دیں",
     "tabs": {
@@ -141,7 +141,7 @@
     "uploadImage": "ناریل / کھوپرا کی تصویر اپ لوڈ کریں",
     "analyzeImage": "OpenCV معیار کا تجزیہ چلائیں",
     "actualMoistureNote": "حقیقی نمی میٹر ریڈنگ (الگ سے درج کریں)",
-    "askPlaceholder": "CocoSmart AI سے پوچھیں (مثلاً 'آج ہم نے کتنے ہرے ناریل بیچے؟')",
+    "askPlaceholder": "Ajai Coconuts AI سے پوچھیں (مثلاً 'آج ہم نے کتنے ہرے ناریل بیچے؟')",
     "askButton": "پوچھیں"
   },
   "parties": {
@@ -179,7 +179,7 @@
       "about": "ہمارے بارے میں",
       "products": "مصنوعات",
       "services": "ہماری خدمات",
-      "ai": "CocoSmart AI",
+      "ai": "Ajai Coconuts AI",
       "contact": "رابطہ کریں",
       "enquire": "استفسار کریں",
       "portalLogin": "پورٹل لاگ ان",
@@ -189,12 +189,12 @@
       "heading": "ناریل کے کاروبار کے مستقبل کی تعمیر",
       "subheading": "سمارٹ ناریل خریداری، کھوپرا انتظام، پروسیسنگ، ٹرانسپورٹ اور AI کاروباری ذہانت دریافت کریں۔",
       "ctaExplore": "ہمارا کاروبار دیکھیں",
-      "ctaAi": "CocoSmart AI دیکھیں"
+      "ctaAi": "Ajai Coconuts AI دیکھیں"
     },
     "about": {
-      "badge": "CocoSmart کا تعارف",
+      "badge": "Ajai Coconuts کا تعارف",
       "title": "مربوط ناریل زراعت، کھوپرا پروسیسنگ اور AI ذہانت",
-      "intro": "CocoSmart ناریل سورسنگ، علیحدہ کھوپرا درجہ بندی، ٹرانسپورٹ اور ڈیٹا بیس پر مبنی AI تجزیہ کو یکجا کرتا ہے۔"
+      "intro": "Ajai Coconuts ناریل سورسنگ، علیحدہ کھوپرا درجہ بندی، ٹرانسپورٹ اور ڈیٹا بیس پر مبنی AI تجزیہ کو یکجا کرتا ہے۔"
     },
     "catalog": {
       "available": "دستیاب ہے",
@@ -214,7 +214,7 @@
       "aiTechTitle": "AI پر مبنی زرعی ذہانت",
       "qualityTitle": "معیار کی یقین دہانی اور شفاف اکاؤنٹنگ",
       "logisticsTitle": "ٹرانسپورٹ اور لاجسٹکس",
-      "whyTitle": "CocoSmart کیوں منتخب کریں"
+      "whyTitle": "Ajai Coconuts کیوں منتخب کریں"
     },
     "products": {
       "greenShort": "تھوک ترسیل کے لیے عدد کے حساب سے تازہ سبز ناریل۔",

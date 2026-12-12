@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "CocoSmart",
+    "name": "Ajai Coconuts",
     "tagline": "AI-ਆਧਾਰਿਤ ਨਾਰੀਅਲ ਅਤੇ ਖੋਪਰਾ ਵਪਾਰ ਪ੍ਰਬੰਧਨ ਸਿਸਟਮ",
     "currency": "INR",
     "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
@@ -40,7 +40,7 @@
     "admin": "ਪ੍ਰਸ਼ਾਸਨ, ਆਡਿਟ ਅਤੇ ਬੈਕਅੱਪ"
   },
   "auth": {
-    "title": "CocoSmart ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰੋ",
+    "title": "Ajai Coconuts ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰੋ",
     "subtitle": "ਨਾਰੀਅਲ, ਖੋਪਰਾ ਅਤੇ ਆਵਾਜਾਈ ਇੰਟੈਲੀਜੈਂਸ ਪਲੇਟਫਾਰਮ",
     "username": "ਯੂਜ਼ਰਨੇਮ ਜਾਂ ਈਮੇਲ",
     "password": "ਪਾਸਵਰਡ",
@@ -125,7 +125,7 @@
     "status": "ਡਿਲੀਵਰੀ ਸਥਿਤੀ"
   },
   "ai": {
-    "title": "CocoSmart AI ਇੰਟੈਲੀਜੈਂਸ ਸੈਂਟਰ",
+    "title": "Ajai Coconuts AI ਇੰਟੈਲੀਜੈਂਸ ਸੈਂਟਰ",
     "subtitle": "PostgreSQL ਡੇਟਾ ਉੱਤੇ ਮਸ਼ੀਨ ਲਰਨਿੰਗ, OpenCV ਅਤੇ AI ਸਹਾਇਕ",
     "retrainModels": "AI ਮਾਡਲਾਂ ਨੂੰ ਮੁੜ-ਸਿਖਲਾਈ ਦਿਓ",
     "tabs": {
@@ -141,7 +141,7 @@
     "uploadImage": "ਨਾਰੀਅਲ / ਖੋਪਰੇ ਦੀ ਫੋਟੋ ਅਪਲੋਡ ਕਰੋ",
     "analyzeImage": "OpenCV ਗੁਣਵੱਤਾ ਜਾਂਚ ਚਲਾਓ",
     "actualMoistureNote": "ਅਸਲ ਨਮੀ-ਮੀਟਰ ਰੀਡਿੰਗ (ਵੱਖਰੇ ਤੌਰ 'ਤੇ ਦਰਜ ਕਰੋ)",
-    "askPlaceholder": "CocoSmart AI ਨੂੰ ਪੁੱਛੋ (ਜਿਵੇਂ 'ਅੱਜ ਅਸੀਂ ਕਿੰਨੇ ਹਰੇ ਨਾਰੀਅਲ ਵੇਚੇ?')",
+    "askPlaceholder": "Ajai Coconuts AI ਨੂੰ ਪੁੱਛੋ (ਜਿਵੇਂ 'ਅੱਜ ਅਸੀਂ ਕਿੰਨੇ ਹਰੇ ਨਾਰੀਅਲ ਵੇਚੇ?')",
     "askButton": "ਪੁੱਛੋ"
   },
   "parties": {
@@ -179,7 +179,7 @@
       "about": "ਸਾਡੇ ਬਾਰੇ",
       "products": "ਉਤਪਾਦ",
       "services": "ਸਾਡੀਆਂ ਸੇਵਾਵਾਂ",
-      "ai": "CocoSmart AI",
+      "ai": "Ajai Coconuts AI",
       "contact": "ਸੰਪਰਕ ਕਰੋ",
       "enquire": "ਪੁੱਛਗਿੱਛ",
       "portalLogin": "ਪੋਰਟਲ ਲੌਗਇਨ",
@@ -189,12 +189,12 @@
       "heading": "ਨਾਰੀਅਲ ਵਪਾਰ ਦੇ ਭਵਿੱਖ ਨੂੰ ਵਧਾਉਣਾ",
       "subheading": "ਸਮਾਰਟ ਨਾਰੀਅਲ ਖਰੀਦ, ਖੋਪਰਾ ਪ੍ਰਬੰਧਨ, ਪ੍ਰੋਸੈਸਿੰਗ, ਟਰਾਂਸਪੋਰਟ ਅਤੇ AI ਵਪਾਰਕ ਸੂਝ ਦੀ ਪੜਚੋਲ ਕਰੋ।",
       "ctaExplore": "ਸਾਡਾ ਵਪਾਰ ਵੇਖੋ",
-      "ctaAi": "CocoSmart AI ਵੇਖੋ"
+      "ctaAi": "Ajai Coconuts AI ਵੇਖੋ"
     },
     "about": {
-      "badge": "CocoSmart ਬਾਰੇ",
+      "badge": "Ajai Coconuts ਬਾਰੇ",
       "title": "ਏਕੀਕ੍ਰਿਤ ਨਾਰੀਅਲ ਖੇਤੀ, ਖੋਪਰਾ ਪ੍ਰੋਸੈਸਿੰਗ ਅਤੇ AI ਸੂਝ",
-      "intro": "CocoSmart ਨਾਰੀਅਲ ਖਰੀਦ, ਵੱਖਰੀ ਖੋਪਰਾ ਗ੍ਰੇਡਿੰਗ, ਟਰਾਂਸਪੋਰਟ ਅਤੇ ਡਾਟਾਬੇਸ-ਆਧਾਰਿਤ AI ਵਿਸ਼ਲੇਸ਼ਣ ਨੂੰ ਜੋੜਦਾ ਹੈ।"
+      "intro": "Ajai Coconuts ਨਾਰੀਅਲ ਖਰੀਦ, ਵੱਖਰੀ ਖੋਪਰਾ ਗ੍ਰੇਡਿੰਗ, ਟਰਾਂਸਪੋਰਟ ਅਤੇ ਡਾਟਾਬੇਸ-ਆਧਾਰਿਤ AI ਵਿਸ਼ਲੇਸ਼ਣ ਨੂੰ ਜੋੜਦਾ ਹੈ।"
     },
     "catalog": {
       "available": "ਉਪਲਬਧ",
@@ -214,7 +214,7 @@
       "aiTechTitle": "AI-ਆਧਾਰਿਤ ਖੇਤੀਬਾੜੀ ਸੂਝ",
       "qualityTitle": "ਗੁਣਵੱਤਾ ਭਰੋਸਾ ਅਤੇ ਪਾਰਦਰਸ਼ੀ ਲੇਖਾ",
       "logisticsTitle": "ਟਰਾਂਸਪੋਰਟ ਅਤੇ ਲੌਜਿਸਟਿਕਸ",
-      "whyTitle": "CocoSmart ਕਿਉਂ ਚੁਣੋ"
+      "whyTitle": "Ajai Coconuts ਕਿਉਂ ਚੁਣੋ"
     },
     "products": {
       "greenShort": "ਥੋਕ ਸਪਲਾਈ ਲਈ ਗਿਣਤੀ ਅਨੁਸਾਰ ਤਾਜ਼ੇ ਹਰੇ ਨਾਰੀਅਲ।",

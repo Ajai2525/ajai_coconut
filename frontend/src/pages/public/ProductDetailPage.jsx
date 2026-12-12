@@ -115,7 +115,7 @@ export default function ProductDetailPage() {
             <div className="flex items-start gap-2.5 rounded-2xl border border-amber-200/80 bg-amber-50/70 p-4 text-xs text-amber-900 dark:border-amber-900/50 dark:bg-amber-950/30 dark:text-amber-200">
               <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0" />
               <span>
-                CocoSmart does not invent product certifications or unverified lab test metrics. Lot-specific physical moisture readings and pricing schedules are provided upon verified enquiry or inside the staff portal.
+                Ajai Coconuts does not invent product certifications or unverified lab test metrics. Lot-specific physical moisture readings and pricing schedules are provided upon verified enquiry or inside the staff portal.
               </span>
             </div>
 
@@ -140,7 +140,7 @@ export default function ProductDetailPage() {
               Request Quote or Batch Availability for {product.defaultName}
             </h2>
             <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-              Your enquiry is stored directly in the CocoSmart trade database with product category pre-selected, allowing authorized staff to follow up promptly.
+              Your enquiry is stored directly in the Ajai Coconuts trade database with product category pre-selected, allowing authorized staff to follow up promptly.
             </p>
           </div>
           <div className="lg:col-span-3">

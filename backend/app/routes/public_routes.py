@@ -120,7 +120,7 @@ def get_public_catalog():
 
     return jsonify(
         {
-            "brand": "CocoSmart",
+            "brand": "Ajai Coconuts",
             "tagline": "Smart Solutions for a Smarter Coconut Business",
             "products": products,
             "platform_capabilities": {

@@ -53,7 +53,7 @@ export default function PublicAIShowcasePage() {
   const [assistantLoading, setAssistantLoading] = useState(false);
 
   useEffect(() => {
-    api.get("/public/ai-overview").then(setOverview).catch(() => {});
+    api.get("/public/ai-overview").then(setOverview).catch(() => { });
   }, []);
 
   useEffect(() => {
@@ -62,10 +62,10 @@ export default function PublicAIShowcasePage() {
       .get(`/ai/price-prediction?category_code=${selectedCategory}&days=14`)
       .then(setPriceData)
       .catch(() => setPriceData(null));
-    api.get("/ai/stock-prediction").then(setStockData).catch(() => {});
-    api.get(`/ai/demand-forecast?category_code=${selectedCategory}&days=14`).then(setDemandData).catch(() => {});
-    api.get("/ai/profit-insights").then(setProfitData).catch(() => {});
-    api.get("/ai/transport-intelligence").then(setTransportData).catch(() => {});
+    api.get("/ai/stock-prediction").then(setStockData).catch(() => { });
+    api.get(`/ai/demand-forecast?category_code=${selectedCategory}&days=14`).then(setDemandData).catch(() => { });
+    api.get("/ai/profit-insights").then(setProfitData).catch(() => { });
+    api.get("/ai/transport-intelligence").then(setTransportData).catch(() => { });
   }, [user, selectedCategory]);
 
   const handleVisionPreview = async (e) => {
@@ -127,7 +127,7 @@ export default function PublicAIShowcasePage() {
                 <span>Genuine Machine Learning &amp; OpenCV Analytics</span>
               </span>
               <h1 className="font-display text-4xl font-extrabold sm:text-5xl">
-                CocoSmart AI Intelligence
+                Ajai Coconuts AI Intelligence
               </h1>
               <p className="text-sm leading-relaxed text-coco-100/85 sm:text-base">
                 Built on Python, Pandas, NumPy, Scikit-learn, and OpenCV connected directly to PostgreSQL — never displaying fabricated estimates or hardcoded predictions.
@@ -445,7 +445,7 @@ export default function PublicAIShowcasePage() {
             </div>
             <div>
               <h2 className="font-display text-2xl font-bold text-stone-900 dark:text-white">
-                CocoSmart AI Business Assistant
+                Ajai Coconuts AI Business Assistant
               </h2>
               <p className="text-xs text-stone-500">
                 Permission-enforced conversational queries in English &amp; Tamil directly against live database records

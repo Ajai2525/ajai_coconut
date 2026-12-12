@@ -84,7 +84,7 @@ def analyze_customer_payments() -> dict:
             risk = "low"
 
         reminder_msg = (
-            f"Dear {cust.name}, this is a gentle reminder from CocoSmart regarding your pending balance of "
+            f"Dear {cust.name}, this is a gentle reminder from Ajai Coconuts regarding your pending balance of "
             f"INR {receivable:,.2f}"
             + (f" (INR {overdue_amt:,.2f} overdue up to {max_days_overdue} days)." if overdue_amt > 0 else ".")
             + " Kindly arrange settlement at your earliest convenience."

@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "CocoSmart",
+    "name": "Ajai Coconuts",
     "tagline": "AI-संचालित नारियल और खोपरा व्यवसाय प्रबंधन प्रणाली",
     "currency": "INR",
     "loading": "लोड हो रहा है...",
@@ -40,7 +40,7 @@
     "admin": "प्रशासन, ऑडिट और बैकअप"
   },
   "auth": {
-    "title": "CocoSmart में साइन इन करें",
+    "title": "Ajai Coconuts में साइन इन करें",
     "subtitle": "व्यावसायिक नारियल, खोपरा और परिवहन इंटेलिजेंस प्लेटफ़ॉर्म",
     "username": "उपयोगकर्ता नाम या ईमेल",
     "password": "पासवर्ड",
@@ -125,7 +125,7 @@
     "status": "डिलीवरी स्थिति"
   },
   "ai": {
-    "title": "CocoSmart AI इंटेलिजेंस सेंटर",
+    "title": "Ajai Coconuts AI इंटेलिजेंस सेंटर",
     "subtitle": "PostgreSQL डेटा पर वास्तविक मशीन लर्निंग, OpenCV और संवादात्मक विश्लेषण",
     "retrainModels": "AI मॉडल पुनः प्रशिक्षित करें",
     "tabs": {
@@ -141,7 +141,7 @@
     "uploadImage": "नारियल / खोपरा फोटो अपलोड करें",
     "analyzeImage": "OpenCV गुणवत्ता विश्लेषण चलाएं",
     "actualMoistureNote": "वास्तविक नमी-मीटर रीडिंग (अलग से दर्ज करें)",
-    "askPlaceholder": "CocoSmart AI से पूछें (जैसे 'आज हमने कितने हरे नारियल बेचे?')",
+    "askPlaceholder": "Ajai Coconuts AI से पूछें (जैसे 'आज हमने कितने हरे नारियल बेचे?')",
     "askButton": "पूछें"
   },
   "parties": {
@@ -179,7 +179,7 @@
       "about": "हमारे बारे में",
       "products": "उत्पाद",
       "services": "हमारी सेवाएँ",
-      "ai": "CocoSmart AI",
+      "ai": "Ajai Coconuts AI",
       "contact": "संपर्क करें",
       "enquire": "पूछताछ करें",
       "portalLogin": "पोर्टल लॉगिन",
@@ -189,12 +189,12 @@
       "heading": "नारियल व्यवसाय के भविष्य का विकास",
       "subheading": "स्मार्ट नारियल खरीद, खोपरा प्रबंधन, प्रसंस्करण, परिवहन और एआई-संचालित व्यावसायिक बुद्धिमत्ता का अनुभव करें।",
       "ctaExplore": "हमारा व्यवसाय देखें",
-      "ctaAi": "CocoSmart AI जानें"
+      "ctaAi": "Ajai Coconuts AI जानें"
     },
     "about": {
-      "badge": "CocoSmart परिचय",
+      "badge": "Ajai Coconuts परिचय",
       "title": "एकीकृत नारियल कृषि, खोपरा प्रसंस्करण और एआई बुद्धिमत्ता",
-      "intro": "CocoSmart नारियल सोर्सिंग, पृथक खोपरा ग्रेडिंग, परिवहन और डेटाबेस-आधारित AI विश्लेषण को जोड़ता है।"
+      "intro": "Ajai Coconuts नारियल सोर्सिंग, पृथक खोपरा ग्रेडिंग, परिवहन और डेटाबेस-आधारित AI विश्लेषण को जोड़ता है।"
     },
     "catalog": {
       "available": "स्टॉक उपलब्ध",
@@ -214,7 +214,7 @@
       "aiTechTitle": "AI-संचालित कृषि बुद्धिमत्ता",
       "qualityTitle": "गुणवत्ता आश्वासन और पारदर्शी लेखांकन",
       "logisticsTitle": "परिवहन और फ्लीट लॉजिस्टिक्स",
-      "whyTitle": "CocoSmart क्यों चुनें"
+      "whyTitle": "Ajai Coconuts क्यों चुनें"
     },
     "products": {
       "greenShort": "थोक वितरण के लिए सटीक गिनती बैचों में ताज़ा हरा नारियल।",

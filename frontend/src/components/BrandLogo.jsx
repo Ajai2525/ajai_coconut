@@ -21,7 +21,7 @@ export default function BrandLogo({ darkText = true, compact = false }) {
               darkText ? "text-stone-900 dark:text-white" : "text-white"
             }`}
           >
-            Coco<span className="text-coco-600 dark:text-coco-400">Smart</span>
+            Ajai <span className="text-coco-600 dark:text-coco-400">Coconuts</span>
           </span>
           <p
             className={`text-[10px] font-semibold uppercase tracking-[0.14em] ${

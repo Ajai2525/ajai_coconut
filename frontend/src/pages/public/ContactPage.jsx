@@ -19,7 +19,7 @@ export default function ContactPage() {
             Contact Us
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-coco-100/85">
-            Reach our procurement, sales, transportation, and technical teams. All enquiries validate cleanly and persist into the CocoSmart database.
+            Reach our procurement, sales, transportation, and technical teams. All enquiries validate cleanly and persist into the Ajai Coconuts database.
           </p>
         </div>
       </section>
@@ -79,7 +79,7 @@ export default function ContactPage() {
 
               <a
                 href={`https://wa.me/${PLACEHOLDER_CONTACT.whatsappRaw}?text=${encodeURIComponent(
-                  "Hello CocoSmart, I have a business enquiry."
+                  "Hello Ajai Coconuts, I have a business enquiry."
                 )}`}
                 target="_blank"
                 rel="noreferrer"

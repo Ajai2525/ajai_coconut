@@ -50,7 +50,7 @@ export default function PublicLayout() {
           <div className="flex flex-wrap items-center gap-4">
             <a
               href={`https://wa.me/${PLACEHOLDER_CONTACT.whatsappRaw}?text=${encodeURIComponent(
-                "Hello CocoSmart Team, I would like to enquire about coconut / copra business supply."
+                "Hello Ajai Coconuts Team, I would like to enquire about coconut / copra business supply."
               )}`}
               target="_blank"
               rel="noreferrer"
@@ -291,7 +291,7 @@ export default function PublicLayout() {
           </div>
 
           <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-stone-400 sm:flex-row">
-            <p>© {new Date().getFullYear()} CocoSmart — Coconut Business &amp; AI Intelligence Platform.</p>
+            <p>© {new Date().getFullYear()} Ajai Coconuts — Coconut Business &amp; AI Intelligence Platform.</p>
             <p>Editable company details shown as placeholders until verified business credentials are supplied.</p>
           </div>
         </div>

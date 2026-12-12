@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "CocoSmart",
+    "name": "Ajai Coconuts",
     "tagline": "AI-સંચાલિત નાળિયેર અને કોપરા વ્યવસાય વ્યવસ્થાપન સિસ્ટમ",
     "currency": "INR",
     "loading": "લોડ થઈ રહ્યું છે...",
@@ -40,7 +40,7 @@
     "admin": "એડમિન, ઓડિટ અને બેકઅપ"
   },
   "auth": {
-    "title": "CocoSmart માં સાઇન ઇન કરો",
+    "title": "Ajai Coconuts માં સાઇન ઇન કરો",
     "subtitle": "નાળિયેર, કોપરા અને પરિવહન ઇન્ટેલિજન્સ પ્લેટફોર્મ",
     "username": "વપરાશકર્તા નામ અથવા ઇમેઇલ",
     "password": "પાસવર્ડ",
@@ -125,7 +125,7 @@
     "status": "ડિલિવરી સ્થિતિ"
   },
   "ai": {
-    "title": "CocoSmart AI ઇન્ટેલિજન્સ સેન્ટર",
+    "title": "Ajai Coconuts AI ઇન્ટેલિજન્સ સેન્ટર",
     "subtitle": "PostgreSQL ડેટા પર મશીન લર્નિંગ, OpenCV અને AI સહાયક",
     "retrainModels": "AI મોડેલ્સ ફરી તાલીમ આપો",
     "tabs": {
@@ -141,7 +141,7 @@
     "uploadImage": "નાળિયેર / કોપરાનો ફોટો અપલોડ કરો",
     "analyzeImage": "OpenCV ગુણવત્તા તપાસ ચલાવો",
     "actualMoistureNote": "વાસ્તવિક ભેજ-મીટર રીડિંગ (અલગથી નોંધો)",
-    "askPlaceholder": "CocoSmart AI ને પૂછો (દા.ત. 'આજે કેટલા લીલા નાળિયેર વેચાયા?')",
+    "askPlaceholder": "Ajai Coconuts AI ને પૂછો (દા.ત. 'આજે કેટલા લીલા નાળિયેર વેચાયા?')",
     "askButton": "પૂછો"
   },
   "parties": {
@@ -179,7 +179,7 @@
       "about": "અમારા વિશે",
       "products": "ઉત્પાદનો",
       "services": "અમારી સેવાઓ",
-      "ai": "CocoSmart AI",
+      "ai": "Ajai Coconuts AI",
       "contact": "સંપર્ક કરો",
       "enquire": "પૂછપરછ કરો",
       "portalLogin": "પોર્ટલ લોગિન",
@@ -189,12 +189,12 @@
       "heading": "નાળિયેર વ્યવસાયનું ભવિષ્ય વિકસાવવું",
       "subheading": "સ્માર્ટ નાળિયેર ખરીદી, કોપરા સંચાલન, પ્રક્રિયા, પરિવહન અને AI બિઝનેસ ઇન્ટેલિજન્સનો અનુભવ કરો.",
       "ctaExplore": "અમારો વ્યવસાય જુઓ",
-      "ctaAi": "CocoSmart AI જુઓ"
+      "ctaAi": "Ajai Coconuts AI જુઓ"
     },
     "about": {
-      "badge": "CocoSmart પરિચય",
+      "badge": "Ajai Coconuts પરિચય",
       "title": "એકીકૃત નાળિયેર ખેતી, કોપરા પ્રક્રિયા અને AI બુદ્ધિમત્તા",
-      "intro": "CocoSmart નાળિયેર પ્રાપ્તિ, અલગ કોપરા ગ્રેડિંગ, પરિવહન અને ડેટાબેઝ-આધારિત AI વિશ્લેષણને જોડે છે."
+      "intro": "Ajai Coconuts નાળિયેર પ્રાપ્તિ, અલગ કોપરા ગ્રેડિંગ, પરિવહન અને ડેટાબેઝ-આધારિત AI વિશ્લેષણને જોડે છે."
     },
     "catalog": {
       "available": "ઉપલબ્ધ",
@@ -214,7 +214,7 @@
       "aiTechTitle": "AI આધારિત કૃષિ બુદ્ધિમત્તા",
       "qualityTitle": "ગુણવત્તા ખાતરી અને પારદર્શક હિસાબ",
       "logisticsTitle": "પરિવહન અને લોજિસ્ટિક્સ",
-      "whyTitle": "CocoSmart શા માટે પસંદ કરવું"
+      "whyTitle": "Ajai Coconuts શા માટે પસંદ કરવું"
     },
     "products": {
       "greenShort": "જથ્થાબંધ વિતરણ માટે નંગ મુજબ વર્ગીકૃત તાજા લીલા નાળિયેર.",

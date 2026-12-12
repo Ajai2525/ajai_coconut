@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "CocoSmart",
+    "name": "Ajai Coconuts",
     "tagline": "نظام إدارة أعمال جوز الهند والكوبرا المدعوم بالذكاء الاصطناعي",
     "currency": "INR",
     "loading": "جارٍ التحميل...",
@@ -30,7 +30,7 @@
   },
   "nav": {
     "dashboard": "لوحة تحكم المالك",
-    "aiCenter": "مركز ذكاء CocoSmart",
+    "aiCenter": "مركز ذكاء Ajai Coconuts",
     "coconut": "تجارة جوز الهند",
     "copra": "تجارة الكوبرا",
     "transport": "إدارة النقل",
@@ -40,7 +40,7 @@
     "admin": "الإدارة والتدقيق والنسخ الاحتياطي"
   },
   "auth": {
-    "title": "تسجيل الدخول إلى CocoSmart",
+    "title": "تسجيل الدخول إلى Ajai Coconuts",
     "subtitle": "منصة ذكاء الأعمال لجوز الهند والكوبرا والنقل",
     "username": "اسم المستخدم أو البريد الإلكتروني",
     "password": "كلمة المرور",
@@ -125,7 +125,7 @@
     "status": "حالة التسليم"
   },
   "ai": {
-    "title": "مركز ذكاء CocoSmart الاصطناعي",
+    "title": "مركز ذكاء Ajai Coconuts الاصطناعي",
     "subtitle": "تعلم آلي حقيقي ورؤية حاسوبية OpenCV وتحليلات محادثة متصلة بقاعدة بيانات PostgreSQL",
     "retrainModels": "إعادة تدريب نماذج AI",
     "tabs": {
@@ -141,7 +141,7 @@
     "uploadImage": "رفع صورة جوز الهند / الكوبرا",
     "analyzeImage": "تشغيل تحليل الجودة OpenCV",
     "actualMoistureNote": "قراءة مقياس الرطوبة الفعلي (تُسجل بشكل منفصل)",
-    "askPlaceholder": "اسأل CocoSmart AI (مثلاً: 'كم حبة جوز هند أخضر بعنا اليوم؟')",
+    "askPlaceholder": "اسأل Ajai Coconuts AI (مثلاً: 'كم حبة جوز هند أخضر بعنا اليوم؟')",
     "askButton": "اسأل"
   },
   "parties": {
@@ -179,7 +179,7 @@
       "about": "من نحن",
       "products": "المنتجات",
       "services": "خدماتنا",
-      "ai": "CocoSmart AI",
+      "ai": "Ajai Coconuts AI",
       "contact": "اتصل بنا",
       "enquire": "استفسر الآن",
       "portalLogin": "دخول البوابة",
@@ -189,12 +189,12 @@
       "heading": "نمو مستقبل أعمال جوز الهند",
       "subheading": "اكتشف التوريد الذكي لجوز الهند، وإدارة الكوبرا، والمعالجة، والنقل، وذكاء الأعمال المدعوم بالذكاء الاصطناعي.",
       "ctaExplore": "استكشف أعمالنا",
-      "ctaAi": "اكتشف CocoSmart AI"
+      "ctaAi": "اكتشف Ajai Coconuts AI"
     },
     "about": {
-      "badge": "حول CocoSmart",
+      "badge": "حول Ajai Coconuts",
       "title": "زراعة جوز الهند المتكاملة ومعالجة الكوبرا والذكاء الاصطناعي",
-      "intro": "يجمع CocoSmart بين توريد جوز الهند وتصنيف الكوبرا المنفصل والنقل اللوجستي وتحليلات الذكاء الاصطناعي المرتبطة بقاعدة البيانات."
+      "intro": "يجمع Ajai Coconuts بين توريد جوز الهند وتصنيف الكوبرا المنفصل والنقل اللوجستي وتحليلات الذكاء الاصطناعي المرتبطة بقاعدة البيانات."
     },
     "catalog": {
       "available": "متوفر حالياً",
@@ -214,7 +214,7 @@
       "aiTechTitle": "الذكاء الزراعي بالذكاء الاصطناعي",
       "qualityTitle": "ضمان الجودة والمحاسبة الشفافة",
       "logisticsTitle": "النقل والخدمات اللوجستية",
-      "whyTitle": "لماذا تختار CocoSmart"
+      "whyTitle": "لماذا تختار Ajai Coconuts"
     },
     "products": {
       "greenShort": "جوز هند أخضر طازج مفروز بدقة بالعدد للتوزيع بالجملة.",

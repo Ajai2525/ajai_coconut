@@ -51,7 +51,7 @@ export default function EnquiryForm({
   };
 
   const whatsappUrl = `https://wa.me/${PLACEHOLDER_CONTACT.whatsappRaw}?text=${encodeURIComponent(
-    `Hello CocoSmart, I am enquiring about ${
+    `Hello Ajai Coconuts, I am enquiring about ${
       form.product_category || defaultCategory || "Coconut & Copra supply"
     }.`
   )}`;
@@ -154,7 +154,7 @@ export default function EnquiryForm({
                 <option value="general">General Business Enquiry</option>
                 <option value="product">Product Supply / Quote</option>
                 <option value="transport">Logistics &amp; Transportation</option>
-                <option value="ai_demo">CocoSmart AI Platform Demo</option>
+                <option value="ai_demo">Ajai Coconuts AI Platform Demo</option>
               </select>
             </div>
 

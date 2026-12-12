@@ -13,10 +13,10 @@ export default function AboutPage() {
               Company Profile &amp; Operating Standards
             </p>
             <h1 className="font-display text-4xl font-extrabold sm:text-5xl">
-              About CocoSmart
+              About Ajai Coconuts
             </h1>
             <p className="text-base leading-relaxed text-coco-100/85">
-              CocoSmart unites commercial coconut and copra trade operations, dedicated transport logistics, and genuine artificial intelligence into a single accountable platform.
+              Ajai Coconuts unites commercial coconut and copra trade operations, dedicated transport logistics, and genuine artificial intelligence into a single accountable platform.
             </p>
           </div>
         </div>
@@ -30,7 +30,7 @@ export default function AboutPage() {
               Built for Modern Agricultural Trade Integrity
             </h2>
             <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-              [Company Introduction Placeholder: Replace with verified incorporation year, registered entity name, and founder profile when official corporate details are supplied.] CocoSmart is engineered to help commercial coconut traders, copra processors, and mill suppliers run transparent, traceable, data-verified supply chains without inventory mixing or double-counted logistics costs.
+              [Company Introduction Placeholder: Replace with verified incorporation year, registered entity name, and founder profile when official corporate details are supplied.] Ajai Coconuts is engineered to help commercial coconut traders, copra processors, and mill suppliers run transparent, traceable, data-verified supply chains without inventory mixing or double-counted logistics costs.
             </p>
             <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-4 text-xs text-amber-900 dark:border-amber-900/50 dark:bg-amber-950/30 dark:text-amber-200">
               <strong>Editorial Transparency Note:</strong> Historical founding dates, third-party quality certifications, and specific export port credentials are intentionally shown as editable placeholders until verified company documents are attached.
@@ -40,7 +40,7 @@ export default function AboutPage() {
           <div className="overflow-hidden rounded-3xl border border-stone-200 shadow-md dark:border-stone-800">
             <img
               src="/images/about-processing.jpg"
-              alt="CocoSmart Processing & Inspection Facility"
+              alt="Ajai Coconuts Processing & Inspection Facility"
               className="aspect-[16/10] w-full object-cover"
             />
           </div>

@@ -8,6 +8,7 @@ def _add_column_if_missing(table_name: str, column_name: str, column_ddl: str):
     inspector = inspect(conn)
     if not inspector.has_table(table_name):
         return
+        
     cols = {c["name"] for c in inspector.get_columns(table_name)}
     if column_name not in cols:
         db.session.execute(text(f"ALTER TABLE {table_name} ADD COLUMN {column_name} {column_ddl}"))

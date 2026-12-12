@@ -10,7 +10,7 @@ export const PUBLIC_PRODUCTS = [
     shortDescKey: "public.products.greenShort",
     defaultShortDesc: "Freshly harvested green coconuts sorted in piece-accurate farm batches for wholesale and beverage distribution.",
     longDescription:
-      "CocoSmart sources Green Coconuts directly from partner groves and farmer suppliers, tracking every lot in pieces with clear farm-batch QR traceability from harvest gate to buyer delivery.",
+      "Ajai Coconuts sources Green Coconuts directly from partner groves and farmer suppliers, tracking every lot in pieces with clear farm-batch QR traceability from harvest gate to buyer delivery.",
     characteristics: [
       "Strictly tracked in Pieces across procurement, storage, and dispatch",
       "Segregated from Black Coconut stock and pricing ledgers",
@@ -35,7 +35,7 @@ export const PUBLIC_PRODUCTS = [
       "Independent stock ledger measured in Pieces with zero cross-category mixing",
       "Assessed for external shell integrity via OpenCV visual inspection logs",
       "Batch-linked to supplier invoices, weighbridge trips, and buyer orders",
-      "Supports copra yield planning via the CocoSmart Yield Estimator",
+      "Supports copra yield planning via the Ajai Coconuts Yield Estimator",
     ],
     packaging: "Breathable gunny sacks and count-audited bulk warehouse stacks",
   },
@@ -50,7 +50,7 @@ export const PUBLIC_PRODUCTS = [
     shortDescKey: "public.products.fullDryShort",
     defaultShortDesc: "Thoroughly dried commercial copra cups tracked across kg, metric tonnes, and tare-calibrated bags.",
     longDescription:
-      "Full Dry Copra is maintained as a dedicated copra grade in CocoSmart with exact weight conversions between kilograms, tonnes, and bags, plus physically measured moisture-meter readings logged per batch.",
+      "Full Dry Copra is maintained as a dedicated copra grade at Ajai Coconuts with exact weight conversions between kilograms, tonnes, and bags, plus physically measured moisture-meter readings logged per batch.",
     characteristics: [
       "Dedicated inventory separate from Half Dry and Without Sulphur Copra",
       "Unit precision across Kilograms, Metric Tonnes, and Tare-Calibrated Bags",
@@ -90,7 +90,7 @@ export const PUBLIC_PRODUCTS = [
     shortDescKey: "public.products.noSulphurShort",
     defaultShortDesc: "Natural sulphur-free copra processed and tracked in an isolated ledger for clean-label buyers and millers.",
     longDescription:
-      "Without Sulphur Copra is handled in a strictly isolated stock and sales channel inside CocoSmart to preserve batch purity from grower procurement to customer invoice.",
+      "Without Sulphur Copra is handled in a strictly isolated stock and sales channel at Ajai Coconuts to preserve batch purity from grower procurement to customer invoice.",
     characteristics: [
       "Strictly segregated storage, batch numbering, and pricing schedule",
       "Transparent operational records backed by PostgreSQL audit history",
@@ -104,7 +104,7 @@ export const PUBLIC_PRODUCTS = [
 export const PLACEHOLDER_CONTACT = {
   phoneDisplay: "+91 00000 00000 (Business Phone Placeholder)",
   whatsappRaw: "910000000000",
-  email: "enquiries@cocosmart-business.example",
+  email: "enquiries@ajaicoconuts.example",
   address: "Industrial Agro Processing Yard, Plot [Placeholder], Coconut Trade Corridor, Tamil Nadu, India",
   hours: "Monday – Saturday, 08:30 AM – 06:30 PM IST",
 };

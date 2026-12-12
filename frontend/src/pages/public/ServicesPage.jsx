@@ -130,7 +130,7 @@ export default function ServicesPage() {
           <div className="flex flex-wrap items-center justify-between gap-6 rounded-3xl bg-coco-900 p-8 text-white">
             <div>
               <h2 className="font-display text-2xl font-extrabold">
-                Ready to inspect CocoSmart AI or initiate a trade enquiry?
+                Ready to inspect Ajai Coconuts AI or initiate a trade enquiry?
               </h2>
               <p className="mt-1 text-sm text-coco-100/80">
                 Explore live OpenCV quality preview on our AI Intelligence showcase or reach out to our trade desk.

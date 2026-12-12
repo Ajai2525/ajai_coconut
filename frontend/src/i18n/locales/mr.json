@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "CocoSmart",
+    "name": "Ajai Coconuts",
     "tagline": "AI-आधारित नारळ आणि खोबरे व्यवसाय व्यवस्थापन प्रणाली",
     "currency": "INR",
     "loading": "लोड होत आहे...",
@@ -40,7 +40,7 @@
     "admin": "प्रशासन, ऑडिट आणि बॅकअप"
   },
   "auth": {
-    "title": "CocoSmart मध्ये साइन इन करा",
+    "title": "Ajai Coconuts मध्ये साइन इन करा",
     "subtitle": "नारळ, खोबरे आणि वाहतूक इंटेलिजेंस प्लॅटफॉर्म",
     "username": "वापरकर्तानाव किंवा ईमेल",
     "password": "पासवर्ड",
@@ -125,7 +125,7 @@
     "status": "वितरण स्थिती"
   },
   "ai": {
-    "title": "CocoSmart AI इंटेलिजेंस सेंटर",
+    "title": "Ajai Coconuts AI इंटेलिजेंस सेंटर",
     "subtitle": "PostgreSQL डेटावर आधारित मशीन लर्निंग आणि OpenCV विश्लेषण",
     "retrainModels": "AI मॉडेल्स पुन्हा प्रशिक्षित करा",
     "tabs": {
@@ -141,7 +141,7 @@
     "uploadImage": "नारळ / खोबरे फोटो अपलोड करा",
     "analyzeImage": "OpenCV गुणवत्ता तपासणी करा",
     "actualMoistureNote": "प्रत्यक्ष आर्द्रता-मीटर वाचन (स्वतंत्र नोंदवा)",
-    "askPlaceholder": "CocoSmart AI ला विचारा (उदा. 'आज किती हिरवे नारळ विकले?')",
+    "askPlaceholder": "Ajai Coconuts AI ला विचारा (उदा. 'आज किती हिरवे नारळ विकले?')",
     "askButton": "विचारा"
   },
   "parties": {
@@ -179,7 +179,7 @@
       "about": "आमच्याबद्दल",
       "products": "उत्पादने",
       "services": "आमच्या सेवा",
-      "ai": "CocoSmart AI",
+      "ai": "Ajai Coconuts AI",
       "contact": "संपर्क साधा",
       "enquire": "चौकशी करा",
       "portalLogin": "पोर्टल लॉगिन",
@@ -189,12 +189,12 @@
       "heading": "नारळ व्यवसायाचे भविष्य घडवत आहोत",
       "subheading": "स्मार्ट नारळ खरेदी, खोबरे व्यवस्थापन, प्रक्रिया, वाहतूक आणि AI व्यवसाय विश्लेषण जाणून घ्या.",
       "ctaExplore": "आमचा व्यवसाय पहा",
-      "ctaAi": "CocoSmart AI पहा"
+      "ctaAi": "Ajai Coconuts AI पहा"
     },
     "about": {
-      "badge": "CocoSmart विषयी",
+      "badge": "Ajai Coconuts विषयी",
       "title": "एकात्मिक नारळ शेती, खोबरे प्रक्रिया आणि AI बुद्धिमत्ता",
-      "intro": "CocoSmart नारळ खरेदी, स्वतंत्र खोबरे प्रतवारी, वाहतूक आणि डेटाबेस-आधारित AI विश्लेषण एकत्र आणते."
+      "intro": "Ajai Coconuts नारळ खरेदी, स्वतंत्र खोबरे प्रतवारी, वाहतूक आणि डेटाबेस-आधारित AI विश्लेषण एकत्र आणते."
     },
     "catalog": {
       "available": "उपलब्ध",
@@ -214,7 +214,7 @@
       "aiTechTitle": "AI-आधारित कृषी बुद्धिमत्ता",
       "qualityTitle": "गुणवत्ता नियंत्रण व पारदर्शक हिशोब",
       "logisticsTitle": "वाहतूक व लॉजिस्टिक्स",
-      "whyTitle": "CocoSmart का निवडावे"
+      "whyTitle": "Ajai Coconuts का निवडावे"
     },
     "products": {
       "greenShort": "घाऊक पुरवठ्यासाठी नगाप्रमाणे वर्गीकृत ताजे हिरवे नारळ.",
