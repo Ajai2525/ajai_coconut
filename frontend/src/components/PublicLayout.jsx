@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import {
   ArrowRight,
+  Edit3,
   Globe,
   Lock,
   Mail,
@@ -18,13 +19,18 @@ import BrandLogo from "./BrandLogo";
 import { LANGUAGES } from "../i18n";
 import { useTheme } from "../context/ThemeContext";
 import { useAuth } from "../context/AuthContext";
-import { PLACEHOLDER_CONTACT } from "../data/publicCatalog";
+import { useSiteContent } from "../context/SiteContentContext";
 
 export default function PublicLayout() {
   const { t, i18n } = useTranslation();
   const { dark, toggleTheme } = useTheme();
   const { user } = useAuth();
+  const { siteContent } = useSiteContent();
   const [mobileOpen, setMobileOpen] = useState(false);
+
+  const brand = siteContent?.brand || {};
+  const contact = siteContent?.contact || {};
+  const waNumber = contact.whatsapp_number || "916369082525";
 
   const navLinks = [
     { to: "/", label: t("public.nav.home"), end: true },
@@ -45,12 +51,12 @@ export default function PublicLayout() {
       <div className="border-b border-coco-900/20 bg-coco-950 text-xs text-coco-100">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6 lg:px-8">
           <p className="font-medium tracking-wide text-coco-200">
-            {t("public.tagline")}
+            {brand.tagline || t("public.tagline")}
           </p>
           <div className="flex flex-wrap items-center gap-4">
             <a
-              href={`https://wa.me/${PLACEHOLDER_CONTACT.whatsappRaw}?text=${encodeURIComponent(
-                "Hello Ajai Coconuts Team, I would like to enquire about coconut / copra business supply."
+              href={`https://wa.me/${waNumber}?text=${encodeURIComponent(
+                `Hello ${brand.brand_name || "Ajai Coconuts"} Team, I would like to enquire about coconut / copra business supply.`
               )}`}
               target="_blank"
               rel="noreferrer"
@@ -190,7 +196,7 @@ export default function PublicLayout() {
             <div className="space-y-4">
               <BrandLogo darkText={false} />
               <p className="text-sm leading-relaxed text-stone-400">
-                {t("public.footer.description")}
+                {brand.footer_description || t("public.footer.description")}
               </p>
               <div className="inline-flex items-center gap-2 rounded-full border border-coco-700/60 bg-coco-900/60 px-3 py-1 text-xs font-medium text-coco-200">
                 <span>12 Languages &amp; RTL Ready</span>
@@ -276,26 +282,41 @@ export default function PublicLayout() {
               <ul className="mt-4 space-y-3 text-sm text-stone-400">
                 <li className="flex items-start gap-2.5">
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-coco-400" />
-                  <span>{PLACEHOLDER_CONTACT.address}</span>
+                  <span>{contact.address}</span>
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Phone className="h-4 w-4 shrink-0 text-coco-400" />
-                  <span>{PLACEHOLDER_CONTACT.phoneDisplay}</span>
+                  <a href={`tel:${(contact.phone || "").replace(/\s+/g, "")}`} className="hover:text-white">
+                    {contact.phone}
+                  </a>
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Mail className="h-4 w-4 shrink-0 text-coco-400" />
-                  <span>{PLACEHOLDER_CONTACT.email}</span>
+                  <a href={`mailto:${contact.email}`} className="hover:text-white">
+                    {contact.email}
+                  </a>
                 </li>
               </ul>
             </div>
           </div>
 
           <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-stone-400 sm:flex-row">
-            <p>© {new Date().getFullYear()} Ajai Coconuts (Ajai Farms) — Coconut Business &amp; AI Intelligence Platform.</p>
-            <p>{PLACEHOLDER_CONTACT.address}</p>
+            <p>© {new Date().getFullYear()} {brand.footer_copyright || "Ajai Coconuts (Ajai Farms)"}</p>
+            <p>{contact.address}</p>
           </div>
         </div>
       </footer>
+
+      {/* Owner Quick-Edit Floating Bar */}
+      {user?.role === "owner" && (
+        <Link
+          to="/portal/admin?tab=website"
+          className="fixed bottom-5 end-5 z-50 inline-flex items-center gap-2 rounded-full bg-amber-500 px-5 py-3 text-xs font-extrabold text-stone-950 shadow-xl ring-2 ring-white/80 transition hover:bg-amber-400"
+        >
+          <Edit3 className="h-4 w-4" />
+          <span>Edit Website (Owner)</span>
+        </Link>
+      )}
     </div>
   );
 }

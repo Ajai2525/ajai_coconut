@@ -1,7 +1,8 @@
 import React, { useState } from "react";
 import { CheckCircle2, MessageCircle, Send } from "lucide-react";
 import { api } from "../api/client";
-import { PLACEHOLDER_CONTACT, PUBLIC_PRODUCTS } from "../data/publicCatalog";
+import { PUBLIC_PRODUCTS } from "../data/publicCatalog";
+import { useSiteContent } from "../context/SiteContentContext";
 
 export default function EnquiryForm({
   defaultCategory = "",
@@ -50,8 +51,10 @@ export default function EnquiryForm({
     }
   };
 
-  const whatsappUrl = `https://wa.me/${PLACEHOLDER_CONTACT.whatsappRaw}?text=${encodeURIComponent(
-    `Hello Ajai Coconuts, I am enquiring about ${
+  const { siteContent } = useSiteContent();
+  const waNumber = siteContent?.contact?.whatsapp_number || "916369082525";
+  const whatsappUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(
+    `Hello ${siteContent?.brand?.brand_name || "Ajai Coconuts"}, I am enquiring about ${
       form.product_category || defaultCategory || "Coconut & Copra supply"
     }.`
   )}`;

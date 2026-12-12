@@ -1,77 +1,21 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, BarChart3, BrainCircuit, CheckCircle2, Leaf, Package, ShieldCheck, Truck } from "lucide-react";
+import { useSiteContent } from "../../context/SiteContentContext";
 
-const SERVICES = [
-  {
-    icon: Leaf,
-    badge: "Service 01",
-    title: "Coconut Sourcing",
-    desc: "Direct procurement workflows for Green Coconut and Black Coconut lots sourced from partner plantations and verified grower suppliers.",
-    bullets: [
-      "Separate category accounting in pieces with grower payable tracking",
-      "Farm-batch QR tag assignment at intake for downstream traceability",
-      "Real-time supplier settlement ledgers and balance alerts",
-    ],
-  },
-  {
-    icon: Package,
-    badge: "Service 02",
-    title: "Copra Purchasing & Sales",
-    desc: "Dedicated commercial trading across Full Dry Copra, Half Dry Copra, and Without Sulphur Copra with multi-unit accuracy.",
-    bullets: [
-      "Zero mixing across the three copra grades in pricing or inventory",
-      "Automated conversions between kilograms, tonnes, and tare-deducted bags",
-      "Copra yield estimator and buyer invoicing with PDF/Excel reports",
-    ],
-  },
-  {
-    icon: ShieldCheck,
-    badge: "Service 03",
-    title: "Quality & Stock Management",
-    desc: "Structured warehouse stock control backed by separate optical CV inspection and physical moisture-meter instruments.",
-    bullets: [
-      "Transactional stock validation that strictly prevents negative stock",
-      "Separate physical moisture % measurements stored per copra batch",
-      "Supplier lead-time replenishment alerts calculated from real consumption",
-    ],
-  },
-  {
-    icon: Truck,
-    badge: "Service 04",
-    title: "Transportation & Logistics",
-    desc: "End-to-end vehicle and driver dispatch operations connecting pickup yards, weighbridge weights, and customer deliveries.",
-    bullets: [
-      "Vehicle maintenance reminders, driver assignment, and trip status tracking",
-      "Loading vs unloading weight verification with fuel, toll, and maintenance logs",
-      "Direct linkage to Coconut or Copra transactions for true net profitability",
-    ],
-  },
-  {
-    icon: BarChart3,
-    badge: "Service 05",
-    title: "Business Analytics",
-    desc: "Audit-ready accounting and management dashboards covering division revenues, expenses, customer receivables, and P&L statements.",
-    bullets: [
-      "Strictly avoids double-counting transport or inter-division charges",
-      "Historical late-payment scoring and customer payment reminder logs",
-      "Interactive what-if profit simulation and clean CSV/Excel/PDF exports",
-    ],
-  },
-  {
-    icon: BrainCircuit,
-    badge: "Service 06",
-    title: "AI-Powered Business Intelligence",
-    desc: "Machine learning and computer vision services running directly against authorized PostgreSQL business data.",
-    bullets: [
-      "Scikit-learn price and demand forecasting per category with R² transparency",
-      "OpenCV surface defect classification alongside anomaly & duplicate detection",
-      "Bilingual English & Tamil text/voice assistant grounded in RBAC database queries",
-    ],
-  },
-];
+const SERVICE_ICONS = {
+  sourcing: Leaf,
+  copra_trade: Package,
+  quality_stock: ShieldCheck,
+  logistics: Truck,
+  analytics: BarChart3,
+  ai_intel: BrainCircuit,
+};
 
 export default function ServicesPage() {
+  const { siteContent } = useSiteContent();
+  const servicesList = siteContent?.services || [];
+
   return (
     <div className="bg-stone-50 dark:bg-stone-950">
       <section className="bg-coco-950 py-20 text-white">
@@ -90,11 +34,11 @@ export default function ServicesPage() {
 
       <section className="py-16">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 md:grid-cols-2 lg:px-8">
-          {SERVICES.map((svc) => {
-            const Icon = svc.icon;
+          {servicesList.map((svc, idx) => {
+            const Icon = SERVICE_ICONS[svc.id] || [Leaf, Package, ShieldCheck, Truck, BarChart3, BrainCircuit][idx % 6];
             return (
               <div
-                key={svc.title}
+                key={svc.id || svc.title || idx}
                 className="flex flex-col rounded-3xl border border-stone-200/80 bg-white p-8 shadow-sm transition hover:border-coco-300 dark:border-stone-800 dark:bg-stone-900"
               >
                 <div className="flex items-center justify-between gap-4">
@@ -114,8 +58,8 @@ export default function ServicesPage() {
                 </p>
 
                 <ul className="mt-5 flex-1 space-y-2.5 border-t border-stone-100 pt-5 text-sm text-stone-600 dark:border-stone-800 dark:text-stone-300">
-                  {svc.bullets.map((b) => (
-                    <li key={b} className="flex items-start gap-2.5">
+                  {(svc.bullets || []).map((b, bIdx) => (
+                    <li key={bIdx} className="flex items-start gap-2.5">
                       <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-coco-600" />
                       <span>{b}</span>
                     </li>

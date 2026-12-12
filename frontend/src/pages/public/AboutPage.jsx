@@ -1,8 +1,12 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, BrainCircuit, CheckCircle2, Compass, Leaf, Package, Target, Truck } from "lucide-react";
+import { useSiteContent } from "../../context/SiteContentContext";
 
 export default function AboutPage() {
+  const { siteContent } = useSiteContent();
+  const about = siteContent?.about || {};
+  const home = siteContent?.home || {};
   return (
     <div className="bg-white dark:bg-stone-950">
       {/* Page Header */}
@@ -10,13 +14,13 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
             <p className="text-xs font-bold uppercase tracking-widest text-amber-300">
-              Company Profile &amp; Operating Standards
+              {about.header_eyebrow}
             </p>
             <h1 className="font-display text-4xl font-extrabold sm:text-5xl">
-              About Ajai Coconuts
+              {about.page_title}
             </h1>
             <p className="text-base leading-relaxed text-coco-100/85">
-              Ajai Coconuts unites commercial coconut and copra trade operations, dedicated transport logistics, and genuine artificial intelligence into a single accountable platform.
+              {about.header_subtitle}
             </p>
           </div>
         </div>
@@ -27,10 +31,10 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div className="space-y-5">
             <h2 className="font-display text-3xl font-extrabold text-stone-900 dark:text-white">
-              Built for Modern Agricultural Trade Integrity
+              {about.story_title}
             </h2>
             <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-              [Company Introduction Placeholder: Replace with verified incorporation year, registered entity name, and founder profile when official corporate details are supplied.] Ajai Coconuts is engineered to help commercial coconut traders, copra processors, and mill suppliers run transparent, traceable, data-verified supply chains without inventory mixing or double-counted logistics costs.
+              {about.story_body}
             </p>
             <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-4 text-xs text-amber-900 dark:border-amber-900/50 dark:bg-amber-950/30 dark:text-amber-200">
               <strong>Editorial Transparency Note:</strong> Historical founding dates, third-party quality certifications, and specific export port credentials are intentionally shown as editable placeholders until verified company documents are attached.
@@ -39,7 +43,7 @@ export default function AboutPage() {
 
           <div className="overflow-hidden rounded-3xl border border-stone-200 shadow-md dark:border-stone-800">
             <img
-              src="/images/about-processing.jpg"
+              src={home.about_image || "/images/about-processing.jpg"}
               alt="Ajai Coconuts Processing & Inspection Facility"
               className="aspect-[16/10] w-full object-cover"
             />
@@ -55,10 +59,10 @@ export default function AboutPage() {
               <Compass className="h-6 w-6" />
             </div>
             <h3 className="mt-5 font-display text-2xl font-bold text-stone-900 dark:text-white">
-              Business Vision
+              {about.vision_title}
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-              To modernize traditional coconut and copra trading into an intelligent, batch-traceable agricultural enterprise where growers, processors, transporters, and buyers operate with complete clarity on weight, quality, pricing, and profitability.
+              {about.vision_body}
             </p>
           </div>
 
@@ -67,10 +71,10 @@ export default function AboutPage() {
               <Target className="h-6 w-6" />
             </div>
             <h3 className="mt-5 font-display text-2xl font-bold text-stone-900 dark:text-white">
-              Mission
+              {about.mission_title}
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-              Deliver disciplined category separation across Green Coconut, Black Coconut, Full Dry Copra, Half Dry Copra, and Without Sulphur Copra — backed by practical Scikit-learn forecasting, OpenCV surface inspection, and audited financial ledgers.
+              {about.mission_body}
             </p>
           </div>
         </div>
@@ -157,19 +161,19 @@ export default function AboutPage() {
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-stone-400">Registered Business / Farm</p>
                 <p className="mt-1 font-medium text-stone-800 dark:text-stone-200">
-                  Ajai Farms (Ajai Coconuts)
+                  {about.legal_entity_name}
                 </p>
               </div>
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-stone-400">Primary Operations Location</p>
                 <p className="mt-1 font-medium text-stone-800 dark:text-stone-200">
-                  Periya Kamitiyar Thoppu, Chinna Negamam - 642120, Pollachi, Tamil Nadu, India
+                  {about.operations_location}
                 </p>
               </div>
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-stone-400">Certifications / Licenses</p>
                 <p className="mt-1 font-medium text-stone-800 dark:text-stone-200">
-                  [Add Verified FSSAI / APEDA / GST Numbers Here]
+                  {about.certifications_note}
                 </p>
               </div>
             </div>

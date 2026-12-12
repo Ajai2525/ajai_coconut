@@ -1,6 +1,7 @@
 import React from "react";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { AuthProvider, useAuth } from "./context/AuthContext";
+import { SiteContentProvider } from "./context/SiteContentContext";
 import { ThemeProvider } from "./context/ThemeContext";
 import PublicLayout from "./components/PublicLayout";
 import PublicHomePage from "./pages/public/PublicHomePage";
@@ -43,8 +44,9 @@ export default function App() {
   return (
     <ThemeProvider>
       <AuthProvider>
-        <BrowserRouter>
-          <Routes>
+        <SiteContentProvider>
+          <BrowserRouter>
+            <Routes>
             {/* Experience 1: Public Corporate Website */}
             <Route path="/" element={<PublicLayout />}>
               <Route index element={<PublicHomePage />} />
@@ -91,6 +93,7 @@ export default function App() {
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </BrowserRouter>
+        </SiteContentProvider>
       </AuthProvider>
     </ThemeProvider>
   );

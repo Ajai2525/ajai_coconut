@@ -71,13 +71,25 @@ def update_user(user_id):
     if not u:
         return jsonify({"error": "User not found"}), 404
     data = request.get_json(silent=True) or {}
+    if "full_name" in data and (data["full_name"] or "").strip():
+        u.full_name = data["full_name"].strip()
+    if "email" in data and (data["email"] or "").strip():
+        new_email = data["email"].strip().lower()
+        existing = User.query.filter(User.email == new_email, User.id != u.id).first()
+        if existing:
+            return jsonify({"error": "Email already used by another account"}), 400
+        u.email = new_email
+    if "password" in data and data["password"]:
+        if len(data["password"]) < 6:
+            return jsonify({"error": "Password must be at least 6 characters"}), 400
+        u.password_hash = hash_password(data["password"])
     if "role" in data and data["role"] in ("owner", "manager", "accountant", "operator", "driver"):
         u.role = data["role"]
     if "is_active" in data:
         if u.id == g.current_user.id and not bool(data["is_active"]):
             return jsonify({"error": "Cannot deactivate your own account"}), 400
         u.is_active = bool(data["is_active"])
-    log_audit("update_user", "user", u.id, {"role": u.role, "is_active": u.is_active})
+    log_audit("update_user", "user", u.id, {"role": u.role, "is_active": u.is_active, "full_name": u.full_name})
     db.session.commit()
     return jsonify({"user": u.to_dict()})
 

@@ -1,23 +1,34 @@
 import React, { useEffect, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { Download, Plus, ShieldCheck, Upload } from "lucide-react";
+import { Download, Edit3, Globe, Plus, ShieldCheck, Upload } from "lucide-react";
 import { api } from "../api/client";
 import { useAuth } from "../context/AuthContext";
 import DataTable from "../components/DataTable";
 import Modal from "../components/Modal";
+import WebsiteEditorPanel from "../components/WebsiteEditorPanel";
 
 export default function AdminPage() {
   const { t } = useTranslation();
-  const { hasPermission } = useAuth();
+  const { user, hasPermission } = useAuth();
+  const [searchParams] = useSearchParams();
   const [users, setUsers] = useState([]);
   const [logs, setLogs] = useState([]);
   const [enquiries, setEnquiries] = useState([]);
-  const [tab, setTab] = useState(hasPermission("manage_users") ? "users" : "audit");
+  const initialTab = searchParams.get("tab") === "website" && user?.role === "owner"
+    ? "website"
+    : hasPermission("manage_users")
+    ? "users"
+    : "audit";
+  const [tab, setTab] = useState(initialTab);
   const [userModal, setUserModal] = useState(false);
+  const [editUserModal, setEditUserModal] = useState(false);
+  const [editingUser, setEditingUser] = useState(null);
   const [msg, setMsg] = useState("");
   const [err, setErr] = useState("");
 
   const [uForm, setUForm] = useState({ username: "", email: "", full_name: "", password: "", role: "operator" });
+  const [editForm, setEditForm] = useState({ full_name: "", email: "", role: "operator", is_active: true, password: "" });
 
   const loadData = async () => {
     const reqs = [];
@@ -30,6 +41,34 @@ export default function AdminPage() {
   useEffect(() => {
     loadData().catch((e) => setErr(e.message));
   }, []);
+
+  useEffect(() => {
+    const requested = searchParams.get("tab");
+    if (requested === "website" && user?.role === "owner") {
+      setTab("website");
+    }
+  }, [searchParams, user?.role]);
+
+  const handleEditUser = async (e) => {
+    e.preventDefault();
+    if (!editingUser) return;
+    setErr("");
+    try {
+      await api.patch(`/admin/users/${editingUser.id}`, {
+        full_name: editForm.full_name,
+        email: editForm.email,
+        role: editForm.role,
+        is_active: editForm.is_active,
+        ...(editForm.password ? { password: editForm.password } : {}),
+      });
+      setEditUserModal(false);
+      setEditingUser(null);
+      setMsg(`Updated user account '${editingUser.username}'.`);
+      await loadData();
+    } catch (error) {
+      setErr(error.message);
+    }
+  };
 
   const handleCreateUser = async (e) => {
     e.preventDefault();
@@ -100,6 +139,12 @@ export default function AdminPage() {
               Website Enquiries ({enquiries.length})
             </button>
           )}
+          {user?.role === "owner" && (
+            <button onClick={() => setTab("website")} className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-semibold ${tab === "website" ? "bg-coco-700 text-white" : "bg-amber-100 text-amber-900 dark:bg-amber-900/40 dark:text-amber-300"}`}>
+              <Globe className="h-3.5 w-3.5" />
+              <span>Edit Full Website (Owner)</span>
+            </button>
+          )}
         </div>
 
         {tab === "users" && (
@@ -110,6 +155,31 @@ export default function AdminPage() {
               { key: "email", label: "Email" },
               { key: "role", label: "Role", render: (r) => <span className="rounded-full bg-coco-100 px-2.5 py-0.5 text-xs font-semibold uppercase text-coco-800">{r.role}</span> },
               { key: "is_active", label: "Status", render: (r) => (r.is_active ? "Active" : "Inactive") },
+              {
+                key: "actions",
+                label: "Edit",
+                sortable: false,
+                render: (r) => (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setEditingUser(r);
+                      setEditForm({
+                        full_name: r.full_name || "",
+                        email: r.email || "",
+                        role: r.role || "operator",
+                        is_active: Boolean(r.is_active),
+                        password: "",
+                      });
+                      setEditUserModal(true);
+                    }}
+                    className="inline-flex items-center gap-1 rounded-lg border border-stone-200 px-2.5 py-1 text-xs font-medium text-stone-700 hover:bg-stone-100 dark:border-stone-700 dark:text-stone-200 dark:hover:bg-stone-800"
+                  >
+                    <Edit3 className="h-3 w-3" />
+                    <span>Edit</span>
+                  </button>
+                ),
+              },
             ]}
             rows={users}
           />
@@ -174,7 +244,49 @@ export default function AdminPage() {
             rows={enquiries}
           />
         )}
+        {tab === "website" && user?.role === "owner" && <WebsiteEditorPanel />}
       </div>
+
+      <Modal open={editUserModal} onClose={() => setEditUserModal(false)} title={`Edit User: ${editingUser?.username || ""}`}>
+        <form onSubmit={handleEditUser} className="space-y-3">
+          <div>
+            <label className="mb-1 block text-xs font-semibold">Full Name</label>
+            <input required value={editForm.full_name} onChange={(e) => setEditForm({ ...editForm, full_name: e.target.value })} className="input-field" />
+          </div>
+          <div className="grid grid-cols-2 gap-3">
+            <div>
+              <label className="mb-1 block text-xs font-semibold">Email</label>
+              <input type="email" required value={editForm.email} onChange={(e) => setEditForm({ ...editForm, email: e.target.value })} className="input-field" />
+            </div>
+            <div>
+              <label className="mb-1 block text-xs font-semibold">Role</label>
+              <select value={editForm.role} onChange={(e) => setEditForm({ ...editForm, role: e.target.value })} className="input-field">
+                <option value="owner">Owner</option>
+                <option value="manager">Manager</option>
+                <option value="accountant">Accountant</option>
+                <option value="operator">Operator</option>
+                <option value="driver">Driver</option>
+              </select>
+            </div>
+          </div>
+          <div className="grid grid-cols-2 gap-3">
+            <div>
+              <label className="mb-1 block text-xs font-semibold">New Password (leave blank to keep)</label>
+              <input type="password" minLength={6} value={editForm.password} onChange={(e) => setEditForm({ ...editForm, password: e.target.value })} className="input-field" placeholder="Optional" />
+            </div>
+            <div className="flex items-end pb-2">
+              <label className="flex items-center gap-2 text-xs font-semibold">
+                <input type="checkbox" checked={editForm.is_active} onChange={(e) => setEditForm({ ...editForm, is_active: e.target.checked })} />
+                <span>Account Active</span>
+              </label>
+            </div>
+          </div>
+          <div className="flex justify-end gap-2 pt-2">
+            <button type="button" onClick={() => setEditUserModal(false)} className="btn-secondary">{t("app.cancel")}</button>
+            <button type="submit" className="btn-primary">{t("app.save")}</button>
+          </div>
+        </form>
+      </Modal>
 
       <Modal open={userModal} onClose={() => setUserModal(false)} title="Create User Account">
         <form onSubmit={handleCreateUser} className="space-y-3">

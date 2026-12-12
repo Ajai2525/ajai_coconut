@@ -20,11 +20,30 @@ import {
   Truck,
 } from "lucide-react";
 import { api } from "../../api/client";
-import { PLACEHOLDER_CONTACT, PUBLIC_PRODUCTS } from "../../data/publicCatalog";
+import { PUBLIC_PRODUCTS } from "../../data/publicCatalog";
+import { useSiteContent } from "../../context/SiteContentContext";
 import EnquiryForm from "../../components/EnquiryForm";
 
 export default function PublicHomePage() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const { siteContent } = useSiteContent();
+  const isEn = (i18n.language || "en").startsWith("en");
+  const home = siteContent?.home || {};
+  const brand = siteContent?.brand || {};
+  const contact = siteContent?.contact || {};
+  const cmsProducts = siteContent?.products || {};
+
+  const mergedProducts = PUBLIC_PRODUCTS.map((p) => {
+    const ov = cmsProducts[p.category_code] || {};
+    return {
+      ...p,
+      defaultName: ov.name || p.defaultName,
+      defaultShortDesc: ov.short_desc || p.defaultShortDesc,
+      unitDisplay: ov.unit_display || p.unitDisplay,
+      image: ov.image || p.image,
+    };
+  });
+
   const [catalogMap, setCatalogMap] = useState({});
   const [capabilities, setCapabilities] = useState(null);
 
@@ -42,8 +61,8 @@ export default function PublicHomePage() {
       .catch(() => {});
   }, []);
 
-  const coconutProducts = PUBLIC_PRODUCTS.filter((p) => p.division === "Coconut");
-  const copraProducts = PUBLIC_PRODUCTS.filter((p) => p.division === "Copra");
+  const coconutProducts = mergedProducts.filter((p) => p.division === "Coconut");
+  const copraProducts = mergedProducts.filter((p) => p.division === "Copra");
 
   const renderProductCard = (product) => {
     const live = catalogMap[product.category_code];
@@ -80,14 +99,14 @@ export default function PublicHomePage() {
         <div className="flex flex-1 flex-col p-6">
           <div className="flex items-start justify-between gap-2">
             <h3 className="font-display text-xl font-bold text-stone-900 dark:text-white">
-              {t(product.nameKey, product.defaultName)}
+              {isEn ? product.defaultName : t(product.nameKey, product.defaultName)}
             </h3>
             <span className="shrink-0 rounded-lg bg-stone-100 px-2.5 py-1 text-[11px] font-semibold text-stone-600 dark:bg-stone-800 dark:text-stone-300">
               {product.unitDisplay}
             </span>
           </div>
           <p className="mt-2.5 flex-1 text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-            {t(product.shortDescKey, product.defaultShortDesc)}
+            {isEn ? product.defaultShortDesc : t(product.shortDescKey, product.defaultShortDesc)}
           </p>
 
           <div className="mt-5 flex items-center justify-between border-t border-stone-100 pt-4 dark:border-stone-800">
@@ -116,7 +135,7 @@ export default function PublicHomePage() {
       <section className="relative overflow-hidden bg-coco-950">
         <div className="absolute inset-0">
           <img
-            src="/images/hero-plantation.jpg"
+            src={home.hero_image || "/images/hero-plantation.jpg"}
             alt="Tropical Coconut Plantation"
             className="h-full w-full object-cover opacity-55"
           />
@@ -127,15 +146,15 @@ export default function PublicHomePage() {
           <div className="max-w-3xl space-y-6">
             <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-coco-900/75 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-amber-300 backdrop-blur">
               <Sparkles className="h-3.5 w-3.5" />
-              <span>{t("public.tagline")}</span>
+              <span>{isEn ? brand.tagline || t("public.tagline") : t("public.tagline")}</span>
             </div>
 
             <h1 className="font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
-              {t("public.hero.heading")}
+              {isEn ? home.hero_heading || t("public.hero.heading") : t("public.hero.heading")}
             </h1>
 
             <p className="max-w-2xl text-base leading-relaxed text-stone-200 sm:text-lg">
-              {t("public.hero.subheading")}
+              {isEn ? home.hero_subheading || t("public.hero.subheading") : t("public.hero.subheading")}
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -143,7 +162,7 @@ export default function PublicHomePage() {
                 to="/products"
                 className="inline-flex items-center gap-2 rounded-2xl bg-coco-600 px-7 py-4 text-sm font-bold text-white shadow-lg shadow-coco-950/40 transition hover:bg-coco-500"
               >
-                <span>{t("public.hero.ctaExplore")}</span>
+                <span>{isEn ? home.hero_cta_explore || t("public.hero.ctaExplore") : t("public.hero.ctaExplore")}</span>
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
@@ -151,7 +170,7 @@ export default function PublicHomePage() {
                 className="inline-flex items-center gap-2 rounded-2xl border border-white/25 bg-white/10 px-7 py-4 text-sm font-bold text-white backdrop-blur transition hover:bg-white/20"
               >
                 <BrainCircuit className="h-4 w-4 text-amber-300" />
-                <span>{t("public.hero.ctaAi")}</span>
+                <span>{isEn ? home.hero_cta_ai || t("public.hero.ctaAi") : t("public.hero.ctaAi")}</span>
               </Link>
             </div>
           </div>
@@ -200,7 +219,7 @@ export default function PublicHomePage() {
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div className="relative overflow-hidden rounded-3xl border border-stone-200/80 shadow-lg dark:border-stone-800">
             <img
-              src="/images/about-processing.jpg"
+              src={home.about_image || "/images/about-processing.jpg"}
               alt="Ajai Coconuts Coconut & Copra Grading Yard"
               className="aspect-[16/10] w-full object-cover"
               loading="lazy"
@@ -212,13 +231,13 @@ export default function PublicHomePage() {
 
           <div className="space-y-6">
             <span className="inline-block rounded-full bg-coco-100 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-coco-800 dark:bg-coco-900/50 dark:text-coco-300">
-              {t("public.about.badge")}
+              {isEn ? home.about_badge || t("public.about.badge") : t("public.about.badge")}
             </span>
             <h2 className="font-display text-3xl font-extrabold tracking-tight text-stone-900 sm:text-4xl dark:text-white">
-              {t("public.about.title")}
+              {isEn ? home.about_title || t("public.about.title") : t("public.about.title")}
             </h2>
             <p className="text-base leading-relaxed text-stone-600 dark:text-stone-400">
-              {t("public.about.intro")}
+              {isEn ? home.about_intro || t("public.about.intro") : t("public.about.intro")}
             </p>
             <div className="grid gap-4 sm:grid-cols-2">
               <div className="rounded-2xl border border-stone-200/80 bg-stone-50 p-4 dark:border-stone-800 dark:bg-stone-900">
@@ -428,10 +447,10 @@ export default function PublicHomePage() {
                 Quality Governance
               </span>
               <h2 className="font-display text-3xl font-extrabold text-stone-900 dark:text-white">
-                {t("public.sections.qualityTitle")}
+                {isEn ? home.quality_title || t("public.sections.qualityTitle") : t("public.sections.qualityTitle")}
               </h2>
               <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-                Ajai Coconuts enforces scientific honesty in agricultural grading. Optical photographs evaluate visible skin/shell appearance and surface blemishes, while actual copra moisture percentages are measured physically via moisture meters and stored in verifiable batch logs.
+                {home.quality_description}
               </p>
               <ul className="space-y-2.5 text-sm text-stone-700 dark:text-stone-300">
                 <li className="flex items-start gap-2.5">
@@ -486,7 +505,7 @@ export default function PublicHomePage() {
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <div className="order-2 overflow-hidden rounded-3xl border border-stone-200/80 shadow-lg lg:order-1 dark:border-stone-800">
               <img
-                src="/images/transport-fleet.jpg"
+                src={home.transport_image || "/images/transport-fleet.jpg"}
                 alt="Ajai Coconuts Agricultural Transport Fleet"
                 className="aspect-[16/10] w-full object-cover"
                 loading="lazy"
@@ -499,10 +518,10 @@ export default function PublicHomePage() {
                 <span>Fleet &amp; Corridor Operations</span>
               </span>
               <h2 className="font-display text-3xl font-extrabold text-stone-900 dark:text-white">
-                {t("public.sections.logisticsTitle")}
+                {isEn ? home.logistics_title || t("public.sections.logisticsTitle") : t("public.sections.logisticsTitle")}
               </h2>
               <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-                Manage agricultural trucks, assigned drivers, pickup-to-delivery routes, loading vs unloading weights, fuel usage, tolls, and scheduled vehicle maintenance in one unified ledger linked straight to batches and invoices.
+                {home.logistics_description}
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link to="/services" className="btn-secondary text-xs">
@@ -547,19 +566,19 @@ export default function PublicHomePage() {
               {t("public.nav.contact")}
             </span>
             <h2 className="font-display text-3xl font-extrabold text-stone-900 dark:text-white">
-              Connect With Ajai Coconuts Trade &amp; Technology Desk
+              {home.contact_heading}
             </h2>
             <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-              Submit wholesale supply enquiries for Green Coconut, Black Coconut, or Copra grades, or schedule a walkthrough of the Ajai Coconuts AI Intelligence platform.
+              {home.contact_description}
             </p>
             <div className="space-y-3 rounded-2xl border border-stone-200/80 bg-stone-50 p-5 text-sm dark:border-stone-800 dark:bg-stone-900">
               <div className="flex items-start gap-3">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-coco-700" />
-                <span className="text-stone-600 dark:text-stone-300">{PLACEHOLDER_CONTACT.address}</span>
+                <span className="text-stone-600 dark:text-stone-300">{contact.address}</span>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="h-4 w-4 shrink-0 text-coco-700" />
-                <span className="text-stone-600 dark:text-stone-300">{PLACEHOLDER_CONTACT.phoneDisplay}</span>
+                <span className="text-stone-600 dark:text-stone-300">{contact.phone}</span>
               </div>
             </div>
           </div>

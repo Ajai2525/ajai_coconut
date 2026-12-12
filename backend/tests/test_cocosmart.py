@@ -559,3 +559,49 @@ def test_public_corporate_website_apis(client):
     patched = client.patch(f"/api/public/enquiries/{enq_id}", json={"status": "contacted"}, headers=hdrs)
     assert patched.status_code == 200
     assert patched.get_json()["enquiry"]["status"] == "contacted"
+
+    # Owner Website CMS endpoints + RBAC enforcement + media upload
+    site_get = client.get("/api/public/site-content")
+    assert site_get.status_code == 200
+    assert site_get.get_json()["content"]["brand"]["brand_name"] == "Ajai Coconuts"
+
+    # Unauthenticated and non-owner callers cannot edit website content
+    assert client.put("/api/public/site-content", json={"home": {"hero_heading": "Hack"}}).status_code == 401
+    drv_token = _login(client, "driver", "driver123")
+    assert client.put(
+        "/api/public/site-content",
+        json={"home": {"hero_heading": "Driver Edit"}},
+        headers={"Authorization": f"Bearer {drv_token}"},
+    ).status_code == 403
+
+    # Owner can upload site media and edit hero + product descriptions
+    up_resp = client.post(
+        "/api/public/site-media",
+        data={"image": (io.BytesIO(buf.tobytes()), "hero_custom.png")},
+        content_type="multipart/form-data",
+        headers=hdrs,
+    )
+    assert up_resp.status_code == 201
+    media_url = up_resp.get_json()["url"]
+    assert client.get(media_url).status_code == 200
+
+    cms_put = client.put(
+        "/api/public/site-content",
+        json={
+            "home": {"hero_heading": "Fresh Pollachi Coconuts Daily", "hero_image": media_url},
+            "products": {"green_coconut": {"short_desc": "Updated farm-direct description."}},
+        },
+        headers=hdrs,
+    )
+    assert cms_put.status_code == 200
+    assert cms_put.get_json()["content"]["home"]["hero_heading"] == "Fresh Pollachi Coconuts Daily"
+
+    # Catalog reflects updated product description
+    updated_cat = client.get("/api/public/catalog").get_json()["products"]
+    green_item = next(p for p in updated_cat if p["category_code"] == "green_coconut")
+    assert green_item["short_desc"] == "Updated farm-direct description."
+
+    # Reset restores defaults
+    rst = client.post("/api/public/site-content/reset", json={}, headers=hdrs)
+    assert rst.status_code == 200
+    assert rst.get_json()["content"]["home"]["hero_heading"] == "Growing the Future of Coconut Business"

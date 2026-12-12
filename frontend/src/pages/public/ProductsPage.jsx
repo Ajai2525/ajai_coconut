@@ -4,9 +4,24 @@ import { useTranslation } from "react-i18next";
 import { ArrowRight, CheckCircle2, Layers } from "lucide-react";
 import { api } from "../../api/client";
 import { PUBLIC_PRODUCTS } from "../../data/publicCatalog";
+import { useSiteContent } from "../../context/SiteContentContext";
 
 export default function ProductsPage() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const { siteContent } = useSiteContent();
+  const isEn = (i18n.language || "en").startsWith("en");
+  const cmsProducts = siteContent?.products || {};
+  const mergedProducts = PUBLIC_PRODUCTS.map((p) => {
+    const ov = cmsProducts[p.category_code] || {};
+    return {
+      ...p,
+      defaultName: ov.name || p.defaultName,
+      unitDisplay: ov.unit_display || p.unitDisplay,
+      longDescription: ov.long_desc || p.longDescription,
+      characteristics: ov.characteristics || p.characteristics,
+      image: ov.image || p.image,
+    };
+  });
   const [divisionFilter, setDivisionFilter] = useState("all");
   const [catalogMap, setCatalogMap] = useState({});
 
@@ -23,7 +38,7 @@ export default function ProductsPage() {
       .catch(() => {});
   }, []);
 
-  const filtered = PUBLIC_PRODUCTS.filter((p) =>
+  const filtered = mergedProducts.filter((p) =>
     divisionFilter === "all" ? true : p.division.toLowerCase() === divisionFilter
   );
 
@@ -97,7 +112,7 @@ export default function ProductsPage() {
 
                 <div className="flex flex-1 flex-col p-6">
                   <h2 className="font-display text-xl font-bold text-stone-900 dark:text-white">
-                    {t(product.nameKey, product.defaultName)}
+                    {isEn ? product.defaultName : t(product.nameKey, product.defaultName)}
                   </h2>
                   <p className="mt-1 text-xs font-semibold text-coco-700 dark:text-coco-400">
                     Measurement Unit: {product.unitDisplay}

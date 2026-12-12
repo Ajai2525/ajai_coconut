@@ -1,6 +1,15 @@
 import React from "react";
+import { useSiteContent } from "../context/SiteContentContext";
 
 export default function BrandLogo({ darkText = true, compact = false }) {
+  const ctx = useSiteContent();
+  const brandName = ctx?.siteContent?.brand?.brand_name || "Ajai Coconuts";
+  const brandSubtitle = ctx?.siteContent?.brand?.brand_subtitle || "Coconut & Copra Intelligence";
+
+  const parts = brandName.trim().split(/\s+/);
+  const firstWord = parts[0] || "Ajai";
+  const restWords = parts.slice(1).join(" ");
+
   return (
     <div className="flex items-center gap-3 select-none">
       <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-coco-900 shadow-sm ring-1 ring-amber-400/30">
@@ -21,14 +30,15 @@ export default function BrandLogo({ darkText = true, compact = false }) {
               darkText ? "text-stone-900 dark:text-white" : "text-white"
             }`}
           >
-            Ajai <span className="text-coco-600 dark:text-coco-400">Coconuts</span>
+            {firstWord}{" "}
+            {restWords && <span className="text-coco-600 dark:text-coco-400">{restWords}</span>}
           </span>
           <p
             className={`text-[10px] font-semibold uppercase tracking-[0.14em] ${
               darkText ? "text-stone-500 dark:text-stone-400" : "text-coco-200/90"
             }`}
           >
-            Coconut &amp; Copra Intelligence
+            {brandSubtitle}
           </p>
         </div>
       )}

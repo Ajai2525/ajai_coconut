@@ -942,3 +942,22 @@ class PublicEnquiry(db.Model):
             "status": self.status,
             "created_at": self.created_at.isoformat() if self.created_at else None,
         }
+
+
+class WebsiteContent(db.Model):
+    """Owner-editable corporate website configuration (brand, pages, products, services, media)."""
+    __tablename__ = "website_contents"
+
+    id = db.Column(db.Integer, primary_key=True)
+    content_json = db.Column(db.Text, nullable=False)
+    updated_by = db.Column(db.Integer, db.ForeignKey("users.id"), nullable=True)
+    updated_at = db.Column(db.DateTime(timezone=True), nullable=False, default=utcnow, onupdate=utcnow)
+
+    def to_dict(self):
+        import json
+        return {
+            "id": self.id,
+            "content": json.loads(self.content_json) if self.content_json else {},
+            "updated_by": self.updated_by,
+            "updated_at": self.updated_at.isoformat() if self.updated_at else None,
+        }

@@ -110,8 +110,17 @@ export default function Layout() {
               {user?.role}
             </p>
           </div>
-          <div className="mb-2">
-            <Link to="/" className="btn-secondary mb-2 w-full justify-center text-xs">
+          <div className="mb-2 space-y-2">
+            {user?.role === "owner" && (
+              <Link
+                to="/portal/admin?tab=website"
+                className="flex w-full items-center justify-center gap-1.5 rounded-xl bg-amber-100 px-3 py-2 text-xs font-semibold text-amber-900 transition hover:bg-amber-200 dark:bg-amber-900/40 dark:text-amber-200"
+              >
+                <Globe className="h-3.5 w-3.5" />
+                <span>Edit Full Website</span>
+              </Link>
+            )}
+            <Link to="/" className="btn-secondary w-full justify-center text-xs">
               <ExternalLink className="h-3.5 w-3.5" />
               <span>{t("public.actions.publicWebsite")}</span>
             </Link>

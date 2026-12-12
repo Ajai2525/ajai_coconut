@@ -1,12 +1,16 @@
 import React from "react";
 import { useSearchParams } from "react-router-dom";
 import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
-import { PLACEHOLDER_CONTACT } from "../../data/publicCatalog";
+import { useSiteContent } from "../../context/SiteContentContext";
 import EnquiryForm from "../../components/EnquiryForm";
 
 export default function ContactPage() {
   const [params] = useSearchParams();
   const initialCategory = params.get("category") || "";
+  const { siteContent } = useSiteContent();
+  const contact = siteContent?.contact || {};
+  const waNumber = contact.whatsapp_number || "916369082525";
+  const mapQuery = contact.map_query || contact.address || "Pollachi Tamil Nadu India";
 
   return (
     <div className="bg-stone-50 dark:bg-stone-950">
@@ -29,7 +33,7 @@ export default function ContactPage() {
           <div className="space-y-6 lg:col-span-2">
             <div className="rounded-3xl border border-stone-200/80 bg-white p-6 shadow-sm dark:border-stone-800 dark:bg-stone-900">
               <h2 className="font-display text-lg font-bold text-stone-900 dark:text-white">
-                Ajai Farms — Contact Details
+                {contact.business_name || "Ajai Farms"} — Contact Details
               </h2>
               <p className="mt-1 text-xs text-stone-500">
                 Direct farm &amp; trade desk contact details for wholesale coconut, copra, and logistics enquiries.
@@ -41,10 +45,10 @@ export default function ContactPage() {
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-stone-400">Phone</p>
                     <a
-                      href={PLACEHOLDER_CONTACT.phoneHref}
+                      href={`tel:${(contact.phone || "").replace(/\s+/g, "")}`}
                       className="font-medium text-stone-800 hover:text-coco-700 dark:text-stone-200 dark:hover:text-coco-400"
                     >
-                      {PLACEHOLDER_CONTACT.phoneDisplay}
+                      {contact.phone}
                     </a>
                   </div>
                 </div>
@@ -54,10 +58,10 @@ export default function ContactPage() {
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-stone-400">Email</p>
                     <a
-                      href={PLACEHOLDER_CONTACT.emailHref}
+                      href={`mailto:${contact.email}`}
                       className="font-medium text-stone-800 hover:text-coco-700 dark:text-stone-200 dark:hover:text-coco-400"
                     >
-                      {PLACEHOLDER_CONTACT.email}
+                      {contact.email}
                     </a>
                   </div>
                 </div>
@@ -67,7 +71,7 @@ export default function ContactPage() {
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-stone-400">Business Address</p>
                     <p className="font-medium text-stone-800 dark:text-stone-200">
-                      {PLACEHOLDER_CONTACT.address}
+                      {contact.address}
                     </p>
                   </div>
                 </div>
@@ -77,15 +81,15 @@ export default function ContactPage() {
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-stone-400">Operating Hours</p>
                     <p className="font-medium text-stone-800 dark:text-stone-200">
-                      {PLACEHOLDER_CONTACT.hours}
+                      {contact.operating_hours}
                     </p>
                   </div>
                 </div>
               </div>
 
               <a
-                href={`https://wa.me/${PLACEHOLDER_CONTACT.whatsappRaw}?text=${encodeURIComponent(
-                  "Hello Ajai Coconuts, I have a business enquiry."
+                href={`https://wa.me/${waNumber}?text=${encodeURIComponent(
+                  `Hello ${siteContent?.brand?.brand_name || "Ajai Coconuts"}, I have a business enquiry.`
                 )}`}
                 target="_blank"
                 rel="noreferrer"
@@ -100,10 +104,10 @@ export default function ContactPage() {
             <div className="overflow-hidden rounded-3xl border border-stone-200/80 bg-white p-6 shadow-sm dark:border-stone-800 dark:bg-stone-900">
               <div className="flex items-center justify-between">
                 <h3 className="font-display text-sm font-bold text-stone-900 dark:text-white">
-                  Location — Chinna Negamam, Pollachi
+                  Location Map
                 </h3>
                 <a
-                  href={`https://maps.google.com/?q=${encodeURIComponent(PLACEHOLDER_CONTACT.mapQuery)}`}
+                  href={`https://maps.google.com/?q=${encodeURIComponent(mapQuery)}`}
                   target="_blank"
                   rel="noreferrer"
                   className="rounded-lg bg-coco-50 px-2.5 py-1 text-[11px] font-semibold text-coco-700 hover:bg-coco-100 dark:bg-coco-900/50 dark:text-coco-300"
@@ -114,7 +118,7 @@ export default function ContactPage() {
               <div className="mt-3 overflow-hidden rounded-2xl border border-stone-200 dark:border-stone-800">
                 <iframe
                   title="Ajai Farms Location Map"
-                  src={`https://maps.google.com/maps?q=${encodeURIComponent(PLACEHOLDER_CONTACT.mapQuery)}&t=&z=13&ie=UTF8&iwloc=&output=embed`}
+                  src={`https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&t=&z=13&ie=UTF8&iwloc=&output=embed`}
                   className="aspect-[16/10] w-full border-0"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"

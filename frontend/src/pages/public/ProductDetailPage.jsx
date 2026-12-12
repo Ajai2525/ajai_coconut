@@ -3,13 +3,27 @@ import { Link, useParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { ArrowLeft, CheckCircle2, Mail, Package, Phone, QrCode, ShieldAlert } from "lucide-react";
 import { api } from "../../api/client";
-import { PLACEHOLDER_CONTACT, PUBLIC_PRODUCTS } from "../../data/publicCatalog";
+import { PUBLIC_PRODUCTS } from "../../data/publicCatalog";
+import { useSiteContent } from "../../context/SiteContentContext";
 import EnquiryForm from "../../components/EnquiryForm";
 
 export default function ProductDetailPage() {
   const { slug } = useParams();
-  const { t } = useTranslation();
-  const product = PUBLIC_PRODUCTS.find((p) => p.slug === slug) || PUBLIC_PRODUCTS[0];
+  const { t, i18n } = useTranslation();
+  const { siteContent } = useSiteContent();
+  const isEn = (i18n.language || "en").startsWith("en");
+  const contact = siteContent?.contact || {};
+  const baseProduct = PUBLIC_PRODUCTS.find((p) => p.slug === slug) || PUBLIC_PRODUCTS[0];
+  const ov = siteContent?.products?.[baseProduct.category_code] || {};
+  const product = {
+    ...baseProduct,
+    defaultName: ov.name || baseProduct.defaultName,
+    unitDisplay: ov.unit_display || baseProduct.unitDisplay,
+    longDescription: ov.long_desc || baseProduct.longDescription,
+    characteristics: ov.characteristics || baseProduct.characteristics,
+    packaging: ov.packaging || baseProduct.packaging,
+    image: ov.image || baseProduct.image,
+  };
   const [liveCatalog, setLiveCatalog] = useState(null);
 
   useEffect(() => {
@@ -64,7 +78,7 @@ export default function ProductDetailPage() {
             </div>
 
             <h1 className="font-display text-4xl font-extrabold text-stone-900 dark:text-white">
-              {t(product.nameKey, product.defaultName)}
+              {isEn ? product.defaultName : t(product.nameKey, product.defaultName)}
             </h1>
 
             <p className="text-base leading-relaxed text-stone-600 dark:text-stone-400">
@@ -123,11 +137,11 @@ export default function ProductDetailPage() {
             <div className="flex flex-wrap items-center gap-5 border-t border-stone-200 pt-5 text-xs text-stone-600 dark:border-stone-800 dark:text-stone-400">
               <span className="inline-flex items-center gap-1.5">
                 <Phone className="h-3.5 w-3.5 text-coco-600" />
-                {PLACEHOLDER_CONTACT.phoneDisplay}
+                {contact.phone}
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <Mail className="h-3.5 w-3.5 text-coco-600" />
-                {PLACEHOLDER_CONTACT.email}
+                {contact.email}
               </span>
             </div>
           </div>
