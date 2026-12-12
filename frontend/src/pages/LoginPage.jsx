@@ -8,6 +8,9 @@ import { LANGUAGES } from "../i18n";
 import BrandLogo from "../components/BrandLogo";
 
 const DEMO_USERS = [
+  { role: "Owner", username: "owner", pw: "owner123" },
+  { role: "Manager", username: "manager", pw: "manager123" },
+  { role: "Accountant", username: "accountant", pw: "account123" },
   { role: "Operator", username: "operator", pw: "operator123" },
   { role: "Driver", username: "driver", pw: "driver123" },
 ];
@@ -100,7 +103,7 @@ export default function LoginPage() {
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
                 className="input-field ps-10"
-                placeholder="ajai"
+                placeholder="owner"
               />
             </div>
           </div>
