@@ -23,6 +23,7 @@ import { useSiteContent } from "../context/SiteContentContext";
 
 export default function PublicLayout() {
   const { t, i18n } = useTranslation();
+  const isEn = (i18n.language || "en").startsWith("en");
   const { dark, toggleTheme } = useTheme();
   const { user } = useAuth();
   const { siteContent } = useSiteContent();
@@ -51,7 +52,7 @@ export default function PublicLayout() {
       <div className="border-b border-coco-900/20 bg-coco-950 text-xs text-coco-100">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6 lg:px-8">
           <p className="font-medium tracking-wide text-coco-200">
-            {brand.tagline || t("public.tagline")}
+            {isEn ? brand.tagline || t("public.tagline") : t("public.tagline")}
           </p>
           <div className="flex flex-wrap items-center gap-4">
             <a
@@ -63,7 +64,7 @@ export default function PublicLayout() {
               className="hidden items-center gap-1.5 text-coco-200 transition hover:text-amber-300 sm:inline-flex"
             >
               <MessageCircle className="h-3.5 w-3.5" />
-              <span>WhatsApp Enquiry</span>
+              <span>{t("public.topbar.whatsapp")}</span>
             </a>
 
             <div className="flex items-center gap-1.5 rounded-lg bg-white/10 px-2.5 py-1">
@@ -196,10 +197,10 @@ export default function PublicLayout() {
             <div className="space-y-4">
               <BrandLogo darkText={false} />
               <p className="text-sm leading-relaxed text-stone-400">
-                {brand.footer_description || t("public.footer.description")}
+                {isEn ? brand.footer_description || t("public.footer.description") : t("public.footer.description")}
               </p>
               <div className="inline-flex items-center gap-2 rounded-full border border-coco-700/60 bg-coco-900/60 px-3 py-1 text-xs font-medium text-coco-200">
-                <span>12 Languages &amp; RTL Ready</span>
+                <span>{t("public.topbar.languagesReady")}</span>
               </div>
             </div>
 
@@ -314,7 +315,7 @@ export default function PublicLayout() {
           className="fixed bottom-5 end-5 z-50 inline-flex items-center gap-2 rounded-full bg-amber-500 px-5 py-3 text-xs font-extrabold text-stone-950 shadow-xl ring-2 ring-white/80 transition hover:bg-amber-400"
         >
           <Edit3 className="h-4 w-4" />
-          <span>Edit Website (Owner)</span>
+          <span>{t("public.topbar.editWebsite")}</span>
         </Link>
       )}
     </div>

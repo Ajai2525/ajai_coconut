@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { useTranslation } from "react-i18next";
 import { CheckCircle2, MessageCircle, Send } from "lucide-react";
 import { api } from "../api/client";
 import { PUBLIC_PRODUCTS } from "../data/publicCatalog";
@@ -10,6 +11,8 @@ export default function EnquiryForm({
   sourcePage = "contact",
   compact = false,
 }) {
+  const { t } = useTranslation();
+  const { siteContent } = useSiteContent();
   const [form, setForm] = useState({
     name: "",
     company_name: "",
@@ -51,7 +54,6 @@ export default function EnquiryForm({
     }
   };
 
-  const { siteContent } = useSiteContent();
   const waNumber = siteContent?.contact?.whatsapp_number || "916369082525";
   const whatsappUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(
     `Hello ${siteContent?.brand?.brand_name || "Ajai Coconuts"}, I am enquiring about ${
@@ -65,18 +67,13 @@ export default function EnquiryForm({
         <div className="space-y-4 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 text-emerald-900 dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-200">
           <div className="flex items-center gap-2.5">
             <CheckCircle2 className="h-6 w-6 text-emerald-600" />
-            <h3 className="font-display text-lg font-bold">Enquiry Recorded ({submitted.reference_code})</h3>
+            <h3 className="font-display text-lg font-bold">
+              {t("public.enquiryForm.recordedTitle")} ({submitted.reference_code})
+            </h3>
           </div>
-          <p className="text-sm">
-            Thank you, <span className="font-semibold">{submitted.name}</span>. Your enquiry has been stored in
-            our business database for review by our trade desk.
-          </p>
-          <button
-            type="button"
-            onClick={() => setSubmitted(null)}
-            className="btn-primary text-xs"
-          >
-            Submit Another Enquiry
+          <p className="text-sm">{t("public.enquiryForm.recordedBody")}</p>
+          <button type="button" onClick={() => setSubmitted(null)} className="btn-primary text-xs">
+            {t("public.enquiryForm.submitAnother")}
           </button>
         </div>
       ) : (
@@ -90,7 +87,7 @@ export default function EnquiryForm({
           <div className={`grid gap-4 ${compact ? "sm:grid-cols-2" : "md:grid-cols-2"}`}>
             <div>
               <label className="mb-1.5 block text-xs font-semibold text-stone-700 dark:text-stone-300">
-                Full Name *
+                {t("public.enquiryForm.fullName")}
               </label>
               <input
                 type="text"
@@ -105,7 +102,7 @@ export default function EnquiryForm({
 
             <div>
               <label className="mb-1.5 block text-xs font-semibold text-stone-700 dark:text-stone-300">
-                Company / Organization
+                {t("public.enquiryForm.company")}
               </label>
               <input
                 type="text"
@@ -118,7 +115,7 @@ export default function EnquiryForm({
 
             <div>
               <label className="mb-1.5 block text-xs font-semibold text-stone-700 dark:text-stone-300">
-                Email Address *
+                {t("public.enquiryForm.email")}
               </label>
               <input
                 type="email"
@@ -132,7 +129,7 @@ export default function EnquiryForm({
 
             <div>
               <label className="mb-1.5 block text-xs font-semibold text-stone-700 dark:text-stone-300">
-                Phone / WhatsApp Number *
+                {t("public.enquiryForm.phone")}
               </label>
               <input
                 type="tel"
@@ -147,33 +144,33 @@ export default function EnquiryForm({
 
             <div>
               <label className="mb-1.5 block text-xs font-semibold text-stone-700 dark:text-stone-300">
-                Enquiry Type
+                {t("public.enquiryForm.inquiryType")}
               </label>
               <select
                 value={form.inquiry_type}
                 onChange={(e) => setForm({ ...form, inquiry_type: e.target.value })}
                 className="input-field"
               >
-                <option value="general">General Business Enquiry</option>
-                <option value="product">Product Supply / Quote</option>
-                <option value="transport">Logistics &amp; Transportation</option>
-                <option value="ai_demo">Ajai Coconuts AI Platform Demo</option>
+                <option value="general">{t("public.enquiryForm.typeGeneral")}</option>
+                <option value="product">{t("public.enquiryForm.typeProduct")}</option>
+                <option value="transport">{t("public.enquiryForm.typeTransport")}</option>
+                <option value="ai_demo">{t("public.enquiryForm.typeAiDemo")}</option>
               </select>
             </div>
 
             <div>
               <label className="mb-1.5 block text-xs font-semibold text-stone-700 dark:text-stone-300">
-                Product Category
+                {t("public.enquiryForm.productCategory")}
               </label>
               <select
                 value={form.product_category}
                 onChange={(e) => setForm({ ...form, product_category: e.target.value })}
                 className="input-field"
               >
-                <option value="">All Coconut &amp; Copra Categories</option>
+                <option value="">{t("public.enquiryForm.allCategories")}</option>
                 {PUBLIC_PRODUCTS.map((p) => (
                   <option key={p.category_code} value={p.category_code}>
-                    {p.defaultName} ({p.unitDisplay})
+                    {t(p.nameKey, p.defaultName)} ({p.unitDisplay})
                   </option>
                 ))}
               </select>
@@ -183,21 +180,21 @@ export default function EnquiryForm({
           {!compact && (
             <div>
               <label className="mb-1.5 block text-xs font-semibold text-stone-700 dark:text-stone-300">
-                Estimated Volume / Quantity (Optional)
+                {t("public.enquiryForm.quantityInterest")}
               </label>
               <input
                 type="text"
                 value={form.quantity_interest}
                 onChange={(e) => setForm({ ...form, quantity_interest: e.target.value })}
                 className="input-field"
-                placeholder="e.g., 10,000 Pieces or 5 Metric Tonnes"
+                placeholder="10,000 / 5 MT"
               />
             </div>
           )}
 
           <div>
             <label className="mb-1.5 block text-xs font-semibold text-stone-700 dark:text-stone-300">
-              Message *
+              {t("public.enquiryForm.message")}
             </label>
             <textarea
               required
@@ -206,14 +203,14 @@ export default function EnquiryForm({
               value={form.message}
               onChange={(e) => setForm({ ...form, message: e.target.value })}
               className="input-field"
-              placeholder="Share your supply requirements, preferred copra/coconut grade, delivery corridor, or questions..."
+              placeholder={t("public.enquiryForm.messagePlaceholder")}
             />
           </div>
 
           <div className="flex flex-wrap items-center gap-3 pt-1">
             <button type="submit" disabled={submitting} className="btn-primary px-6 py-3">
               <Send className="h-4 w-4" />
-              <span>{submitting ? "Submitting..." : "Send Enquiry"}</span>
+              <span>{submitting ? t("public.enquiryForm.submitting") : t("public.enquiryForm.sendEnquiry")}</span>
             </button>
             <a
               href={whatsappUrl}
@@ -222,7 +219,7 @@ export default function EnquiryForm({
               className="inline-flex items-center gap-2 rounded-xl border border-emerald-600/30 bg-emerald-50 px-5 py-3 text-sm font-semibold text-emerald-800 transition hover:bg-emerald-100 dark:border-emerald-700/50 dark:bg-emerald-950/60 dark:text-emerald-300"
             >
               <MessageCircle className="h-4 w-4" />
-              <span>WhatsApp Enquiry</span>
+              <span>{t("public.enquiryForm.whatsappEnquiry")}</span>
             </a>
           </div>
         </form>

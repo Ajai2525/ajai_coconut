@@ -1,16 +1,18 @@
 import React, { useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { CheckCircle2, ExternalLink, ImagePlus, Plus, RotateCcw, Save, Trash2 } from "lucide-react";
 import { useSiteContent } from "../context/SiteContentContext";
 
 const SECTION_TABS = [
-  { id: "brand_contact", label: "Brand & Contact" },
-  { id: "home", label: "Home Sections & Photos" },
-  { id: "about", label: "About Page" },
-  { id: "products", label: "Products (5 Categories)" },
-  { id: "services", label: "Services (6 Cards)" },
+  { id: "brand_contact", labelKey: "cms.tabs.brand_contact" },
+  { id: "home", labelKey: "cms.tabs.home" },
+  { id: "about", labelKey: "cms.tabs.about" },
+  { id: "products", labelKey: "cms.tabs.products" },
+  { id: "services", labelKey: "cms.tabs.services" },
 ];
 
 export default function WebsiteEditorPanel() {
+  const { t } = useTranslation();
   const { siteContent, updatedAt, saveSiteContent, resetSiteContent, uploadSiteMedia } = useSiteContent();
   const [draft, setDraft] = useState(() => JSON.parse(JSON.stringify(siteContent)));
   const [subTab, setSubTab] = useState("brand_contact");
@@ -149,25 +151,25 @@ export default function WebsiteEditorPanel() {
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-coco-200 bg-coco-50/70 p-4 dark:border-coco-900/60 dark:bg-coco-950/30">
         <div>
           <h3 className="font-display text-base font-bold text-stone-900 dark:text-white">
-            Full Website Editor (Owner CMS)
+            {t("cms.title")}
           </h3>
           <p className="text-xs text-stone-600 dark:text-stone-400">
-            Edit corporate text, Pollachi contact details, hero/section photos, 5 product specs, and 6 services live.
-            {updatedAt ? ` Last saved: ${new Date(updatedAt).toLocaleString()}` : ""}
+            {t("cms.subtitle")}
+            {updatedAt ? ` (${new Date(updatedAt).toLocaleString()})` : ""}
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <a href="/" target="_blank" rel="noreferrer" className="btn-secondary text-xs">
             <ExternalLink className="h-3.5 w-3.5" />
-            <span>View Public Site</span>
+            <span>{t("cms.viewPublicSite")}</span>
           </a>
           <button type="button" onClick={handleReset} disabled={saving} className="btn-secondary text-xs text-rose-600">
             <RotateCcw className="h-3.5 w-3.5" />
-            <span>Reset Defaults</span>
+            <span>{t("cms.resetDefaults")}</span>
           </button>
           <button type="button" onClick={handleSave} disabled={saving} className="btn-primary text-xs">
             <Save className="h-3.5 w-3.5" />
-            <span>{saving ? "Saving..." : "Save Website Changes"}</span>
+            <span>{saving ? t("cms.saving") : t("cms.saveChanges")}</span>
           </button>
         </div>
       </div>
@@ -193,7 +195,7 @@ export default function WebsiteEditorPanel() {
                 : "bg-stone-100 text-stone-700 hover:bg-stone-200 dark:bg-stone-800 dark:text-stone-300"
             }`}
           >
-            {tItem.label}
+            {t(tItem.labelKey)}
           </button>
         ))}
       </div>
@@ -352,7 +354,7 @@ export default function WebsiteEditorPanel() {
                 className="btn-secondary text-xs"
               >
                 <Plus className="h-3.5 w-3.5" />
-                <span>Add Service Card</span>
+                <span>{t("cms.addService")}</span>
               </button>
             </div>
             <div className="grid gap-5 md:grid-cols-2">
@@ -373,7 +375,7 @@ export default function WebsiteEditorPanel() {
                       className="inline-flex items-center gap-1 rounded-lg border border-rose-200 px-2.5 py-1 text-xs font-medium text-rose-700 hover:bg-rose-50 dark:border-rose-900/60 dark:text-rose-300"
                     >
                       <Trash2 className="h-3 w-3" />
-                      <span>Delete Card</span>
+                      <span>{t("cms.deleteCard")}</span>
                     </button>
                   </div>
                   <div className="grid gap-3 sm:grid-cols-2">
@@ -402,7 +404,7 @@ export default function WebsiteEditorPanel() {
         <div className="flex justify-end border-t border-stone-200 pt-4 dark:border-stone-800">
           <button type="submit" disabled={saving} className="btn-primary px-6 py-2.5">
             <Save className="h-4 w-4" />
-            <span>{saving ? "Saving..." : "Save Website Changes"}</span>
+            <span>{saving ? t("cms.saving") : t("cms.saveChanges")}</span>
           </button>
         </div>
       </form>

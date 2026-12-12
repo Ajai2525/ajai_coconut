@@ -117,7 +117,7 @@ export default function Layout() {
                 className="flex w-full items-center justify-center gap-1.5 rounded-xl bg-amber-100 px-3 py-2 text-xs font-semibold text-amber-900 transition hover:bg-amber-200 dark:bg-amber-900/40 dark:text-amber-200"
               >
                 <Globe className="h-3.5 w-3.5" />
-                <span>Edit Full Website</span>
+                <span>{t("admin.editWebsiteShort")}</span>
               </Link>
             )}
             <Link to="/" className="btn-secondary w-full justify-center text-xs">

@@ -1,43 +1,45 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import { ArrowRight, BrainCircuit, CheckCircle2, Compass, Leaf, Package, Target, Truck } from "lucide-react";
 import { useSiteContent } from "../../context/SiteContentContext";
 
 export default function AboutPage() {
+  const { t, i18n } = useTranslation();
   const { siteContent } = useSiteContent();
+  const isEn = (i18n.language || "en").startsWith("en");
   const about = siteContent?.about || {};
   const home = siteContent?.home || {};
+
   return (
     <div className="bg-white dark:bg-stone-950">
-      {/* Page Header */}
       <section className="relative overflow-hidden bg-coco-950 py-20 text-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
             <p className="text-xs font-bold uppercase tracking-widest text-amber-300">
-              {about.header_eyebrow}
+              {isEn ? about.header_eyebrow || t("public.aboutPage.eyebrow") : t("public.aboutPage.eyebrow")}
             </p>
             <h1 className="font-display text-4xl font-extrabold sm:text-5xl">
-              {about.page_title}
+              {isEn ? about.page_title || t("public.aboutPage.title") : t("public.aboutPage.title")}
             </h1>
             <p className="text-base leading-relaxed text-coco-100/85">
-              {about.header_subtitle}
+              {isEn ? about.header_subtitle || t("public.aboutPage.subtitle") : t("public.aboutPage.subtitle")}
             </p>
           </div>
         </div>
       </section>
 
-      {/* Introduction + Image */}
       <section className="py-16">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div className="space-y-5">
             <h2 className="font-display text-3xl font-extrabold text-stone-900 dark:text-white">
-              {about.story_title}
+              {isEn ? about.story_title || t("public.aboutPage.storyTitle") : t("public.aboutPage.storyTitle")}
             </h2>
             <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-              {about.story_body}
+              {isEn ? about.story_body || t("public.aboutPage.storyBody") : t("public.aboutPage.storyBody")}
             </p>
             <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-4 text-xs text-amber-900 dark:border-amber-900/50 dark:bg-amber-950/30 dark:text-amber-200">
-              <strong>Editorial Transparency Note:</strong> Historical founding dates, third-party quality certifications, and specific export port credentials are intentionally shown as editable placeholders until verified company documents are attached.
+              {t("public.aboutPage.transparencyNote")}
             </div>
           </div>
 
@@ -51,7 +53,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Vision & Mission */}
       <section className="border-y border-stone-200/70 bg-stone-50 py-16 dark:border-stone-800 dark:bg-stone-900/40">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 md:grid-cols-2 lg:px-8">
           <div className="rounded-3xl border border-stone-200 bg-white p-8 dark:border-stone-800 dark:bg-stone-900">
@@ -59,10 +60,10 @@ export default function AboutPage() {
               <Compass className="h-6 w-6" />
             </div>
             <h3 className="mt-5 font-display text-2xl font-bold text-stone-900 dark:text-white">
-              {about.vision_title}
+              {isEn ? about.vision_title || t("public.aboutPage.visionTitle") : t("public.aboutPage.visionTitle")}
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-              {about.vision_body}
+              {isEn ? about.vision_body || t("public.aboutPage.visionBody") : t("public.aboutPage.visionBody")}
             </p>
           </div>
 
@@ -71,58 +72,41 @@ export default function AboutPage() {
               <Target className="h-6 w-6" />
             </div>
             <h3 className="mt-5 font-display text-2xl font-bold text-stone-900 dark:text-white">
-              {about.mission_title}
+              {isEn ? about.mission_title || t("public.aboutPage.missionTitle") : t("public.aboutPage.missionTitle")}
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-              {about.mission_body}
+              {isEn ? about.mission_body || t("public.aboutPage.missionBody") : t("public.aboutPage.missionBody")}
             </p>
           </div>
         </div>
       </section>
 
-      {/* Four Core Operational Pillars */}
       <section className="py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-display text-3xl font-extrabold text-stone-900 dark:text-white">
-            Core Domain Expertise
+            {t("public.aboutPage.expertiseHeading")}
           </h2>
           <div className="mt-8 grid gap-6 md:grid-cols-2">
             {[
               {
                 icon: Leaf,
-                title: "Coconut Business Expertise",
-                points: [
-                  "Dedicated procurement and piece-count ledgers for Green Coconut and Black Coconut",
-                  "Farm-lot supplier balances, batch QR generation, and wholesale invoicing",
-                  "Independent revenue, stock movement, and net margin calculation after linked transport",
-                ],
+                title: t("public.aboutPage.exp1Title"),
+                points: [t("public.aboutPage.exp1B1"), t("public.aboutPage.exp1B2"), t("public.aboutPage.exp1B3")],
               },
               {
                 icon: Package,
-                title: "Copra Business Expertise",
-                points: [
-                  "Strict isolation among Full Dry Copra, Half Dry Copra, and Without Sulphur Copra",
-                  "Automated unit precision across kg, metric tonnes, standard bags, and bag tare weight",
-                  "Separate physical moisture-meter % recording stored cleanly against batch lots",
-                ],
+                title: t("public.aboutPage.exp2Title"),
+                points: [t("public.aboutPage.exp2B1"), t("public.aboutPage.exp2B2"), t("public.aboutPage.exp2B3")],
               },
               {
                 icon: Truck,
-                title: "Transportation Operations",
-                points: [
-                  "Vehicle fleet registry, maintenance logs, and assigned driver records",
-                  "Pickup-to-delivery weight verification, fuel usage, toll tracking, and cost per kg",
-                  "Direct transaction linkage so transport expenses never go untracked or double-counted",
-                ],
+                title: t("public.aboutPage.exp3Title"),
+                points: [t("public.aboutPage.exp3B1"), t("public.aboutPage.exp3B2"), t("public.aboutPage.exp3B3")],
               },
               {
                 icon: BrainCircuit,
-                title: "Technology & AI Innovation",
-                points: [
-                  "PostgreSQL-backed predictive ML models for price, stock depletion, and category demand",
-                  "OpenCV visual inspection and defect classification with explicit optical limitations",
-                  "12-language international accessibility with full RTL support for Urdu & Arabic",
-                ],
+                title: t("public.aboutPage.exp4Title"),
+                points: [t("public.aboutPage.exp4B1"), t("public.aboutPage.exp4B2"), t("public.aboutPage.exp4B3")],
               },
             ].map((pillar) => {
               const Icon = pillar.icon;
@@ -135,9 +119,7 @@ export default function AboutPage() {
                     <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-coco-700 text-white">
                       <Icon className="h-5 w-5" />
                     </div>
-                    <h3 className="font-display text-xl font-bold text-stone-900 dark:text-white">
-                      {pillar.title}
-                    </h3>
+                    <h3 className="font-display text-xl font-bold text-stone-900 dark:text-white">{pillar.title}</h3>
                   </div>
                   <ul className="mt-5 space-y-2.5 text-sm text-stone-600 dark:text-stone-400">
                     {pillar.points.map((pt) => (
@@ -152,38 +134,37 @@ export default function AboutPage() {
             })}
           </div>
 
-          {/* Corporate Details & Credentials Card */}
           <div className="mt-12 rounded-3xl border border-stone-200 bg-stone-50 p-7 dark:border-stone-800 dark:bg-stone-900">
             <h3 className="font-display text-lg font-bold text-stone-900 dark:text-white">
-              Business Location &amp; Corporate Credentials
+              {t("public.aboutPage.detailsHeading")}
             </h3>
             <div className="mt-4 grid gap-4 text-sm text-stone-600 sm:grid-cols-3 dark:text-stone-400">
               <div>
-                <p className="text-xs font-bold uppercase tracking-wider text-stone-400">Registered Business / Farm</p>
-                <p className="mt-1 font-medium text-stone-800 dark:text-stone-200">
-                  {about.legal_entity_name}
+                <p className="text-xs font-bold uppercase tracking-wider text-stone-400">
+                  {t("public.aboutPage.legalLabel")}
                 </p>
+                <p className="mt-1 font-medium text-stone-800 dark:text-stone-200">{about.legal_entity_name}</p>
               </div>
               <div>
-                <p className="text-xs font-bold uppercase tracking-wider text-stone-400">Primary Operations Location</p>
-                <p className="mt-1 font-medium text-stone-800 dark:text-stone-200">
-                  {about.operations_location}
+                <p className="text-xs font-bold uppercase tracking-wider text-stone-400">
+                  {t("public.aboutPage.locationLabel")}
                 </p>
+                <p className="mt-1 font-medium text-stone-800 dark:text-stone-200">{about.operations_location}</p>
               </div>
               <div>
-                <p className="text-xs font-bold uppercase tracking-wider text-stone-400">Certifications / Licenses</p>
-                <p className="mt-1 font-medium text-stone-800 dark:text-stone-200">
-                  {about.certifications_note}
+                <p className="text-xs font-bold uppercase tracking-wider text-stone-400">
+                  {t("public.aboutPage.certsLabel")}
                 </p>
+                <p className="mt-1 font-medium text-stone-800 dark:text-stone-200">{about.certifications_note}</p>
               </div>
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link to="/products" className="btn-primary text-xs">
-                <span>Browse Products</span>
+                <span>{t("public.aboutPage.browseProducts")}</span>
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link to="/contact" className="btn-secondary text-xs">
-                <span>Contact Trade Desk</span>
+                <span>{t("public.aboutPage.contactTradeDesk")}</span>
               </Link>
             </div>
           </div>

@@ -42,11 +42,9 @@ def seed(reset: bool = False):
             db.create_all()
             ensure_product_stocks_seeded()
 
-        # 1. Seed Users (always ensure demo accounts exist)
+        # 1. Seed Users (always ensure ajai is the sole owner + staff accounts)
         demo_users = [
-            ("owner", "owner@cocosmart.in", "Arjun Sundaram (Owner)", "owner123", "owner"),
-            ("manager", "manager@cocosmart.in", "Kavitha Nair (Manager)", "manager123", "manager"),
-            ("accountant", "accounts@cocosmart.in", "Ramesh Iyer (Accountant)", "account123", "accountant"),
+            ("ajai", "nvajai07@gmail.com", "ajai", "ajai1234", "owner"),
             ("operator", "ops@cocosmart.in", "Murugan K (Yard Operator)", "operator123", "operator"),
             ("driver", "driver@cocosmart.in", "Selvam P (Fleet Driver)", "driver123", "driver"),
         ]
@@ -66,7 +64,7 @@ def seed(reset: bool = False):
             print("Database already contains transactions. Skipping demo seed (pass --reset to recreate).")
             return
 
-        owner = User.query.filter_by(username="owner").first()
+        owner = User.query.filter_by(username="ajai").first()
 
         # 2. Seed Customers & Suppliers
         parties_data = [

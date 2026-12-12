@@ -139,7 +139,7 @@ export default function AdminPage() {
         {hasPermission("manage_users") && (
           <button onClick={() => setUserModal(true)} className="btn-primary">
             <Plus className="h-4 w-4" />
-            <span>Add User</span>
+            <span>{t("admin.addUser")}</span>
           </button>
         )}
       </div>
@@ -166,13 +166,13 @@ export default function AdminPage() {
           )}
           {hasPermission("manage_parties") && (
             <button onClick={() => setTab("enquiries")} className={`rounded-xl px-4 py-2 text-xs font-semibold ${tab === "enquiries" ? "bg-coco-700 text-white" : "bg-stone-100 text-stone-700 dark:bg-stone-800 dark:text-stone-300"}`}>
-              Website Enquiries ({enquiries.length})
+              {t("admin.websiteEnquiries")} ({enquiries.length})
             </button>
           )}
           {user?.role === "owner" && (
             <button onClick={() => setTab("website")} className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-semibold ${tab === "website" ? "bg-coco-700 text-white" : "bg-amber-100 text-amber-900 dark:bg-amber-900/40 dark:text-amber-300"}`}>
               <Globe className="h-3.5 w-3.5" />
-              <span>Edit Full Website (Owner)</span>
+              <span>{t("admin.editFullWebsite")}</span>
             </button>
           )}
         </div>
@@ -180,14 +180,14 @@ export default function AdminPage() {
         {tab === "users" && (
           <DataTable
             columns={[
-              { key: "username", label: "Username" },
-              { key: "full_name", label: "Full Name" },
-              { key: "email", label: "Email" },
-              { key: "role", label: "Role", render: (r) => <span className="rounded-full bg-coco-100 px-2.5 py-0.5 text-xs font-semibold uppercase text-coco-800">{r.role}</span> },
-              { key: "is_active", label: "Status", render: (r) => (r.is_active ? "Active" : "Inactive") },
+              { key: "username", label: t("admin.username") },
+              { key: "full_name", label: t("admin.fullName") },
+              { key: "email", label: t("admin.email") },
+              { key: "role", label: t("admin.role"), render: (r) => <span className="rounded-full bg-coco-100 px-2.5 py-0.5 text-xs font-semibold uppercase text-coco-800">{r.role}</span> },
+              { key: "is_active", label: t("admin.status"), render: (r) => (r.is_active ? t("admin.active") : t("admin.inactive")) },
               {
                 key: "actions",
-                label: "Actions",
+                label: t("admin.actions"),
                 sortable: false,
                 render: (r) => (
                   <div className="flex items-center gap-1.5">
@@ -207,17 +207,17 @@ export default function AdminPage() {
                       className="inline-flex items-center gap-1 rounded-lg border border-stone-200 px-2.5 py-1 text-xs font-medium text-stone-700 hover:bg-stone-100 dark:border-stone-700 dark:text-stone-200 dark:hover:bg-stone-800"
                     >
                       <Edit3 className="h-3 w-3" />
-                      <span>Edit</span>
+                      <span>{t("admin.edit")}</span>
                     </button>
                     <button
                       type="button"
                       disabled={user?.id === r.id}
                       onClick={() => handleDeleteUser(r)}
-                      title={user?.id === r.id ? "Cannot delete your own account" : "Delete user"}
+                      title={user?.id === r.id ? t("admin.cannotDeleteSelf") : t("admin.delete")}
                       className="inline-flex items-center gap-1 rounded-lg border border-rose-200 px-2.5 py-1 text-xs font-medium text-rose-700 hover:bg-rose-50 disabled:cursor-not-allowed disabled:opacity-40 dark:border-rose-900/60 dark:text-rose-300 dark:hover:bg-rose-950/40"
                     >
                       <Trash2 className="h-3 w-3" />
-                      <span>Delete</span>
+                      <span>{t("admin.delete")}</span>
                     </button>
                   </div>
                 ),
@@ -258,15 +258,15 @@ export default function AdminPage() {
         {tab === "enquiries" && (
           <DataTable
             columns={[
-              { key: "reference_code", label: "Ref" },
-              { key: "name", label: "Contact" },
-              { key: "email", label: "Email" },
-              { key: "phone", label: "Phone" },
-              { key: "product_name", label: "Product", render: (r) => r.product_name || r.inquiry_type },
-              { key: "message", label: "Message", render: (r) => <span className="line-clamp-2 max-w-xs text-xs">{r.message}</span> },
+              { key: "reference_code", label: t("admin.ref") },
+              { key: "name", label: t("admin.contact") },
+              { key: "email", label: t("admin.email") },
+              { key: "phone", label: t("public.contactPage.phoneLabel") },
+              { key: "product_name", label: t("admin.product"), render: (r) => r.product_name || r.inquiry_type },
+              { key: "message", label: t("admin.message"), render: (r) => <span className="line-clamp-2 max-w-xs text-xs">{r.message}</span> },
               {
                 key: "status",
-                label: "Status",
+                label: t("admin.status"),
                 render: (r) => (
                   <select
                     value={r.status}
@@ -276,15 +276,15 @@ export default function AdminPage() {
                     }}
                     className="rounded-lg border border-stone-300 bg-white px-2 py-1 text-xs dark:border-stone-700 dark:bg-stone-800"
                   >
-                    <option value="new">New</option>
-                    <option value="contacted">Contacted</option>
-                    <option value="closed">Closed</option>
+                    <option value="new">{t("admin.statusNew")}</option>
+                    <option value="contacted">{t("admin.statusContacted")}</option>
+                    <option value="closed">{t("admin.statusClosed")}</option>
                   </select>
                 ),
               },
               {
                 key: "delete_enq",
-                label: "Delete",
+                label: t("admin.delete"),
                 sortable: false,
                 render: (r) => (
                   <button
@@ -293,7 +293,7 @@ export default function AdminPage() {
                     className="inline-flex items-center gap-1 rounded-lg border border-rose-200 px-2.5 py-1 text-xs font-medium text-rose-700 hover:bg-rose-50 dark:border-rose-900/60 dark:text-rose-300 dark:hover:bg-rose-950/40"
                   >
                     <Trash2 className="h-3 w-3" />
-                    <span>Delete</span>
+                    <span>{t("admin.delete")}</span>
                   </button>
                 ),
               },
@@ -304,19 +304,19 @@ export default function AdminPage() {
         {tab === "website" && user?.role === "owner" && <WebsiteEditorPanel />}
       </div>
 
-      <Modal open={editUserModal} onClose={() => setEditUserModal(false)} title={`Edit User: ${editingUser?.username || ""}`}>
+      <Modal open={editUserModal} onClose={() => setEditUserModal(false)} title={`${t("admin.editUser")}: ${editingUser?.username || ""}`}>
         <form onSubmit={handleEditUser} className="space-y-3">
           <div>
-            <label className="mb-1 block text-xs font-semibold">Full Name</label>
+            <label className="mb-1 block text-xs font-semibold">{t("admin.fullName")}</label>
             <input required value={editForm.full_name} onChange={(e) => setEditForm({ ...editForm, full_name: e.target.value })} className="input-field" />
           </div>
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="mb-1 block text-xs font-semibold">Email</label>
+              <label className="mb-1 block text-xs font-semibold">{t("admin.email")}</label>
               <input type="email" required value={editForm.email} onChange={(e) => setEditForm({ ...editForm, email: e.target.value })} className="input-field" />
             </div>
             <div>
-              <label className="mb-1 block text-xs font-semibold">Role</label>
+              <label className="mb-1 block text-xs font-semibold">{t("admin.role")}</label>
               <select value={editForm.role} onChange={(e) => setEditForm({ ...editForm, role: e.target.value })} className="input-field">
                 <option value="owner">Owner</option>
                 <option value="manager">Manager</option>
@@ -328,13 +328,13 @@ export default function AdminPage() {
           </div>
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="mb-1 block text-xs font-semibold">New Password (leave blank to keep)</label>
+              <label className="mb-1 block text-xs font-semibold">{t("admin.newPassword")}</label>
               <input type="password" minLength={6} value={editForm.password} onChange={(e) => setEditForm({ ...editForm, password: e.target.value })} className="input-field" placeholder="Optional" />
             </div>
             <div className="flex items-end pb-2">
               <label className="flex items-center gap-2 text-xs font-semibold">
                 <input type="checkbox" checked={editForm.is_active} onChange={(e) => setEditForm({ ...editForm, is_active: e.target.checked })} />
-                <span>Account Active</span>
+                <span>{t("admin.accountActive")}</span>
               </label>
             </div>
           </div>
@@ -345,7 +345,7 @@ export default function AdminPage() {
         </form>
       </Modal>
 
-      <Modal open={userModal} onClose={() => setUserModal(false)} title="Create User Account">
+      <Modal open={userModal} onClose={() => setUserModal(false)} title={t("admin.createUserTitle")}>
         <form onSubmit={handleCreateUser} className="space-y-3">
           <div className="grid grid-cols-2 gap-3">
             <div>
