@@ -208,6 +208,7 @@ export default function WebsiteEditorPanel() {
               <h4 className="font-display text-sm font-bold text-stone-900 dark:text-white">Brand &amp; Header/Footer</h4>
               {renderInput("Brand Name", draft.brand?.brand_name, (v) => setNested("brand", "brand_name", v))}
               {renderInput("Header Subtitle", draft.brand?.brand_subtitle, (v) => setNested("brand", "brand_subtitle", v))}
+              {renderImagePicker("Brand Logo Image", draft.brand?.logo_url, "brand_logo", (url) => setNested("brand", "logo_url", url))}
               {renderInput("Top Tagline", draft.brand?.tagline, (v) => setNested("brand", "tagline", v))}
               {renderInput("Footer Description", draft.brand?.footer_description, (v) => setNested("brand", "footer_description", v), true, 3)}
               {renderInput("Footer Copyright Line", draft.brand?.footer_copyright, (v) => setNested("brand", "footer_copyright", v))}

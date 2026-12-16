@@ -34,6 +34,7 @@ DEFAULT_SITE_CONTENT = {
     "brand": {
         "brand_name": "Ajai Coconuts",
         "brand_subtitle": "Coconut & Copra Intelligence",
+        "logo_url": "/images/ajai-coconuts-logo.png",
         "tagline": "Smart Solutions for a Smarter Coconut Business",
         "footer_description": "Genuine AI-powered coconut and copra enterprise combining trade operations, fleet logistics, and machine learning intelligence.",
         "footer_copyright": "Ajai Coconuts (Ajai Farms) — Coconut Business & AI Intelligence Platform.",
