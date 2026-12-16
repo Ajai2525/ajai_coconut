@@ -3,20 +3,18 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import {
   ArrowRight,
-  BarChart3,
-  BrainCircuit,
-  Camera,
+  Award,
   CheckCircle2,
-  Cpu,
+  Droplets,
   Layers,
   Leaf,
   MapPin,
   PackageCheck,
   Phone,
-  QrCode,
   Scale,
   ShieldCheck,
   Sparkles,
+  Sun,
   Truck,
 } from "lucide-react";
 import { api } from "../../api/client";
@@ -168,10 +166,10 @@ export default function PublicHomePage() {
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
-                to="/intelligence"
+                to="/contact"
                 className="inline-flex items-center gap-2 rounded-2xl border border-white/25 bg-white/10 px-7 py-4 text-sm font-bold text-white backdrop-blur transition hover:bg-white/20"
               >
-                <BrainCircuit className="h-4 w-4 text-amber-300" />
+                <Phone className="h-4 w-4 text-amber-300" />
                 <span>{isEn ? home.hero_cta_ai || t("public.hero.ctaAi") : t("public.hero.ctaAi")}</span>
               </Link>
             </div>
@@ -181,13 +179,7 @@ export default function PublicHomePage() {
             {[
               { label: t("public.home.fact1Label"), value: t("public.home.fact1Value"), sub: t("public.home.fact1Sub") },
               { label: t("public.home.fact2Label"), value: t("public.home.fact2Value"), sub: t("public.home.fact2Sub") },
-              {
-                label: t("public.home.fact3Label"),
-                value: capabilities
-                  ? t("public.home.fact3ValueModels", { count: capabilities.tracked_ai_models })
-                  : t("public.home.fact3Value"),
-                sub: t("public.home.fact3Sub"),
-              },
+              { label: t("public.home.fact3Label"), value: t("public.home.fact3Value"), sub: t("public.home.fact3Sub") },
               { label: t("public.home.fact4Label"), value: t("public.home.fact4Value"), sub: t("public.home.fact4Sub") },
             ].map((item) => (
               <div
@@ -239,7 +231,7 @@ export default function PublicHomePage() {
                 </p>
               </div>
               <div className="rounded-2xl border border-stone-200/80 bg-stone-50 p-4 dark:border-stone-800 dark:bg-stone-900">
-                <BrainCircuit className="h-5 w-5 text-coco-700 dark:text-coco-400" />
+                <Leaf className="h-5 w-5 text-coco-700 dark:text-coco-400" />
                 <h3 className="mt-2 font-display text-sm font-bold text-stone-900 dark:text-white">
                   {t("public.home.pillar2Title")}
                 </h3>
@@ -316,7 +308,7 @@ export default function PublicHomePage() {
             {[
               { icon: Layers, title: t("public.home.cap1Title"), desc: t("public.home.cap1Desc") },
               { icon: Scale, title: t("public.home.cap2Title"), desc: t("public.home.cap2Desc") },
-              { icon: QrCode, title: t("public.home.cap3Title"), desc: t("public.home.cap3Desc") },
+              { icon: Droplets, title: t("public.home.cap3Title"), desc: t("public.home.cap3Desc") },
               { icon: ShieldCheck, title: t("public.home.cap4Title"), desc: t("public.home.cap4Desc") },
             ].map((cap) => {
               const Icon = cap.icon;
@@ -337,13 +329,13 @@ export default function PublicHomePage() {
         </div>
       </section>
 
-      {/* 6. AI-Powered Technology Section */}
+      {/* 6. Pollachi Processing Standards Section */}
       <section className="bg-coco-950 py-20 text-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div className="max-w-2xl">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-coco-900 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-amber-300">
-                <Cpu className="h-3.5 w-3.5" />
+                <Award className="h-3.5 w-3.5" />
                 <span>{t("public.home.aiTechBadge")}</span>
               </span>
               <h2 className="mt-3 font-display text-3xl font-extrabold sm:text-4xl">
@@ -352,19 +344,19 @@ export default function PublicHomePage() {
               <p className="mt-3 text-sm leading-relaxed text-coco-100/80">{t("public.home.aiTechSub")}</p>
             </div>
             <Link
-              to="/intelligence"
+              to="/products"
               className="inline-flex items-center gap-2 rounded-2xl bg-amber-500 px-6 py-3.5 text-sm font-bold text-stone-950 transition hover:bg-amber-400"
             >
-              <span>{t("public.hero.ctaAi")}</span>
+              <span>{t("public.actions.viewAllProducts")}</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
 
           <div className="mt-12 grid gap-6 md:grid-cols-3">
             {[
-              { icon: BarChart3, title: t("public.home.aiCard1Title"), desc: t("public.home.aiCard1Desc") },
-              { icon: Camera, title: t("public.home.aiCard2Title"), desc: t("public.home.aiCard2Desc") },
-              { icon: BrainCircuit, title: t("public.home.aiCard3Title"), desc: t("public.home.aiCard3Desc") },
+              { icon: Sun, title: t("public.home.aiCard1Title"), desc: t("public.home.aiCard1Desc") },
+              { icon: Leaf, title: t("public.home.aiCard2Title"), desc: t("public.home.aiCard2Desc") },
+              { icon: Truck, title: t("public.home.aiCard3Title"), desc: t("public.home.aiCard3Desc") },
             ].map((item) => {
               const Icon = item.icon;
               return (

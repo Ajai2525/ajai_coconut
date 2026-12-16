@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { ArrowRight, BrainCircuit, CheckCircle2, Compass, Leaf, Package, Target, Truck } from "lucide-react";
+import { ArrowRight, CheckCircle2, Compass, Leaf, Package, ShieldCheck, Target, Truck } from "lucide-react";
 import { useSiteContent } from "../../context/SiteContentContext";
 
 export default function AboutPage() {
@@ -104,7 +104,7 @@ export default function AboutPage() {
                 points: [t("public.aboutPage.exp3B1"), t("public.aboutPage.exp3B2"), t("public.aboutPage.exp3B3")],
               },
               {
-                icon: BrainCircuit,
+                icon: ShieldCheck,
                 title: t("public.aboutPage.exp4Title"),
                 points: [t("public.aboutPage.exp4B1"), t("public.aboutPage.exp4B2"), t("public.aboutPage.exp4B3")],
               },

@@ -1,16 +1,16 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { ArrowRight, BarChart3, BrainCircuit, CheckCircle2, Leaf, Package, ShieldCheck, Truck } from "lucide-react";
+import { ArrowRight, CheckCircle2, Handshake, Leaf, Package, PackageCheck, ShieldCheck, Truck } from "lucide-react";
 import { useSiteContent } from "../../context/SiteContentContext";
 
 const SERVICE_ICONS = {
   sourcing: Leaf,
   copra_trade: Package,
   quality_stock: ShieldCheck,
+  packaging: PackageCheck,
   logistics: Truck,
-  analytics: BarChart3,
-  ai_intel: BrainCircuit,
+  wholesale: Handshake,
 };
 
 const SERVICE_I18N_MAP = ["s1", "s2", "s3", "s4", "s5", "s6"];
@@ -40,7 +40,7 @@ export default function ServicesPage() {
       <section className="py-16">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 md:grid-cols-2 lg:px-8">
           {servicesList.map((svc, idx) => {
-            const Icon = SERVICE_ICONS[svc.id] || [Leaf, Package, ShieldCheck, Truck, BarChart3, BrainCircuit][idx % 6];
+            const Icon = SERVICE_ICONS[svc.id] || [Leaf, Package, ShieldCheck, PackageCheck, Truck, Handshake][idx % 6];
             const k = SERVICE_I18N_MAP[idx];
             const badge = !isEn && k ? t(`public.servicesPage.${k}Badge`) : svc.badge;
             const title = !isEn && k ? t(`public.servicesPage.${k}Title`) : svc.title;
@@ -95,10 +95,10 @@ export default function ServicesPage() {
             </div>
             <div className="flex flex-wrap gap-3">
               <Link
-                to="/intelligence"
+                to="/products"
                 className="inline-flex items-center gap-2 rounded-xl bg-amber-500 px-5 py-3 text-xs font-bold text-stone-950 transition hover:bg-amber-400"
               >
-                <span>{t("public.servicesPage.openAi")}</span>
+                <span>{t("public.actions.viewAllProducts")}</span>
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link

@@ -154,7 +154,7 @@ export default function EnquiryForm({
                 <option value="general">{t("public.enquiryForm.typeGeneral")}</option>
                 <option value="product">{t("public.enquiryForm.typeProduct")}</option>
                 <option value="transport">{t("public.enquiryForm.typeTransport")}</option>
-                <option value="ai_demo">{t("public.enquiryForm.typeAiDemo")}</option>
+                <option value="sample">{t("public.enquiryForm.typeSample")}</option>
               </select>
             </div>
 

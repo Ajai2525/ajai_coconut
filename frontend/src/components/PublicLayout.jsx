@@ -38,7 +38,6 @@ export default function PublicLayout() {
     { to: "/about", label: t("public.nav.about") },
     { to: "/products", label: t("public.nav.products") },
     { to: "/services", label: t("public.nav.services") },
-    { to: "/intelligence", label: t("public.nav.ai") },
     { to: "/contact", label: t("public.nav.contact") },
   ];
 
@@ -222,11 +221,6 @@ export default function PublicLayout() {
                 <li>
                   <Link to="/services" className="transition hover:text-white">
                     {t("public.nav.services")}
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/intelligence" className="transition hover:text-white">
-                    {t("public.nav.ai")}
                   </Link>
                 </li>
                 <li>
