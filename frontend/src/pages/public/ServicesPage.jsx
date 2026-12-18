@@ -48,10 +48,10 @@ export default function ServicesPage() {
             const bullets =
               !isEn && k
                 ? [
-                    t(`public.servicesPage.${k}B1`),
-                    t(`public.servicesPage.${k}B2`),
-                    t(`public.servicesPage.${k}B3`),
-                  ]
+                  t(`public.servicesPage.${k}B1`),
+                  t(`public.servicesPage.${k}B2`),
+                  t(`public.servicesPage.${k}B3`),
+                ]
                 : svc.bullets || [];
             return (
               <div

@@ -36,6 +36,11 @@ export default function EnquiryForm({
         ...form,
         source_page: sourcePage,
       });
+      if (!res?.enquiry) {
+        throw new Error(
+          "Online enquiry server is not connected yet. Please use WhatsApp (+91 6369082525) or email nvajai07@gmail.com."
+        );
+      }
       setSubmitted(res.enquiry);
       setForm({
         name: "",
